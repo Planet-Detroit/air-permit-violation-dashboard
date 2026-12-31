@@ -2,8 +2,8 @@ facility_name,name_url,county,epa_class_simple,srn,violation_count,most_recent_v
 "DETROIT RENEWABLE POWER, LLC","<a href='?srn=M4148' target='_self'>DETROIT RENEWABLE POWER, LLC</a>",Wayne,Major,M4148,35.0,2019-08-29
 "ARBOR HILLS LANDFILL, INC.","<a href='?srn=N2688' target='_self'>ARBOR HILLS LANDFILL, INC.</a>",Washtenaw,Major,N2688,38.0,2024-06-14
 CLEVELAND-CLIFFS STEEL CORPORATION DEARBORN WORKS,<a href='?srn=A8640' target='_self'>CLEVELAND-CLIFFS STEEL CORPORATION DEARBORN WORKS</a>,Wayne,Megasite,A8640,19.0,2023-10-06
-"EQ DETROIT, INC. (DBA US ECOLOGY - DETROIT SOUTH)","<a href='?srn=M4545' target='_self'>EQ DETROIT, INC. (DBA US ECOLOGY - DETROIT SOUTH)</a>",Wayne,Synthetic Minor,M4545,17.0,2023-02-10
-INDUSTRIAL METAL COATINGS INC,<a href='?srn=N5145' target='_self'>INDUSTRIAL METAL COATINGS INC</a>,Macomb,True Minor,N5145,18.0,2024-10-03
+"EQ DETROIT, INC. (DBA US ECOLOGY - DETROIT SOUTH)","<a href='?srn=M4545' target='_self'>EQ DETROIT, INC. (DBA US ECOLOGY - DETROIT SOUTH)</a>",Wayne,Synthetic Minor,M4545,21.0,2025-12-03
+INDUSTRIAL METAL COATINGS INC,<a href='?srn=N5145' target='_self'>INDUSTRIAL METAL COATINGS INC</a>,Macomb,True Minor,N5145,26.0,2026-05-15
 MICHIGAN SUGAR COMPANY - BAY CITY,<a href='?srn=B1493' target='_self'>MICHIGAN SUGAR COMPANY - BAY CITY</a>,Bay,Major,B1493,18.0,2024-06-27
 HOLCIM (US) INC. DBA LAFARGE ALPENA PLANT,<a href='?srn=B1477' target='_self'>HOLCIM (US) INC. DBA LAFARGE ALPENA PLANT</a>,Alpena,Major,B1477,13.0,2024-07-02
 EDW C LEVY CO PLANT 6,<a href='?srn=B4243' target='_self'>EDW C LEVY CO PLANT 6</a>,Wayne,Major,B4243,16.0,2024-06-21
@@ -11,13 +11,13 @@ MARATHON PETROLEUM COMPANY LP,<a href='?srn=A9831' target='_self'>MARATHON PETRO
 DOW SILICONES CORPORATION,<a href='?srn=A4043' target='_self'>DOW SILICONES CORPORATION</a>,Midland,Megasite,A4043,11.0,2021-12-14
 "MICHIGAN SUGAR COMPANY, CARO FACTORY","<a href='?srn=B2875' target='_self'>MICHIGAN SUGAR COMPANY, CARO FACTORY</a>",Tuscola,Major,B2875,10.0,2023-08-21
 FCA US LLC - JEFFERSON NORTH ASSEMBLY PLANT,<a href='?srn=N2155' target='_self'>FCA US LLC - JEFFERSON NORTH ASSEMBLY PLANT</a>,Wayne,Major,N2155,9.0,2023-05-11
-"DICASTAL NORTH AMERICA, INC.","<a href='?srn=N7688' target='_self'>DICASTAL NORTH AMERICA, INC.</a>",Montcalm,Synthetic Minor,N7688,10.0,2024-04-05
+"DICASTAL NORTH AMERICA, INC.","<a href='?srn=N7688' target='_self'>DICASTAL NORTH AMERICA, INC.</a>",Montcalm,Synthetic Minor,N7688,12.0,2026-09-09
 GREDE LLC - IRON MOUNTAIN,<a href='?srn=B1577' target='_self'>GREDE LLC - IRON MOUNTAIN</a>,Dickinson,Major,B1577,8.0,2021-12-17
 RIVERVIEW LAND PRESERVE,<a href='?srn=M4469' target='_self'>RIVERVIEW LAND PRESERVE</a>,Wayne,Major,M4469,8.0,2023-09-07
 U S STEEL GREAT LAKES WORKS,<a href='?srn=A7809' target='_self'>U S STEEL GREAT LAKES WORKS</a>,Wayne,Megasite,A7809,8.0,2022-02-14
 DECORATIVE PANELS INTERNATIONAL,<a href='?srn=B1476' target='_self'>DECORATIVE PANELS INTERNATIONAL</a>,Alpena,Major,B1476,8.0,2023-06-01
 HASTINGS MANUFACTURING COMPANY,<a href='?srn=A0171' target='_self'>HASTINGS MANUFACTURING COMPANY</a>,Barry,True Minor,A0171,8.0,2022-05-04
-"CRIMSON HOLDINGS, LLC","<a href='?srn=E8117' target='_self'>CRIMSON HOLDINGS, LLC</a>",Lenawee,True Minor,E8117,10.0,2024-03-12
+"CRIMSON HOLDINGS, LLC","<a href='?srn=E8117' target='_self'>CRIMSON HOLDINGS, LLC</a>",Lenawee,True Minor,E8117,14.0,2026-07-24
 "MICHIGAN SUGAR COMPANY, CROSWELL FACTORY","<a href='?srn=B2876' target='_self'>MICHIGAN SUGAR COMPANY, CROSWELL FACTORY</a>",Sanilac,Major,B2876,9.0,2024-05-07
 "GREAT LAKES CREMATION, INC.","<a href='?srn=N8339' target='_self'>GREAT LAKES CREMATION, INC.</a>",Oakland,True Minor,N8339,7.0,2022-12-08
 ST MARYS CEMENT CHARLEVOIX PLANT,<a href='?srn=B1559' target='_self'>ST MARYS CEMENT CHARLEVOIX PLANT</a>,Charlevoix,Major,B1559,7.0,2022-11-15
@@ -30,19 +30,19 @@ ROGERS PRINTING INC,<a href='?srn=A4216' target='_self'>ROGERS PRINTING INC</a>,
 EES COKE BATTERY L.L.C.,<a href='?srn=P0408' target='_self'>EES COKE BATTERY L.L.C.</a>,Wayne,Megasite,P0408,8.0,2024-11-12
 DYNAMIC CRUSHING LLC,<a href='?srn=P0691' target='_self'>DYNAMIC CRUSHING LLC</a>,Ionia,True Minor,P0691,6.0,2021-10-19
 TRIBAR TECHNOLOGIES INC. (PLANT 1),<a href='?srn=N1581' target='_self'>TRIBAR TECHNOLOGIES INC. (PLANT 1)</a>,Oakland,Synthetic Minor,N1581,6.0,2023-08-04
-TRIBAR TECHNOLOGIES INC (PLANT 5),<a href='?srn=P0727' target='_self'>TRIBAR TECHNOLOGIES INC (PLANT 5)</a>,Oakland,True Minor,P0727,7.0,2024-09-05
+TRIBAR TECHNOLOGIES INC (PLANT 5),<a href='?srn=P0727' target='_self'>TRIBAR TECHNOLOGIES INC (PLANT 5)</a>,Oakland,True Minor,P0727,8.0,2024-09-05
 "LTI PRINTING, INC.","<a href='?srn=A6405' target='_self'>LTI PRINTING, INC.</a>",Saint Joseph,True Minor,A6405,8.0,2024-01-23
 "LACKS INDUSTRIES, INC.","<a href='?srn=N2079' target='_self'>LACKS INDUSTRIES, INC.</a>",Kent,Megasite,N2079,7.0,2024-09-24
 "ATLAS EPS, A DIVISION OF ATLAS ROOFING CORP.","<a href='?srn=N1794' target='_self'>ATLAS EPS, A DIVISION OF ATLAS ROOFING CORP.</a>",Kent,Major,N1794,6.0,2022-09-15
 PRATT INDUSTRIES INC.,<a href='?srn=P0491' target='_self'>PRATT INDUSTRIES INC.</a>,Berrien,True Minor,P0491,6.0,2022-06-15
-MOLD MASTERS COMPANY,<a href='?srn=A2809' target='_self'>MOLD MASTERS COMPANY</a>,Lapeer,Synthetic Minor,A2809,12.0,2024-11-13
+MOLD MASTERS COMPANY,<a href='?srn=A2809' target='_self'>MOLD MASTERS COMPANY</a>,Lapeer,Synthetic Minor,A2809,15.0,2025-09-18
 "MESSINA TRUCKING, INC.","<a href='?srn=P1020' target='_self'>MESSINA TRUCKING, INC.</a>",Macomb,True Minor,P1020,6.0,2023-09-13
 "HOOVER ROAD REAL ESTATE, LLC","<a href='?srn=P1109' target='_self'>HOOVER ROAD REAL ESTATE, LLC</a>",Macomb,Synthetic Minor,P1109,6.0,2022-09-07
 PRATT INDUSTRIES INC.,<a href='?srn=N7486' target='_self'>PRATT INDUSTRIES INC.</a>,Berrien,Synthetic Minor,N7486,7.0,2024-05-15
 DTE ELECTRIC COMPANY - MONROE POWER PLANT,<a href='?srn=B2816' target='_self'>DTE ELECTRIC COMPANY - MONROE POWER PLANT</a>,Monroe,Major,B2816,6.0,2023-07-11
 MICHIGAN FOAM PRODUCTS LLC,<a href='?srn=N3078' target='_self'>MICHIGAN FOAM PRODUCTS LLC</a>,Kent,Major,N3078,7.0,2024-01-31
 BASF CORPORATION - CHEMICAL PLANTS,<a href='?srn=B4359' target='_self'>BASF CORPORATION - CHEMICAL PLANTS</a>,Wayne,Major,B4359,5.0,2023-03-24
-"RECONSERVE OF MICHIGAN, INC.","<a href='?srn=N8081' target='_self'>RECONSERVE OF MICHIGAN, INC.</a>",Calhoun,Synthetic Minor,N8081,10.0,2024-11-26
+"RECONSERVE OF MICHIGAN, INC.","<a href='?srn=N8081' target='_self'>RECONSERVE OF MICHIGAN, INC.</a>",Calhoun,Synthetic Minor,N8081,20.0,2026-11-18
 "REAL ALLOY RECYCLING, LLC","<a href='?srn=N5957' target='_self'>REAL ALLOY RECYCLING, LLC</a>",Branch,Major,N5957,6.0,2023-10-19
 U S SILICA CO,<a href='?srn=A7757' target='_self'>U S SILICA CO</a>,Wayne,Synthetic Minor,A7757,5.0,2023-05-22
 MICHIGAN SUGAR COMPANY  -  SEBEWAING FACTORY,<a href='?srn=B2873' target='_self'>MICHIGAN SUGAR COMPANY  -  SEBEWAING FACTORY</a>,Huron,Major,B2873,6.0,2023-10-31
@@ -51,7 +51,7 @@ LBWL - ECKERT STATION & REO TOWN PLANT,<a href='?srn=B2647' target='_self'>LBWL 
 DIAMOND CHROME PLATING INC,<a href='?srn=A2931' target='_self'>DIAMOND CHROME PLATING INC</a>,Livingston,True Minor,A2931,6.0,2024-03-20
 MICHIGAN METAL COATINGS,<a href='?srn=N0950' target='_self'>MICHIGAN METAL COATINGS</a>,Saint Clair,Synthetic Minor,N0950,5.0,2019-09-12
 HARD ROCK QUARRY LLC,<a href='?srn=P0723' target='_self'>HARD ROCK QUARRY LLC</a>,Jackson,True Minor,P0723,5.0,2022-06-02
-GRAND RAPIDS WASTEWATER TREATMENT PLANT,<a href='?srn=B1729' target='_self'>GRAND RAPIDS WASTEWATER TREATMENT PLANT</a>,Kent,Synthetic Minor,B1729,6.0,2024-12-03
+GRAND RAPIDS WASTEWATER TREATMENT PLANT,<a href='?srn=B1729' target='_self'>GRAND RAPIDS WASTEWATER TREATMENT PLANT</a>,Kent,Synthetic Minor,B1729,8.0,2025-02-27
 GRAPHIC PACKAGING INTERNATIONAL LLC,<a href='?srn=B1678' target='_self'>GRAPHIC PACKAGING INTERNATIONAL LLC</a>,Kalamazoo,Major,B1678,5.0,2022-12-19
 PREMIER FINISHES LLC,<a href='?srn=N7896' target='_self'>PREMIER FINISHES LLC</a>,Macomb,True Minor,N7896,5.0,2023-09-20
 PREGIS,<a href='?srn=N6944' target='_self'>PREGIS</a>,Saint Clair,Major,N6944,6.0,2026-06-30
@@ -60,7 +60,7 @@ THE ANDERSONS MARATHON HOLDINGS LLC,<a href='?srn=B8570' target='_self'>THE ANDE
 ROCKY-TOP SAND & GRAVEL LLC,<a href='?srn=P0143' target='_self'>ROCKY-TOP SAND & GRAVEL LLC</a>,Allegan,True Minor,P0143,5.0,2022-06-10
 "POET BIOREFINING - CARO, LLC","<a href='?srn=N6996' target='_self'>POET BIOREFINING - CARO, LLC</a>",Tuscola,Major,N6996,6.0,2024-05-24
 "LBWL, ERICKSON STATION","<a href='?srn=B4001' target='_self'>LBWL, ERICKSON STATION</a>",Eaton,Major,B4001,4.0,2023-02-07
-SPRAYTEK INC,<a href='?srn=N0917' target='_self'>SPRAYTEK INC</a>,Oakland,Synthetic Minor,N0917,4.0,2022-07-29
+SPRAYTEK INC,<a href='?srn=N0917' target='_self'>SPRAYTEK INC</a>,Oakland,Synthetic Minor,N0917,6.0,2026-05-15
 BEACON PARK FINISHING LLC,<a href='?srn=B3000' target='_self'>BEACON PARK FINISHING LLC</a>,Macomb,True Minor,B3000,5.0,2023-11-17
 "D & D AMALGAMATED SERVICES, INC.","<a href='?srn=P1032' target='_self'>D & D AMALGAMATED SERVICES, INC.</a>",Kalamazoo,True Minor,P1032,4.0,2022-06-10
 STANDARD COATING INC.,<a href='?srn=B2363' target='_self'>STANDARD COATING INC.</a>,Oakland,Major,B2363,5.0,2023-11-16
@@ -68,23 +68,23 @@ STANDARD COATING INC.,<a href='?srn=B2363' target='_self'>STANDARD COATING INC.<
 GRANGER WOOD STREET LANDFILL,<a href='?srn=N5997' target='_self'>GRANGER WOOD STREET LANDFILL</a>,Clinton,Major,N5997,7.0,2024-11-01
 DETROIT THERMAL  BEACON HEATING PLANT,<a href='?srn=B2814' target='_self'>DETROIT THERMAL  BEACON HEATING PLANT</a>,Wayne,Major,B2814,4.0,2018-05-18
 ST. CLAIR / BELLE RIVER POWER PLANT,<a href='?srn=B2796' target='_self'>ST. CLAIR / BELLE RIVER POWER PLANT</a>,Saint Clair,Major,B2796,4.0,2023-02-07
-MARTINREA BISHOP CIRCLE,<a href='?srn=B3658' target='_self'>MARTINREA BISHOP CIRCLE</a>,Washtenaw,Synthetic Minor,B3658,5.0,2026-08-04
-"INDUSTRIAL CONTAINER SERVICES - MI, LLC","<a href='?srn=B1715' target='_self'>INDUSTRIAL CONTAINER SERVICES - MI, LLC</a>",Kent,Synthetic Minor,B1715,5.0,2023-10-19
+MARTINREA BISHOP CIRCLE,<a href='?srn=B3658' target='_self'>MARTINREA BISHOP CIRCLE</a>,Washtenaw,Synthetic Minor,B3658,6.0,2026-08-04
+"INDUSTRIAL CONTAINER SERVICES - MI, LLC","<a href='?srn=B1715' target='_self'>INDUSTRIAL CONTAINER SERVICES - MI, LLC</a>",Kent,Synthetic Minor,B1715,6.0,2025-08-13
 FCA US LLC WARREN TRUCK ASSEMBLY PLANT,<a href='?srn=B2767' target='_self'>FCA US LLC WARREN TRUCK ASSEMBLY PLANT</a>,Macomb,Major,B2767,4.0,2022-10-21
 YPSILANTI COMM. UTILITIES AUTHORITY,<a href='?srn=B6237' target='_self'>YPSILANTI COMM. UTILITIES AUTHORITY</a>,Washtenaw,True Minor,B6237,4.0,2022-02-01
 "METAL TECHNOLOGIES, INC. THREE RIVERS GRAY IRON","<a href='?srn=B2015' target='_self'>METAL TECHNOLOGIES, INC. THREE RIVERS GRAY IRON</a>",Saint Joseph,Major,B2015,4.0,2021-10-18
 WORTHEN COATED FABRICS,<a href='?srn=P0634' target='_self'>WORTHEN COATED FABRICS</a>,Kent,Major,P0634,7.0,2024-06-26
 GM LLC SAGINAW METAL CASTING OPERATIONS,<a href='?srn=B1991' target='_self'>GM LLC SAGINAW METAL CASTING OPERATIONS</a>,Saginaw,Major,B1991,4.0,2022-01-07
-TEMPERFORM LLC,<a href='?srn=B7357' target='_self'>TEMPERFORM LLC</a>,Oakland,Synthetic Minor,B7357,5.0,2024-12-06
+TEMPERFORM LLC,<a href='?srn=B7357' target='_self'>TEMPERFORM LLC</a>,Oakland,Synthetic Minor,B7357,6.0,2024-12-06
 COMFORT RESEARCH,<a href='?srn=N1916' target='_self'>COMFORT RESEARCH</a>,Kent,Synthetic Minor,N1916,4.0,2022-08-02
 "LEAR CORPORATION, FARWELL PLANT","<a href='?srn=B7294' target='_self'>LEAR CORPORATION, FARWELL PLANT</a>",Clare,Major,B7294,5.0,2024-11-13
-DRAYTON IRON AND METAL CO,<a href='?srn=B5465' target='_self'>DRAYTON IRON AND METAL CO</a>,Oakland,True Minor,B5465,6.0,2024-06-12
+DRAYTON IRON AND METAL CO,<a href='?srn=B5465' target='_self'>DRAYTON IRON AND METAL CO</a>,Oakland,True Minor,B5465,10.0,2026-07-21
 VIANT MEDICAL INC.,<a href='?srn=N0795' target='_self'>VIANT MEDICAL INC.</a>,Kent,True Minor,N0795,4.0,2019-10-29
-ROSEVILLE CRUSHED CONCRETE,<a href='?srn=N6658' target='_self'>ROSEVILLE CRUSHED CONCRETE</a>,Macomb,True Minor,N6658,5.0,2024-06-25
+ROSEVILLE CRUSHED CONCRETE,<a href='?srn=N6658' target='_self'>ROSEVILLE CRUSHED CONCRETE</a>,Macomb,True Minor,N6658,8.0,2026-06-02
 KAWASAKI MOTORS CORP USA,<a href='?srn=P0677' target='_self'>KAWASAKI MOTORS CORP USA</a>,Kent,Major,P0677,4.0,2023-07-31
 INTERTAPE POLYMER GROUP,<a href='?srn=A6220' target='_self'>INTERTAPE POLYMER GROUP</a>,Saint Clair,Major,A6220,4.0,2023-10-23
 CWC TEXTRON,<a href='?srn=B1909' target='_self'>CWC TEXTRON</a>,Muskegon,Major,B1909,3.0,2023-08-31
-JAGUAR ENERGY - WEXFORD 10 FACILITY,<a href='?srn=B5588' target='_self'>JAGUAR ENERGY - WEXFORD 10 FACILITY</a>,Wexford,Synthetic Minor,B5588,4.0,2024-09-17
+JAGUAR ENERGY - WEXFORD 10 FACILITY,<a href='?srn=B5588' target='_self'>JAGUAR ENERGY - WEXFORD 10 FACILITY</a>,Wexford,Synthetic Minor,B5588,5.0,2024-09-17
 "ALUDYNE MONTAGUE, LLC","<a href='?srn=B1925' target='_self'>ALUDYNE MONTAGUE, LLC</a>",Muskegon,Synthetic Minor,B1925,3.0,2022-09-30
 BAY AREA DISPOSAL,<a href='?srn=P1104' target='_self'>BAY AREA DISPOSAL</a>,Benzie,True Minor,P1104,3.0,2020-12-11
 "FAURECIA INTERIOR SYSTEMS SALINE, LLC","<a href='?srn=B2063' target='_self'>FAURECIA INTERIOR SYSTEMS SALINE, LLC</a>",Washtenaw,Major,B2063,4.0,2024-04-19
@@ -92,13 +92,13 @@ MAGNUM COFFEE ROASTERY,<a href='?srn=N6798' target='_self'>MAGNUM COFFEE ROASTER
 DTE ELECTRIC COMPANY - RENAISSANCE POWER PLANT,<a href='?srn=N6873' target='_self'>DTE ELECTRIC COMPANY - RENAISSANCE POWER PLANT</a>,Montcalm,Major,N6873,3.0,2021-02-11
 TOEFCO ENGINEERED COATING SYSTEMS,<a href='?srn=N2610' target='_self'>TOEFCO ENGINEERED COATING SYSTEMS</a>,Berrien,Major,N2610,3.0,2021-02-16
 INTEVA PRODUCTS ADRIAN OPERATIONS,<a href='?srn=B6027' target='_self'>INTEVA PRODUCTS ADRIAN OPERATIONS</a>,Lenawee,Major,B6027,3.0,2023-07-12
-TUSCOLA ENERGY - NIXON FARMS,<a href='?srn=N1586' target='_self'>TUSCOLA ENERGY - NIXON FARMS</a>,Tuscola,Synthetic Minor,N1586,4.0,2024-10-01
+TUSCOLA ENERGY - NIXON FARMS,<a href='?srn=N1586' target='_self'>TUSCOLA ENERGY - NIXON FARMS</a>,Tuscola,Synthetic Minor,N1586,6.0,2025-10-15
 CROWN GROUP SHELBY TWP PLANT,<a href='?srn=N7426' target='_self'>CROWN GROUP SHELBY TWP PLANT</a>,Macomb,True Minor,N7426,3.0,2023-03-28
-"QUALITY ROASTING, LLC","<a href='?srn=P1000' target='_self'>QUALITY ROASTING, LLC</a>",Tuscola,True Minor,P1000,4.0,2024-10-22
+"QUALITY ROASTING, LLC","<a href='?srn=P1000' target='_self'>QUALITY ROASTING, LLC</a>",Tuscola,True Minor,P1000,6.0,2025-02-06
 BRENT RUN LANDFILL,<a href='?srn=N5987' target='_self'>BRENT RUN LANDFILL</a>,Genesee,Major,N5987,3.0,2023-04-05
 SHELBY CABINETS,<a href='?srn=N7999' target='_self'>SHELBY CABINETS</a>,Macomb,Synthetic Minor,N7999,3.0,2023-07-28
 ANR PIPELINE CO -  WOOLFOLK COMPRESSOR STATION,<a href='?srn=B7220' target='_self'>ANR PIPELINE CO -  WOOLFOLK COMPRESSOR STATION</a>,Mecosta,Major,B7220,3.0,2021-11-09
-"MOD INTERIORS, INCORPORATED","<a href='?srn=N7499' target='_self'>MOD INTERIORS, INCORPORATED</a>",Saint Clair,Synthetic Minor,N7499,4.0,2024-02-01
+"MOD INTERIORS, INCORPORATED","<a href='?srn=N7499' target='_self'>MOD INTERIORS, INCORPORATED</a>",Saint Clair,Synthetic Minor,N7499,7.0,2026-10-14
 "LAYLINE OIL & GAS, LLC- ST. A2","<a href='?srn=P1075' target='_self'>LAYLINE OIL & GAS, LLC- ST. A2</a>",Clare,Synthetic Minor,P1075,4.0,2024-06-18
 "ALBAR INDUSTRIES, INC.","<a href='?srn=N0802' target='_self'>ALBAR INDUSTRIES, INC.</a>",Lapeer,Major,N0802,3.0,2022-04-05
 "STATE CRUSHING, INC.-EAST","<a href='?srn=M3526' target='_self'>STATE CRUSHING, INC.-EAST</a>",Macomb,True Minor,M3526,3.0,2022-10-20
@@ -107,20 +107,20 @@ NEWBERRY WOOD ENTERPRISES,<a href='?srn=N3624' target='_self'>NEWBERRY WOOD ENTE
 BASF TODA AMERICA LLC,<a href='?srn=P0089' target='_self'>BASF TODA AMERICA LLC</a>,Calhoun,True Minor,P0089,3.0,2020-10-06
 "HURON CASTING, INC (BLUE DIAMOND STEEL CASTING)","<a href='?srn=B7013' target='_self'>HURON CASTING, INC (BLUE DIAMOND STEEL CASTING)</a>",Huron,Major,B7013,3.0,2022-10-11
 REEFWORKS CANADA INCORPORATED - SIMPSON T,<a href='?srn=N6235' target='_self'>REEFWORKS CANADA INCORPORATED - SIMPSON T</a>,Kalkaska,Synthetic Minor,N6235,3.0,2022-01-19
-BURKE INDUSRIAL SALES INC,<a href='?srn=N6647' target='_self'>BURKE INDUSRIAL SALES INC</a>,Kent,Unknown,N6647,4.0,2023-11-14
+BURKE INDUSRIAL SALES INC,<a href='?srn=N6647' target='_self'>BURKE INDUSRIAL SALES INC</a>,Kent,Unknown,N6647,5.0,2025-11-20
 AXALTA COATING SYSTEMS USA LLC,<a href='?srn=A3569' target='_self'>AXALTA COATING SYSTEMS USA LLC</a>,Macomb,Major,A3569,4.0,2024-06-26
 CAPITAL REGION AIRPORT AUTHORITY,<a href='?srn=N8035' target='_self'>CAPITAL REGION AIRPORT AUTHORITY</a>,Clinton,Major,N8035,3.0,2021-12-21
-"PLASTIC TRIM INTERNATIONAL, INC.","<a href='?srn=N3592' target='_self'>PLASTIC TRIM INTERNATIONAL, INC.</a>",Iosco,True Minor,N3592,6.0,2024-10-30
-KOREX CORP,<a href='?srn=B5619' target='_self'>KOREX CORP</a>,Oakland,Synthetic Minor,B5619,8.0,2024-10-15
+"PLASTIC TRIM INTERNATIONAL, INC.","<a href='?srn=N3592' target='_self'>PLASTIC TRIM INTERNATIONAL, INC.</a>",Iosco,True Minor,N3592,7.0,2024-10-30
+KOREX CORP,<a href='?srn=B5619' target='_self'>KOREX CORP</a>,Oakland,Synthetic Minor,B5619,23.0,2026-12-15
 BIEWER SAWMILL INC,<a href='?srn=N1722' target='_self'>BIEWER SAWMILL INC</a>,Missaukee,Major,N1722,3.0,2023-01-30
 "SPECTRUM DECORATIVE FINISHES, INC.","<a href='?srn=N6218' target='_self'>SPECTRUM DECORATIVE FINISHES, INC.</a>",Kent,True Minor,N6218,3.0,2019-03-29
 COLLISION CRAFTSMEN,<a href='?srn=N5600' target='_self'>COLLISION CRAFTSMEN</a>,Macomb,Synthetic Minor,N5600,3.0,2023-07-12
-AEVITAS SPECIALTY SERVICES CORP,<a href='?srn=N7359' target='_self'>AEVITAS SPECIALTY SERVICES CORP</a>,Wayne,True Minor,N7359,3.0,2022-10-28
+AEVITAS SPECIALTY SERVICES CORP,<a href='?srn=N7359' target='_self'>AEVITAS SPECIALTY SERVICES CORP</a>,Wayne,True Minor,N7359,4.0,2025-07-01
 U S GRAPHITE  INC,<a href='?srn=B1995' target='_self'>U S GRAPHITE  INC</a>,Saginaw,True Minor,B1995,3.0,2022-08-17
 CENTRAL SANITARY LANDFILL,<a href='?srn=N2804' target='_self'>CENTRAL SANITARY LANDFILL</a>,Montcalm,Major,N2804,3.0,2019-09-26
 "GERKEN MATERIALS, INC - HMA PLANT 7","<a href='?srn=N7740' target='_self'>GERKEN MATERIALS, INC - HMA PLANT 7</a>",Hillsdale,Synthetic Minor,N7740,3.0,2020-05-14
 THELAMCO INC,<a href='?srn=B6608' target='_self'>THELAMCO INC</a>,Berrien,Synthetic Minor,B6608,3.0,2022-06-14
-"MT CRUSHMOR, LLC","<a href='?srn=P1164' target='_self'>MT CRUSHMOR, LLC</a>",Genesee,True Minor,P1164,3.0,2022-08-30
+"MT CRUSHMOR, LLC","<a href='?srn=P1164' target='_self'>MT CRUSHMOR, LLC</a>",Genesee,True Minor,P1164,4.0,2026-04-09
 "GREAT LAKES COMPOSITE, LLC","<a href='?srn=N2430' target='_self'>GREAT LAKES COMPOSITE, LLC</a>",Shiawassee,Major,N2430,3.0,2023-09-19
 MID-MICHIGAN CRUSHING & RECYCLING INC,<a href='?srn=N8316' target='_self'>MID-MICHIGAN CRUSHING & RECYCLING INC</a>,Wayne,True Minor,N8316,4.0,2024-05-23
 GERDAU SPECIAL STEEL NORTH AMERICA - JACKSON MILL,<a href='?srn=B4306' target='_self'>GERDAU SPECIAL STEEL NORTH AMERICA - JACKSON MILL</a>,Jackson,Major,B4306,3.0,2019-09-25
@@ -136,8 +136,8 @@ VAN ELDEREN INC.,<a href='?srn=P0728' target='_self'>VAN ELDEREN INC.</a>,Kalama
 "DUNN PAPER, INC.","<a href='?srn=B1855' target='_self'>DUNN PAPER, INC.</a>",Menominee,True Minor,B1855,3.0,2021-05-21
 GSA - FEDERAL BUILDING & PARKING GARAGE,<a href='?srn=M4803' target='_self'>GSA - FEDERAL BUILDING & PARKING GARAGE</a>,Wayne,Synthetic Minor,M4803,3.0,2021-05-07
 "PINE TREE ACRES, INC.","<a href='?srn=N5984' target='_self'>PINE TREE ACRES, INC.</a>",Macomb,Major,N5984,3.0,2020-07-22
-MUELLER BRASS CO.,<a href='?srn=A6262' target='_self'>MUELLER BRASS CO.</a>,Saint Clair,Synthetic Minor,A6262,3.0,2018-06-29
-"HAVILAND ENTERPRISES, INC","<a href='?srn=N0878' target='_self'>HAVILAND ENTERPRISES, INC</a>",Kent,Synthetic Minor,N0878,3.0,2019-09-19
+MUELLER BRASS CO.,<a href='?srn=A6262' target='_self'>MUELLER BRASS CO.</a>,Saint Clair,Synthetic Minor,A6262,6.0,2026-05-14
+"HAVILAND ENTERPRISES, INC","<a href='?srn=N0878' target='_self'>HAVILAND ENTERPRISES, INC</a>",Kent,Synthetic Minor,N0878,4.0,2025-05-07
 KASSON SAND AND GRAVEL,<a href='?srn=B4383' target='_self'>KASSON SAND AND GRAVEL</a>,Leelanau,True Minor,B4383,2.0,2022-07-26
 "BIMBO BAKERIES USA, INC.","<a href='?srn=B4394' target='_self'>BIMBO BAKERIES USA, INC.</a>",Kent,Synthetic Minor,B4394,2.0,2022-05-04
 BANDIT INDUSTRIES,<a href='?srn=N5223' target='_self'>BANDIT INDUSTRIES</a>,Isabella,Synthetic Minor,N5223,2.0,2020-01-30
@@ -145,9 +145,9 @@ MIDLAND COGENERATION VENTURE,<a href='?srn=B6527' target='_self'>MIDLAND COGENER
 PLASTIC PLATE KRAFT,<a href='?srn=N7374' target='_self'>PLASTIC PLATE KRAFT</a>,Kent,Major,N7374,2.0,2020-07-23
 "TOP GRADE AGGREGATES, LLC","<a href='?srn=N2399' target='_self'>TOP GRADE AGGREGATES, LLC</a>",Kent,True Minor,N2399,2.0,2022-05-04
 "OAKLAND HEIGHTS DEVELOPMENT, INC.","<a href='?srn=N6008' target='_self'>OAKLAND HEIGHTS DEVELOPMENT, INC.</a>",Oakland,Major,N6008,2.0,2020-02-27
-STATELINE CRUSHING,<a href='?srn=P0622' target='_self'>STATELINE CRUSHING</a>,Washtenaw,True Minor,P0622,2.0,2022-07-13
+STATELINE CRUSHING,<a href='?srn=P0622' target='_self'>STATELINE CRUSHING</a>,Washtenaw,True Minor,P0622,3.0,2026-06-16
 VERSO ESCANABA LLC,<a href='?srn=A0884' target='_self'>VERSO ESCANABA LLC</a>,Delta,Major,A0884,2.0,2020-09-14
-AMERICAN RACK COMPANY,<a href='?srn=P0893' target='_self'>AMERICAN RACK COMPANY</a>,Allegan,Synthetic Minor,P0893,4.0,2024-09-30
+AMERICAN RACK COMPANY,<a href='?srn=P0893' target='_self'>AMERICAN RACK COMPANY</a>,Allegan,Synthetic Minor,P0893,5.0,2024-09-30
 VOSS INDUSTRIES-VOSS TAYLOR DIV,<a href='?srn=B3472' target='_self'>VOSS INDUSTRIES-VOSS TAYLOR DIV</a>,Wayne,Synthetic Minor,B3472,2.0,2020-01-17
 FENDT BUILDER'S SUPPLY INC,<a href='?srn=F9158' target='_self'>FENDT BUILDER'S SUPPLY INC</a>,Oakland,True Minor,F9158,2.0,2020-09-23
 GENE BROW AND SONS INC  #369-07,<a href='?srn=N7918' target='_self'>GENE BROW AND SONS INC  #369-07</a>,Chippewa,True Minor,N7918,2.0,2020-09-11
@@ -172,7 +172,7 @@ CONSUMERS ENERGY - RAY COMPRESSOR STATION,<a href='?srn=B6636' target='_self'>CO
 SPARROW HEALTH SYSTEM,<a href='?srn=M2017' target='_self'>SPARROW HEALTH SYSTEM</a>,Ingham,True Minor,M2017,2.0,2022-05-13
 CENTURION MEDICAL PRODUCTS,<a href='?srn=N5109' target='_self'>CENTURION MEDICAL PRODUCTS</a>,Livingston,Synthetic Minor,N5109,2.0,2021-04-22
 "TREASURED PAL, LLC","<a href='?srn=P1131' target='_self'>TREASURED PAL, LLC</a>",Macomb,True Minor,P1131,2.0,2022-03-17
-EXPERT COATING CO INC.,<a href='?srn=A2722' target='_self'>EXPERT COATING CO INC.</a>,Kent,Synthetic Minor,A2722,2.0,2021-02-18
+EXPERT COATING CO INC.,<a href='?srn=A2722' target='_self'>EXPERT COATING CO INC.</a>,Kent,Synthetic Minor,A2722,3.0,2026-09-15
 UNIVERSAL COATING INC.,<a href='?srn=N7256' target='_self'>UNIVERSAL COATING INC.</a>,Genesee,Major,N7256,2.0,2021-08-30
 WRIGHT COATING TECHNOLOGIES,<a href='?srn=N0991' target='_self'>WRIGHT COATING TECHNOLOGIES</a>,Kalamazoo,Synthetic Minor,N0991,2.0,2021-08-25
 HILDEN OIL CO - HOUSE CRUDE OIL PRODUCTION FAC,<a href='?srn=N8189' target='_self'>HILDEN OIL CO - HOUSE CRUDE OIL PRODUCTION FAC</a>,Isabella,True Minor,N8189,2.0,2019-06-21
@@ -185,7 +185,7 @@ EVOQUA WATER TECHNOLOGIES,<a href='?srn=N1228' target='_self'>EVOQUA WATER TECHN
 GRAYLING GENERATING STATION LTD PTNR,<a href='?srn=N2388' target='_self'>GRAYLING GENERATING STATION LTD PTNR</a>,Crawford,Major,N2388,3.0,2024-11-04
 KASSOUNI MANUFACTURING INC,<a href='?srn=A1702' target='_self'>KASSOUNI MANUFACTURING INC</a>,Ionia,True Minor,A1702,2.0,2019-07-24
 "CLIFF A MESSING EXC, INC.","<a href='?srn=P0679' target='_self'>CLIFF A MESSING EXC, INC.</a>",Huron,True Minor,P0679,2.0,2021-06-23
-NOVARES - HOWELL,<a href='?srn=N2148' target='_self'>NOVARES - HOWELL</a>,Livingston,Synthetic Minor,N2148,3.0,2026-06-30
+NOVARES - HOWELL,<a href='?srn=N2148' target='_self'>NOVARES - HOWELL</a>,Livingston,Synthetic Minor,N2148,7.0,2026-12-18
 A & C ELECTRIC,<a href='?srn=N6908' target='_self'>A & C ELECTRIC</a>,Macomb,True Minor,N6908,2.0,2019-09-27
 COASTAL CONTAINER CORP,<a href='?srn=B5453' target='_self'>COASTAL CONTAINER CORP</a>,Allegan,True Minor,B5453,2.0,2021-06-22
 VENTRA FOWLERVILLE LLC,<a href='?srn=N7413' target='_self'>VENTRA FOWLERVILLE LLC</a>,Livingston,Major,N7413,3.0,2023-11-01
@@ -199,7 +199,7 @@ PASLIN COMPANY,<a href='?srn=P0739' target='_self'>PASLIN COMPANY</a>,Macomb,Syn
 "DDP SPECIALTY ELECTRONIC MATERIALS US, LLC","<a href='?srn=P1027' target='_self'>DDP SPECIALTY ELECTRONIC MATERIALS US, LLC</a>",Midland,Megasite,P1027,2.0,2019-09-04
 FCA US LLC - CHRYSLER TECHNOLOGY CENTER,<a href='?srn=N1436' target='_self'>FCA US LLC - CHRYSLER TECHNOLOGY CENTER</a>,Oakland,Major,N1436,2.0,2021-09-09
 SC ENVIRONMENTAL SERVICES,<a href='?srn=P0951' target='_self'>SC ENVIRONMENTAL SERVICES</a>,Ingham,True Minor,P0951,2.0,2019-06-04
-AMERITI MANUFACTURING COMPANY,<a href='?srn=A8892' target='_self'>AMERITI MANUFACTURING COMPANY</a>,Wayne,Synthetic Minor,A8892,2.0,2020-09-25
+AMERITI MANUFACTURING COMPANY,<a href='?srn=A8892' target='_self'>AMERITI MANUFACTURING COMPANY</a>,Wayne,Synthetic Minor,A8892,4.0,2026-09-15
 "KNAUF INSULATION, INC.","<a href='?srn=B7205' target='_self'>KNAUF INSULATION, INC.</a>",Calhoun,Major,B7205,4.0,2024-06-20
 TOWER AUTOMOTIVE,<a href='?srn=N7871' target='_self'>TOWER AUTOMOTIVE</a>,Wayne,Synthetic Minor,N7871,2.0,2019-12-17
 "SAKTHI AUTOMOTIVE GROUP USA, INC","<a href='?srn=P0380' target='_self'>SAKTHI AUTOMOTIVE GROUP USA, INC</a>",Wayne,Synthetic Minor,P0380,2.0,2019-03-04
@@ -208,29 +208,29 @@ CORTEVA LLC,<a href='?srn=B4942' target='_self'>CORTEVA LLC</a>,Huron,Major,B494
 CRAFTWOOD INDUSTRIES,<a href='?srn=N7172' target='_self'>CRAFTWOOD INDUSTRIES</a>,Ottawa,True Minor,N7172,2.0,2019-12-13
 A & L IRON AND METAL INC.,<a href='?srn=N7508' target='_self'>A & L IRON AND METAL INC.</a>,Otsego,True Minor,N7508,2.0,2022-02-10
 HOLCIM,<a href='?srn=B1743' target='_self'>HOLCIM</a>,Monroe,True Minor,B1743,3.0,2024-06-05
-QUIKRETE-FLINT,<a href='?srn=B1945' target='_self'>QUIKRETE-FLINT</a>,Oakland,Synthetic Minor,B1945,2.0,2020-10-13
+QUIKRETE-FLINT,<a href='?srn=B1945' target='_self'>QUIKRETE-FLINT</a>,Oakland,Synthetic Minor,B1945,3.0,2025-12-18
 SOLUTIA INC,<a href='?srn=B2155' target='_self'>SOLUTIA INC</a>,Wayne,Major,B2155,2.0,2019-09-12
 PRS MANUFACTURING CO,<a href='?srn=N1229' target='_self'>PRS MANUFACTURING CO</a>,Kent,Synthetic Minor,N1229,2.0,2021-12-16
 GLWA WATER RESOURCE RECOVERY FACILITY,<a href='?srn=B2103' target='_self'>GLWA WATER RESOURCE RECOVERY FACILITY</a>,Wayne,Major,B2103,4.0,2024-10-14
 WARM RAIN CORPORATION,<a href='?srn=N0544' target='_self'>WARM RAIN CORPORATION</a>,Houghton,Major,N0544,2.0,2019-03-26
-VERTELLUS ZEELAND LLC,<a href='?srn=B2817' target='_self'>VERTELLUS ZEELAND LLC</a>,Ottawa,Synthetic Minor,B2817,2.0,2021-09-21
+VERTELLUS ZEELAND LLC,<a href='?srn=B2817' target='_self'>VERTELLUS ZEELAND LLC</a>,Ottawa,Synthetic Minor,B2817,4.0,2026-11-17
 LACKS INDUSTRIES INC,<a href='?srn=N0895' target='_self'>LACKS INDUSTRIES INC</a>,Kent,Major,N0895,3.0,2024-09-24
-FPT SCHLAFER LLC,<a href='?srn=N7683' target='_self'>FPT SCHLAFER LLC</a>,Wayne,True Minor,N7683,2.0,2021-11-08
+FPT SCHLAFER LLC,<a href='?srn=N7683' target='_self'>FPT SCHLAFER LLC</a>,Wayne,True Minor,N7683,3.0,2025-04-02
 POST FOODS,<a href='?srn=B1548' target='_self'>POST FOODS</a>,Calhoun,Major,B1548,2.0,2019-12-10
 "MORBARK, LLC","<a href='?srn=N1701' target='_self'>MORBARK, LLC</a>",Isabella,Synthetic Minor,N1701,2.0,2019-04-11
 JACKSON METAL CLEANING,<a href='?srn=P0915' target='_self'>JACKSON METAL CLEANING</a>,Ingham,Synthetic Minor,P0915,2.0,2021-10-13
 FORD MOTOR CO ROUGE COMPLEX,<a href='?srn=A8648' target='_self'>FORD MOTOR CO ROUGE COMPLEX</a>,Wayne,Megasite,A8648,2.0,2019-10-17
 U.S. ARMY GARRISON-DETROIT ARSENAL,<a href='?srn=B2763' target='_self'>U.S. ARMY GARRISON-DETROIT ARSENAL</a>,Macomb,Synthetic Minor,B2763,2.0,2021-01-07
-AKZONOBEL COATINGS INC,<a href='?srn=B4145' target='_self'>AKZONOBEL COATINGS INC</a>,Oakland,Synthetic Minor,B4145,2.0,2021-10-01
+AKZONOBEL COATINGS INC,<a href='?srn=B4145' target='_self'>AKZONOBEL COATINGS INC</a>,Oakland,Synthetic Minor,B4145,3.0,2025-01-29
 "NEW COVERT GENERATING COMPANY, LLC","<a href='?srn=N6767' target='_self'>NEW COVERT GENERATING COMPANY, LLC</a>",Van Buren,Major,N6767,4.0,2024-09-23
 CENTRAL MICH CREMATORY,<a href='?srn=N6843' target='_self'>CENTRAL MICH CREMATORY</a>,Ingham,True Minor,N6843,2.0,2021-09-23
 "PALMER FARMS, INC.","<a href='?srn=P0798' target='_self'>PALMER FARMS, INC.</a>",Sanilac,True Minor,P0798,2.0,2019-05-09
 "ZFS ITHACA, LLC","<a href='?srn=P0788' target='_self'>ZFS ITHACA, LLC</a>",Gratiot,Major,P0788,3.0,2026-08-24
 WALSWORTH PUBLISHING COMPANY (FORMERLY IPC),<a href='?srn=N1698' target='_self'>WALSWORTH PUBLISHING COMPANY (FORMERLY IPC)</a>,Berrien,Synthetic Minor,N1698,2.0,2022-06-28
-SHERIDAN PUBLISHING GRAND RAPIDS,<a href='?srn=N2829' target='_self'>SHERIDAN PUBLISHING GRAND RAPIDS</a>,Kent,Synthetic Minor,N2829,3.0,2024-11-13
-QUALA,<a href='?srn=N7164' target='_self'>QUALA</a>,Macomb,Synthetic Minor,N7164,2.0,2022-09-26
+SHERIDAN PUBLISHING GRAND RAPIDS,<a href='?srn=N2829' target='_self'>SHERIDAN PUBLISHING GRAND RAPIDS</a>,Kent,Synthetic Minor,N2829,4.0,2024-11-13
+QUALA,<a href='?srn=N7164' target='_self'>QUALA</a>,Macomb,Synthetic Minor,N7164,5.0,2026-05-19
 MIDWEST RUBBER COMPANY,<a href='?srn=A6444' target='_self'>MIDWEST RUBBER COMPANY</a>,Sanilac,Synthetic Minor,A6444,2.0,2023-01-12
-SOUTHERN MICHIGAN CREMATION SERVICES R.O. INC.,<a href='?srn=P0932' target='_self'>SOUTHERN MICHIGAN CREMATION SERVICES R.O. INC.</a>,Oakland,True Minor,P0932,6.0,2024-09-18
+SOUTHERN MICHIGAN CREMATION SERVICES R.O. INC.,<a href='?srn=P0932' target='_self'>SOUTHERN MICHIGAN CREMATION SERVICES R.O. INC.</a>,Oakland,True Minor,P0932,11.0,2026-04-23
 KERRY,<a href='?srn=P0787' target='_self'>KERRY</a>,Kent,True Minor,P0787,2.0,2018-08-07
 CONSUMERS ENERGY CO. - JACKSON GENERATING STATION,<a href='?srn=N6626' target='_self'>CONSUMERS ENERGY CO. - JACKSON GENERATING STATION</a>,Jackson,Major,N6626,2.0,2022-12-15
 FLINT WATER POLLUTION CONTROL FACILITY,<a href='?srn=B1598' target='_self'>FLINT WATER POLLUTION CONTROL FACILITY</a>,Genesee,True Minor,B1598,2.0,2018-08-14
@@ -253,7 +253,7 @@ CORTEVA AGRISCIENCE LLC,<a href='?srn=P1028' target='_self'>CORTEVA AGRISCIENCE 
 THERMA SEAL INC.,<a href='?srn=P1198' target='_self'>THERMA SEAL INC.</a>,Macomb,Synthetic Minor,P1198,2.0,2023-01-31
 RICHARD-ALLAN SCIENTIFIC,<a href='?srn=N7418' target='_self'>RICHARD-ALLAN SCIENTIFIC</a>,Kalamazoo,Synthetic Minor,N7418,3.0,2024-05-07
 "CUSTOM CRUSHING & RECYCLE, INC.","<a href='?srn=P0828' target='_self'>CUSTOM CRUSHING & RECYCLE, INC.</a>",Kent,True Minor,P0828,2.0,2023-05-01
-SHOOK ASPHALT CO. INC.,<a href='?srn=N7436' target='_self'>SHOOK ASPHALT CO. INC.</a>,Montcalm,Synthetic Minor,N7436,3.0,2024-05-03
+SHOOK ASPHALT CO. INC.,<a href='?srn=N7436' target='_self'>SHOOK ASPHALT CO. INC.</a>,Montcalm,Synthetic Minor,N7436,4.0,2026-05-06
 CITY OF PORTLAND LIGHT AND POWER,<a href='?srn=N5352' target='_self'>CITY OF PORTLAND LIGHT AND POWER</a>,Ionia,Synthetic Minor,N5352,2.0,2023-05-02
 WALTER P.  REUTHER PSYCHIATRIC HOSPITAL,<a href='?srn=M4132' target='_self'>WALTER P.  REUTHER PSYCHIATRIC HOSPITAL</a>,Wayne,True Minor,M4132,2.0,2018-05-31
 "ATMOSPHERE ANNEALING, LLC","<a href='?srn=N2473' target='_self'>ATMOSPHERE ANNEALING, LLC</a>",Ingham,Synthetic Minor,N2473,2.0,2023-05-09
@@ -261,11 +261,11 @@ AXIUM GROUP LLC,<a href='?srn=A0703' target='_self'>AXIUM GROUP LLC</a>,Cass,Syn
 "GENERAL FORMULATIONS, INC.","<a href='?srn=M3554' target='_self'>GENERAL FORMULATIONS, INC.</a>",Kent,Synthetic Minor,M3554,2.0,2023-05-12
 FRITZ ENTERPRISES OF FLINT,<a href='?srn=N6823' target='_self'>FRITZ ENTERPRISES OF FLINT</a>,Genesee,True Minor,N6823,2.0,2023-04-10
 ERVIN AMASTEEL DIVISION,<a href='?srn=B1754' target='_self'>ERVIN AMASTEEL DIVISION</a>,Lenawee,Major,B1754,4.0,2024-06-14
-MACOMB COUNTY ANIMAL CONTROL,<a href='?srn=M3511' target='_self'>MACOMB COUNTY ANIMAL CONTROL</a>,Macomb,True Minor,M3511,3.0,2024-08-15
+MACOMB COUNTY ANIMAL CONTROL,<a href='?srn=M3511' target='_self'>MACOMB COUNTY ANIMAL CONTROL</a>,Macomb,True Minor,M3511,7.0,2026-07-24
 AMERICAN SEATING COMPANY,<a href='?srn=B1713' target='_self'>AMERICAN SEATING COMPANY</a>,Kent,True Minor,B1713,2.0,2018-05-02
 "PHARMACIA & UPJOHN CO LLC, A SUBSIDIARY OF PFIZER","<a href='?srn=B3610' target='_self'>PHARMACIA & UPJOHN CO LLC, A SUBSIDIARY OF PFIZER</a>",Kalamazoo,Megasite,B3610,3.0,2026-07-15
 RIETH-RILEY CONSTRUCTION CO INC,<a href='?srn=N7415' target='_self'>RIETH-RILEY CONSTRUCTION CO INC</a>,Kalamazoo,Synthetic Minor,N7415,2.0,2023-06-22
-KEEBLER CO,<a href='?srn=B4395' target='_self'>KEEBLER CO</a>,Kent,Synthetic Minor,B4395,2.0,2023-06-22
+KEEBLER CO,<a href='?srn=B4395' target='_self'>KEEBLER CO</a>,Kent,Synthetic Minor,B4395,5.0,2026-12-09
 HURON TOOL & ENGINEERING,<a href='?srn=N3224' target='_self'>HURON TOOL & ENGINEERING</a>,Huron,True Minor,N3224,2.0,2018-07-19
 GCI GOKOH COLDWATER INC,<a href='?srn=N5904' target='_self'>GCI GOKOH COLDWATER INC</a>,Branch,Synthetic Minor,N5904,2.0,2023-03-06
 DTE GAS COMPANY - MILFORD COMPRESSOR STATION,<a href='?srn=B7221' target='_self'>DTE GAS COMPANY - MILFORD COMPRESSOR STATION</a>,Oakland,Major,B7221,2.0,2023-06-26
@@ -273,7 +273,7 @@ PREFIX CORPORATION,<a href='?srn=P0328' target='_self'>PREFIX CORPORATION</a>,Oa
 CITY OF MIDLAND UTILITIES DIVISION,<a href='?srn=N6004' target='_self'>CITY OF MIDLAND UTILITIES DIVISION</a>,Midland,Major,N6004,2.0,2022-10-03
 DAPCO INDUSTRIES,<a href='?srn=N3267' target='_self'>DAPCO INDUSTRIES</a>,Washtenaw,Synthetic Minor,N3267,2.0,2023-05-01
 WARREN WASTE WATER TREATMENT PLANT,<a href='?srn=B1792' target='_self'>WARREN WASTE WATER TREATMENT PLANT</a>,Macomb,Major,B1792,2.0,2018-10-11
-MEG'S HAULING,<a href='?srn=P1280' target='_self'>MEG'S HAULING</a>,Macomb,True Minor,P1280,3.0,2024-11-27
+MEG'S HAULING,<a href='?srn=P1280' target='_self'>MEG'S HAULING</a>,Macomb,True Minor,P1280,6.0,2025-04-17
 EAGLE INDUSTRIES INC,<a href='?srn=N7578' target='_self'>EAGLE INDUSTRIES INC</a>,Oakland,Major,N7578,3.0,2024-04-03
 TITAN CONCRETE,<a href='?srn=P1297' target='_self'>TITAN CONCRETE</a>,Macomb,True Minor,P1297,2.0,2023-01-11
 SUMMIT POLYMERS PLANT 18,<a href='?srn=P0815' target='_self'>SUMMIT POLYMERS PLANT 18</a>,Kalamazoo,Synthetic Minor,P0815,2.0,2022-09-15
@@ -284,7 +284,7 @@ NORTHEAST ASPHALT C28,<a href='?srn=N2657' target='_self'>NORTHEAST ASPHALT C28<
 "QUARRYSTONE, INC. DBA  BICHLER CONCRETE & GRAVEL","<a href='?srn=D0066' target='_self'>QUARRYSTONE, INC. DBA  BICHLER CONCRETE & GRAVEL</a>",Delta,True Minor,D0066,2.0,2022-09-23
 FITZGERALD FINISHING LLC,<a href='?srn=B3037' target='_self'>FITZGERALD FINISHING LLC</a>,Wayne,Synthetic Minor,B3037,2.0,2022-09-16
 "STATE FABRICATORS, INC.","<a href='?srn=P0301' target='_self'>STATE FABRICATORS, INC.</a>",Oakland,Synthetic Minor,P0301,3.0,2023-10-02
-"LINEAR MOTION, LLC","<a href='?srn=B3607' target='_self'>LINEAR MOTION, LLC</a>",Saginaw,Synthetic Minor,B3607,3.0,2026-10-22
+"LINEAR MOTION, LLC","<a href='?srn=B3607' target='_self'>LINEAR MOTION, LLC</a>",Saginaw,Synthetic Minor,B3607,4.0,2026-10-22
 ANROD SCREEN CYLINDER CO,<a href='?srn=N6671' target='_self'>ANROD SCREEN CYLINDER CO</a>,Tuscola,True Minor,N6671,1.0,2018-01-31
 DOWNS INDUSTRIES,<a href='?srn=N2739' target='_self'>DOWNS INDUSTRIES</a>,Van Buren,True Minor,N2739,1.0,2018-01-29
 TUSCOLA ENERGY - BOYCE B,<a href='?srn=N3228' target='_self'>TUSCOLA ENERGY - BOYCE B</a>,Tuscola,Synthetic Minor,N3228,1.0,2018-01-30
@@ -329,7 +329,7 @@ JACKSON TUMBLE FINISH,<a href='?srn=N5713' target='_self'>JACKSON TUMBLE FINISH<
 SEAVER FINISHING,<a href='?srn=N5687' target='_self'>SEAVER FINISHING</a>,Ottawa,True Minor,N5687,1.0,2018-01-24
 "BOLEN ASPHALT PAVING, INC.","<a href='?srn=B4164' target='_self'>BOLEN ASPHALT PAVING, INC.</a>",Ogemaw,Synthetic Minor,B4164,1.0,2019-08-13
 "ROMEO RIM, INC.","<a href='?srn=B5854' target='_self'>ROMEO RIM, INC.</a>",Macomb,Major,B5854,1.0,2018-02-08
-CLINTON RIVER WRRF,<a href='?srn=B1950' target='_self'>CLINTON RIVER WRRF</a>,Oakland,Synthetic Minor,B1950,1.0,2018-01-24
+CLINTON RIVER WRRF,<a href='?srn=B1950' target='_self'>CLINTON RIVER WRRF</a>,Oakland,Synthetic Minor,B1950,4.0,2026-11-18
 FRANKLIN METALS TRADING CORPORATION,<a href='?srn=N2199' target='_self'>FRANKLIN METALS TRADING CORPORATION</a>,Ionia,True Minor,N2199,1.0,2018-04-17
 OTTAWA GAGE INC,<a href='?srn=N6195' target='_self'>OTTAWA GAGE INC</a>,Allegan,True Minor,N6195,1.0,2018-04-04
 ALPHA METAL FINISHING,<a href='?srn=N1119' target='_self'>ALPHA METAL FINISHING</a>,Washtenaw,True Minor,N1119,1.0,2018-04-11
@@ -358,7 +358,7 @@ COOPER FOUNDRY INC.,<a href='?srn=B8878' target='_self'>COOPER FOUNDRY INC.</a>,
 HAWORTH INC,<a href='?srn=B7186' target='_self'>HAWORTH INC</a>,Allegan,Major,B7186,1.0,2019-10-14
 SHERWIN-WILLIAMS COMPANY,<a href='?srn=B7711' target='_self'>SHERWIN-WILLIAMS COMPANY</a>,Allegan,Major,B7711,1.0,2019-10-14
 HIGH GRADE CONCRETE PRODUCTS,<a href='?srn=N7541' target='_self'>HIGH GRADE CONCRETE PRODUCTS</a>,Oceana,True Minor,N7541,1.0,2019-07-05
-GRAND RAPIDS CHAIR COMPANY,<a href='?srn=N6791' target='_self'>GRAND RAPIDS CHAIR COMPANY</a>,Kent,Synthetic Minor,N6791,1.0,2018-03-30
+GRAND RAPIDS CHAIR COMPANY,<a href='?srn=N6791' target='_self'>GRAND RAPIDS CHAIR COMPANY</a>,Kent,Synthetic Minor,N6791,2.0,2025-06-04
 QG PRINTING II LLC,<a href='?srn=N0830' target='_self'>QG PRINTING II LLC</a>,Montcalm,Synthetic Minor,N0830,1.0,2020-02-06
 "SHINGLECYCLE, LLC","<a href='?srn=B7609' target='_self'>SHINGLECYCLE, LLC</a>",Ingham,True Minor,B7609,1.0,2020-02-03
 PENSKE LOGISTICS,<a href='?srn=P1092' target='_self'>PENSKE LOGISTICS</a>,Wayne,True Minor,P1092,1.0,2019-12-23
@@ -391,7 +391,7 @@ BODYCOTE THERMAL PROCESSING INC.,<a href='?srn=M4558' target='_self'>BODYCOTE TH
 "ST. CLAIR PACKAGING, INC.","<a href='?srn=N8239' target='_self'>ST. CLAIR PACKAGING, INC.</a>",Saint Clair,True Minor,N8239,1.0,2019-01-16
 ROCK RECYCLERS,<a href='?srn=N6837' target='_self'>ROCK RECYCLERS</a>,Monroe,True Minor,N6837,1.0,2019-01-22
 LEE TRANSPORTATION,<a href='?srn=P0952' target='_self'>LEE TRANSPORTATION</a>,Oakland,True Minor,P0952,1.0,2018-08-30
-CURTIS METAL FINISHING CO,<a href='?srn=B6455' target='_self'>CURTIS METAL FINISHING CO</a>,Macomb,Synthetic Minor,B6455,1.0,2019-01-22
+CURTIS METAL FINISHING CO,<a href='?srn=B6455' target='_self'>CURTIS METAL FINISHING CO</a>,Macomb,Synthetic Minor,B6455,2.0,2025-02-25
 AUTUMN VALLEY CREMATORY,<a href='?srn=N1359' target='_self'>AUTUMN VALLEY CREMATORY</a>,Roscommon,True Minor,N1359,1.0,2019-01-22
 ROPES COURSES INC.,<a href='?srn=P0897' target='_self'>ROPES COURSES INC.</a>,Allegan,True Minor,P0897,1.0,2019-01-22
 ROPES COURSES INCORPORATED,<a href='?srn=P0254' target='_self'>ROPES COURSES INCORPORATED</a>,Allegan,True Minor,P0254,1.0,2019-01-22
@@ -406,7 +406,7 @@ MERCURY DISPLACEMENT INDUSTRIES,<a href='?srn=N5886' target='_self'>MERCURY DISP
 UNIBAND USA,<a href='?srn=B3718' target='_self'>UNIBAND USA</a>,Kent,True Minor,B3718,1.0,2018-08-29
 DAVIDSON PLYFORMS INC,<a href='?srn=B8606' target='_self'>DAVIDSON PLYFORMS INC</a>,Kent,Synthetic Minor,B8606,1.0,2019-02-13
 "HAWORTH, INC. - BIG RAPIDS COMPONENTS-STEEL & WOOD","<a href='?srn=N5569' target='_self'>HAWORTH, INC. - BIG RAPIDS COMPONENTS-STEEL & WOOD</a>",Mecosta,Synthetic Minor,N5569,1.0,2019-02-13
-GIBRALTAR NATIONAL CORP / QUIKRETE DETROIT,<a href='?srn=B3291' target='_self'>GIBRALTAR NATIONAL CORP / QUIKRETE DETROIT</a>,Wayne,Synthetic Minor,B3291,1.0,2019-02-14
+GIBRALTAR NATIONAL CORP / QUIKRETE DETROIT,<a href='?srn=B3291' target='_self'>GIBRALTAR NATIONAL CORP / QUIKRETE DETROIT</a>,Wayne,Synthetic Minor,B3291,3.0,2026-10-30
 LAYLINE OIL & GAS LLC - MARION GAS PLANT,<a href='?srn=N6160' target='_self'>LAYLINE OIL & GAS LLC - MARION GAS PLANT</a>,Osceola,Synthetic Minor,N6160,1.0,2019-02-19
 SOUTHERN LITHOPLATE INC.,<a href='?srn=N1872' target='_self'>SOUTHERN LITHOPLATE INC.</a>,Kent,True Minor,N1872,1.0,2019-02-20
 COMPLETE FILTRATION,<a href='?srn=N2070' target='_self'>COMPLETE FILTRATION</a>,Oakland,True Minor,N2070,1.0,2018-08-30
@@ -415,11 +415,11 @@ TUSCOLA ENERGY - NIXON - GARNER RD  CPF,<a href='?srn=N7955' target='_self'>TUSC
 ALLIED FINISHING INC,<a href='?srn=B6196' target='_self'>ALLIED FINISHING INC</a>,Kent,True Minor,B6196,1.0,2018-09-07
 "ATMOSPHERE ANNEALING, LLC LANSING BASSETT FACILITY","<a href='?srn=N0478' target='_self'>ATMOSPHERE ANNEALING, LLC LANSING BASSETT FACILITY</a>",Ingham,True Minor,N0478,1.0,2018-11-05
 TRI-COUNTY CREMATION SERVICE,<a href='?srn=N1374' target='_self'>TRI-COUNTY CREMATION SERVICE</a>,Washtenaw,True Minor,N1374,1.0,2018-10-30
-DMC SINAI GRACE HOSPITAL,<a href='?srn=K1276' target='_self'>DMC SINAI GRACE HOSPITAL</a>,Wayne,Synthetic Minor,K1276,1.0,2018-11-05
+DMC SINAI GRACE HOSPITAL,<a href='?srn=K1276' target='_self'>DMC SINAI GRACE HOSPITAL</a>,Wayne,Synthetic Minor,K1276,3.0,2026-12-02
 CENTRAL MICHIGAN CREMATORY,<a href='?srn=N5686' target='_self'>CENTRAL MICHIGAN CREMATORY</a>,Calhoun,True Minor,N5686,1.0,2018-11-07
 WHISPERING PINES PET CEMETERY AND CREMATORY,<a href='?srn=P0776' target='_self'>WHISPERING PINES PET CEMETERY AND CREMATORY</a>,Washtenaw,Unknown,P0776,1.0,2018-10-17
 GEOCYCLE LLC,<a href='?srn=N8267' target='_self'>GEOCYCLE LLC</a>,Muskegon,True Minor,N8267,1.0,2018-11-09
-GLOBAL ENTERPRISES,<a href='?srn=A3037' target='_self'>GLOBAL ENTERPRISES</a>,Macomb,Synthetic Minor,A3037,1.0,2018-10-16
+GLOBAL ENTERPRISES,<a href='?srn=A3037' target='_self'>GLOBAL ENTERPRISES</a>,Macomb,Synthetic Minor,A3037,2.0,2025-10-03
 "AWREY BAKERIES, INC.","<a href='?srn=B4569' target='_self'>AWREY BAKERIES, INC.</a>",Wayne,Synthetic Minor,B4569,1.0,2018-10-12
 "LAPEER PLATING & PLASTICS, INC.","<a href='?srn=N1863' target='_self'>LAPEER PLATING & PLASTICS, INC.</a>",Lapeer,Synthetic Minor,N1863,1.0,2018-11-15
 LYONS INDUSTRIES,<a href='?srn=N5599' target='_self'>LYONS INDUSTRIES</a>,Cass,Major,N5599,1.0,2018-11-16
@@ -430,16 +430,16 @@ NORTH KENT SEWER AUTHORITY,<a href='?srn=N7940' target='_self'>NORTH KENT SEWER 
 SPECTRUM HEALTH BLODGETT CAMPUS,<a href='?srn=E6807' target='_self'>SPECTRUM HEALTH BLODGETT CAMPUS</a>,Kent,Synthetic Minor,E6807,1.0,2018-10-02
 ADMIRAL METALS,<a href='?srn=P0969' target='_self'>ADMIRAL METALS</a>,Macomb,True Minor,P0969,1.0,2018-09-28
 DOUG'S TREE AND LAWN CARE,<a href='?srn=P1117' target='_self'>DOUG'S TREE AND LAWN CARE</a>,Oakland,True Minor,P1117,1.0,2020-03-16
-CENTRAL CONVEYOR,<a href='?srn=P0982' target='_self'>CENTRAL CONVEYOR</a>,Oakland,Synthetic Minor,P0982,2.0,2024-11-19
+CENTRAL CONVEYOR,<a href='?srn=P0982' target='_self'>CENTRAL CONVEYOR</a>,Oakland,Synthetic Minor,P0982,4.0,2026-01-26
 NEENAH PAPER - MICHIGAN INC,<a href='?srn=B1470' target='_self'>NEENAH PAPER - MICHIGAN INC</a>,Alger,Major,B1470,2.0,2024-04-08
-LG ENERGY SOLUTION MICHIGAN INC.,<a href='?srn=P0087' target='_self'>LG ENERGY SOLUTION MICHIGAN INC.</a>,Allegan,True Minor,P0087,1.0,2018-09-18
+LG ENERGY SOLUTION MICHIGAN INC.,<a href='?srn=P0087' target='_self'>LG ENERGY SOLUTION MICHIGAN INC.</a>,Allegan,True Minor,P0087,3.0,2026-08-17
 WORLD CLASS EQUIPMENT COMPANY,<a href='?srn=P0761' target='_self'>WORLD CLASS EQUIPMENT COMPANY</a>,Macomb,True Minor,P0761,1.0,2018-09-18
 HOSPITAL NETWORK INC,<a href='?srn=N7127' target='_self'>HOSPITAL NETWORK INC</a>,Kalamazoo,True Minor,N7127,1.0,2018-09-13
 SACKRIDER CONSTRUCTION SERVICES LLC,<a href='?srn=N7054' target='_self'>SACKRIDER CONSTRUCTION SERVICES LLC</a>,Emmet,True Minor,N7054,1.0,2018-09-11
 "HERMAN MILLER, INC","<a href='?srn=B6001' target='_self'>HERMAN MILLER, INC</a>",Ottawa,Synthetic Minor,B6001,1.0,2018-09-11
 "MORGAN OLSON, LLC","<a href='?srn=N0879' target='_self'>MORGAN OLSON, LLC</a>",Saint Joseph,Major,N0879,1.0,2018-12-12
 VAN ELDEREN INC,<a href='?srn=N5140' target='_self'>VAN ELDEREN INC</a>,Allegan,True Minor,N5140,1.0,2019-02-22
-PHOENIX CREMATION SERVICES,<a href='?srn=N7554' target='_self'>PHOENIX CREMATION SERVICES</a>,Muskegon,True Minor,N7554,1.0,2019-02-26
+PHOENIX CREMATION SERVICES,<a href='?srn=N7554' target='_self'>PHOENIX CREMATION SERVICES</a>,Muskegon,True Minor,N7554,2.0,2025-01-08
 MARTIN PRODUCTS CO,<a href='?srn=N1152' target='_self'>MARTIN PRODUCTS CO</a>,Saint Joseph,True Minor,N1152,1.0,2018-06-06
 MONROE CO ANIMAL CONTROL,<a href='?srn=N6543' target='_self'>MONROE CO ANIMAL CONTROL</a>,Monroe,True Minor,N6543,1.0,2019-06-05
 LECO CORP,<a href='?srn=A0394' target='_self'>LECO CORP</a>,Berrien,True Minor,A0394,1.0,2019-05-02
@@ -448,7 +448,7 @@ CARL SCHLEGEL INC,<a href='?srn=P0290' target='_self'>CARL SCHLEGEL INC</a>,Clin
 RIVORE METALS,<a href='?srn=P1017' target='_self'>RIVORE METALS</a>,Oakland,True Minor,P1017,1.0,2019-05-03
 "LES MILLER & SONS AGGREGATES, INC.","<a href='?srn=N7361' target='_self'>LES MILLER & SONS AGGREGATES, INC.</a>",Clinton,True Minor,N7361,1.0,2018-07-17
 MESSINA TRUCKING INC,<a href='?srn=N2613' target='_self'>MESSINA TRUCKING INC</a>,Macomb,True Minor,N2613,1.0,2019-05-08
-UFP TECHNOLOGIES,<a href='?srn=A2416' target='_self'>UFP TECHNOLOGIES</a>,Kent,Synthetic Minor,A2416,1.0,2018-07-11
+UFP TECHNOLOGIES,<a href='?srn=A2416' target='_self'>UFP TECHNOLOGIES</a>,Kent,Synthetic Minor,A2416,2.0,2025-05-15
 "LAKELAND MILLS, INC.","<a href='?srn=N7347' target='_self'>LAKELAND MILLS, INC.</a>",Montcalm,True Minor,N7347,1.0,2019-05-17
 SRS FIBERGLASS PRODUCTS,<a href='?srn=A4298' target='_self'>SRS FIBERGLASS PRODUCTS</a>,Muskegon,True Minor,A4298,1.0,2019-05-20
 COBRA - STATE MARION & RIVERSIDE 14-36,<a href='?srn=P0562' target='_self'>COBRA - STATE MARION & RIVERSIDE 14-36</a>,Missaukee,True Minor,P0562,1.0,2019-05-31
@@ -457,7 +457,7 @@ TUSCOLA ENERGY INC - WALAT 6-11,<a href='?srn=P0202' target='_self'>TUSCOLA ENER
 "ACTEX, INC.","<a href='?srn=N1650' target='_self'>ACTEX, INC.</a>",Oakland,True Minor,N1650,1.0,2019-06-05
 INDUCTOHEAT INC.,<a href='?srn=A5159' target='_self'>INDUCTOHEAT INC.</a>,Oakland,True Minor,A5159,1.0,2019-02-27
 TRMI,<a href='?srn=N2354' target='_self'>TRMI</a>,Calhoun,Synthetic Minor,N2354,1.0,2019-06-06
-PIONEER CABINETRY INC,<a href='?srn=N2664' target='_self'>PIONEER CABINETRY INC</a>,Genesee,Synthetic Minor,N2664,1.0,2019-06-07
+PIONEER CABINETRY INC,<a href='?srn=N2664' target='_self'>PIONEER CABINETRY INC</a>,Genesee,Synthetic Minor,N2664,2.0,2025-07-02
 UNIVERSITY MI DEARBORN,<a href='?srn=K5375' target='_self'>UNIVERSITY MI DEARBORN</a>,Wayne,Synthetic Minor,K5375,1.0,2018-06-21
 "NORTRU, LLC","<a href='?srn=N0731' target='_self'>NORTRU, LLC</a>",Wayne,Synthetic Minor,N0731,1.0,2019-06-11
 GEORGIA PACIFIC CHEMICALS LLC,<a href='?srn=N1237' target='_self'>GEORGIA PACIFIC CHEMICALS LLC</a>,Crawford,Synthetic Minor,N1237,1.0,2018-06-20
@@ -472,12 +472,12 @@ MICHIGAN WOOD FUELS LLC,<a href='?srn=N7729' target='_self'>MICHIGAN WOOD FUELS 
 SIGNATURE CABINETRY AND MILLWORK,<a href='?srn=N5962' target='_self'>SIGNATURE CABINETRY AND MILLWORK</a>,Allegan,True Minor,N5962,1.0,2019-04-27
 J. H. CAMPBELL PLANT,<a href='?srn=B2835' target='_self'>J. H. CAMPBELL PLANT</a>,Ottawa,Major,B2835,1.0,2019-04-25
 ADVANCED ARCHITECTUAL PRODUCTS,<a href='?srn=P0686' target='_self'>ADVANCED ARCHITECTUAL PRODUCTS</a>,Allegan,Synthetic Minor,P0686,1.0,2019-04-22
-YEAGER PAVING MATERIALS LLC,<a href='?srn=P0443' target='_self'>YEAGER PAVING MATERIALS LLC</a>,Saginaw,Synthetic Minor,P0443,1.0,2018-08-29
+YEAGER PAVING MATERIALS LLC,<a href='?srn=P0443' target='_self'>YEAGER PAVING MATERIALS LLC</a>,Saginaw,Synthetic Minor,P0443,2.0,2025-10-16
 FFT COMPOSITES,<a href='?srn=P0887' target='_self'>FFT COMPOSITES</a>,Saint Joseph,Synthetic Minor,P0887,1.0,2019-03-12
 OUR DAILY BREAD MINISTRIES,<a href='?srn=P1003' target='_self'>OUR DAILY BREAD MINISTRIES</a>,Kent,True Minor,P1003,1.0,2019-03-22
-"JVISFH, LLC","<a href='?srn=P0293' target='_self'>JVISFH, LLC</a>",Oakland,Synthetic Minor,P0293,1.0,2019-03-22
+"JVISFH, LLC","<a href='?srn=P0293' target='_self'>JVISFH, LLC</a>",Oakland,Synthetic Minor,P0293,3.0,2026-08-03
 LAFATA ENTERPRISES INC.,<a href='?srn=B7625' target='_self'>LAFATA ENTERPRISES INC.</a>,Macomb,Major,B7625,1.0,2019-03-25
-MORSE HEMCO INC,<a href='?srn=A5948' target='_self'>MORSE HEMCO INC</a>,Ottawa,True Minor,A5948,1.0,2018-08-24
+MORSE HEMCO INC,<a href='?srn=A5948' target='_self'>MORSE HEMCO INC</a>,Ottawa,True Minor,A5948,2.0,2025-09-23
 "KENT QUALITY FOODS, INC.","<a href='?srn=E4842' target='_self'>KENT QUALITY FOODS, INC.</a>",Kent,True Minor,E4842,1.0,2018-08-21
 ELECTRO CHEMICAL FINISHING,<a href='?srn=N6520' target='_self'>ELECTRO CHEMICAL FINISHING</a>,Kent,True Minor,N6520,1.0,2018-08-15
 CLOVERLAND ELECTRIC COOPERATIVE - DAFTER,<a href='?srn=B6107' target='_self'>CLOVERLAND ELECTRIC COOPERATIVE - DAFTER</a>,Chippewa,Synthetic Minor,B6107,1.0,2019-03-26
@@ -499,7 +499,7 @@ HEAT TREATING SERVICES CORP - PLANT 3,<a href='?srn=N6726' target='_self'>HEAT T
 KENDRICK PLASTICS,<a href='?srn=N1786' target='_self'>KENDRICK PLASTICS</a>,Kent,Synthetic Minor,N1786,1.0,2019-04-12
 PORT CITY ARCHITECTURAL SIGNAGE,<a href='?srn=P0542' target='_self'>PORT CITY ARCHITECTURAL SIGNAGE</a>,Muskegon,True Minor,P0542,1.0,2019-06-05
 "MAYZIE, INC. DBA PET PASSAGES","<a href='?srn=P1112' target='_self'>MAYZIE, INC. DBA PET PASSAGES</a>",Oakland,True Minor,P1112,1.0,2021-08-10
-PIONEER METAL FINISHING INDUSTRIAL HWY,<a href='?srn=N5747' target='_self'>PIONEER METAL FINISHING INDUSTRIAL HWY</a>,Macomb,Synthetic Minor,N5747,1.0,2020-03-17
+PIONEER METAL FINISHING INDUSTRIAL HWY,<a href='?srn=N5747' target='_self'>PIONEER METAL FINISHING INDUSTRIAL HWY</a>,Macomb,Synthetic Minor,N5747,2.0,2026-07-15
 "VERRETTE MATERIALS, INC","<a href='?srn=P0950' target='_self'>VERRETTE MATERIALS, INC</a>",Menominee,True Minor,P0950,2.0,2024-05-02
 NORTHLAND CASTINGS CORP,<a href='?srn=N6310' target='_self'>NORTHLAND CASTINGS CORP</a>,Oceana,True Minor,N6310,1.0,2022-08-12
 KRAUSE VETERINARY CLINIC,<a href='?srn=P1160' target='_self'>KRAUSE VETERINARY CLINIC</a>,Macomb,True Minor,P1160,1.0,2022-08-16
@@ -533,7 +533,7 @@ CONSUMERS ENERGY - MUSKEGON RIVER COMPRESSOR STAT,<a href='?srn=N2901' target='_
 ARVRON INC,<a href='?srn=N5296' target='_self'>ARVRON INC</a>,Kent,Synthetic Minor,N5296,1.0,2023-01-13
 "ELMER'S CRAN AND DOZER, INC.","<a href='?srn=P1196' target='_self'>ELMER'S CRAN AND DOZER, INC.</a>",Grand Traverse,Unknown,P1196,1.0,2022-08-12
 HUDSONVILLE CREAMERY,<a href='?srn=N2499' target='_self'>HUDSONVILLE CREAMERY</a>,Allegan,Unknown,N2499,1.0,2022-08-11
-HOLLAND ALLOYS INC,<a href='?srn=N6933' target='_self'>HOLLAND ALLOYS INC</a>,Ottawa,True Minor,N6933,1.0,2022-08-10
+HOLLAND ALLOYS INC,<a href='?srn=N6933' target='_self'>HOLLAND ALLOYS INC</a>,Ottawa,True Minor,N6933,2.0,2025-08-06
 TRENDWAY CORPORATION,<a href='?srn=B7098' target='_self'>TRENDWAY CORPORATION</a>,Ottawa,Synthetic Minor,B7098,1.0,2022-08-05
 AISIN TECHNICAL CENTER OF AMERICA INC.,<a href='?srn=N8232' target='_self'>AISIN TECHNICAL CENTER OF AMERICA INC.</a>,Washtenaw,Synthetic Minor,N8232,1.0,2022-05-04
 "VICINITY ENERGY GRAND RAPIDS, LLC","<a href='?srn=B2838' target='_self'>VICINITY ENERGY GRAND RAPIDS, LLC</a>",Kent,Major,B2838,1.0,2022-05-05
@@ -566,19 +566,19 @@ NU-WOOL COMPANY INC,<a href='?srn=N7509' target='_self'>NU-WOOL COMPANY INC</a>,
 CELLULOSE MATERIAL SOLUTIONS,<a href='?srn=N7756' target='_self'>CELLULOSE MATERIAL SOLUTIONS</a>,Ottawa,True Minor,N7756,1.0,2022-08-02
 ALTER TRADING CORPORATION,<a href='?srn=N3753' target='_self'>ALTER TRADING CORPORATION</a>,Dickinson,True Minor,N3753,1.0,2023-01-19
 ALEDA E LUTZ VA MEDICAL,<a href='?srn=K2899' target='_self'>ALEDA E LUTZ VA MEDICAL</a>,Saginaw,True Minor,K2899,1.0,2023-01-30
-PLASTATECH ENGINEERING LTD,<a href='?srn=N1749' target='_self'>PLASTATECH ENGINEERING LTD</a>,Saginaw,Synthetic Minor,N1749,1.0,2023-02-07
+PLASTATECH ENGINEERING LTD,<a href='?srn=N1749' target='_self'>PLASTATECH ENGINEERING LTD</a>,Saginaw,Synthetic Minor,N1749,2.0,2026-10-13
 UNILOCK INC,<a href='?srn=N7621' target='_self'>UNILOCK INC</a>,Livingston,True Minor,N7621,1.0,2023-07-10
 EASTERN MI UNIVERSITY,<a href='?srn=H5877' target='_self'>EASTERN MI UNIVERSITY</a>,Washtenaw,Synthetic Minor,H5877,1.0,2023-07-11
 RAPID PACKAGING CORP,<a href='?srn=P0118' target='_self'>RAPID PACKAGING CORP</a>,Kent,True Minor,P0118,1.0,2023-07-12
 COFFEE BEANERY LTD,<a href='?srn=N2491' target='_self'>COFFEE BEANERY LTD</a>,Genesee,True Minor,N2491,1.0,2023-07-13
 "DETROIT WILBERT CREMATION SERVICES EAST, LLC","<a href='?srn=N7548' target='_self'>DETROIT WILBERT CREMATION SERVICES EAST, LLC</a>",Macomb,True Minor,N7548,1.0,2023-07-17
 "ADVANCE PLATING & FINISHING, INC.","<a href='?srn=A2575' target='_self'>ADVANCE PLATING & FINISHING, INC.</a>",Kent,True Minor,A2575,1.0,2023-07-18
-CENTURY FOUNDRY INC,<a href='?srn=N7027' target='_self'>CENTURY FOUNDRY INC</a>,Muskegon,True Minor,N7027,1.0,2023-07-21
+CENTURY FOUNDRY INC,<a href='?srn=N7027' target='_self'>CENTURY FOUNDRY INC</a>,Muskegon,True Minor,N7027,2.0,2026-02-24
 "CARMEUSE LIME INC,  RIVER ROUGE OPERATION","<a href='?srn=B2169' target='_self'>CARMEUSE LIME INC,  RIVER ROUGE OPERATION</a>",Wayne,Major,B2169,1.0,2023-07-27
 MERIDIAN BRICK,<a href='?srn=A6497' target='_self'>MERIDIAN BRICK</a>,Shiawassee,Major,A6497,1.0,2023-07-28
 KALAMAZOO METAL RECYCLERS,<a href='?srn=N1373' target='_self'>KALAMAZOO METAL RECYCLERS</a>,Kalamazoo,True Minor,N1373,1.0,2023-08-14
 PAYNE & DOLAN INC  C25,<a href='?srn=N6297' target='_self'>PAYNE & DOLAN INC  C25</a>,Delta,Synthetic Minor,N6297,1.0,2023-08-09
-BULK GUYS LLC,<a href='?srn=P1383' target='_self'>BULK GUYS LLC</a>,Saint Clair,True Minor,P1383,2.0,2024-03-19
+BULK GUYS LLC,<a href='?srn=P1383' target='_self'>BULK GUYS LLC</a>,Saint Clair,True Minor,P1383,4.0,2026-08-04
 PORTERCORP,<a href='?srn=P1373' target='_self'>PORTERCORP</a>,Ottawa,True Minor,P1373,1.0,2023-05-15
 GEORGE P JOHNSON,<a href='?srn=P1345' target='_self'>GEORGE P JOHNSON</a>,Oakland,True Minor,P1345,1.0,2023-05-08
 SANDMAN TRUCKING,<a href='?srn=P1316' target='_self'>SANDMAN TRUCKING</a>,Barry,Unknown,P1316,1.0,2022-10-11
@@ -614,18 +614,18 @@ DECC CO INC,<a href='?srn=N3751' target='_self'>DECC CO INC</a>,Kent,Synthetic M
 CHAMPAGNE & MARX EXCAVATING  INC,<a href='?srn=N5531' target='_self'>CHAMPAGNE & MARX EXCAVATING  INC</a>,Saginaw,True Minor,N5531,1.0,2023-04-19
 DEPOR INDUSTRIES,<a href='?srn=N7599' target='_self'>DEPOR INDUSTRIES</a>,Oakland,Synthetic Minor,N7599,1.0,2023-04-25
 DEXTER FASTENER TECHNOLOGIES INC.,<a href='?srn=N7596' target='_self'>DEXTER FASTENER TECHNOLOGIES INC.</a>,Washtenaw,True Minor,N7596,1.0,2023-04-26
-"BEACON RECYCLING, INC.","<a href='?srn=P1231' target='_self'>BEACON RECYCLING, INC.</a>",Muskegon,Unknown,P1231,1.0,2023-05-01
+"BEACON RECYCLING, INC.","<a href='?srn=P1231' target='_self'>BEACON RECYCLING, INC.</a>",Muskegon,Unknown,P1231,2.0,2026-03-26
 "MICHIGAN CUSTOM PACKAGING, LLC","<a href='?srn=A2448' target='_self'>MICHIGAN CUSTOM PACKAGING, LLC</a>",Kent,Synthetic Minor,A2448,1.0,2023-05-01
 TECH LINE PRODUCTS,<a href='?srn=N5541' target='_self'>TECH LINE PRODUCTS</a>,Muskegon,Synthetic Minor,N5541,1.0,2023-05-01
 "DUNN PAPER, INC.","<a href='?srn=A6218' target='_self'>DUNN PAPER, INC.</a>",Saint Clair,Synthetic Minor,A6218,1.0,2023-05-03
 MACKENZIE RECYCLING CORP,<a href='?srn=P0105' target='_self'>MACKENZIE RECYCLING CORP</a>,Ingham,True Minor,P0105,1.0,2023-05-04
-DE SAEGHER ENERGY LLC,<a href='?srn=P1256' target='_self'>DE SAEGHER ENERGY LLC</a>,Gratiot,Unknown,P1256,2.0,2024-10-15
+DE SAEGHER ENERGY LLC,<a href='?srn=P1256' target='_self'>DE SAEGHER ENERGY LLC</a>,Gratiot,Unknown,P1256,3.0,2024-10-15
 "GREAT LAKES FUSION, LLC","<a href='?srn=P0526' target='_self'>GREAT LAKES FUSION, LLC</a>",Shiawassee,True Minor,P0526,1.0,2023-05-09
 GRUPO ANTOLIN HOWELL,<a href='?srn=N2198' target='_self'>GRUPO ANTOLIN HOWELL</a>,Livingston,Synthetic Minor,N2198,1.0,2023-05-09
 EMERALD GRAPHICS INC,<a href='?srn=N3044' target='_self'>EMERALD GRAPHICS INC</a>,Kent,Synthetic Minor,N3044,1.0,2023-05-12
-ANDRONACO INDUSTRIES,<a href='?srn=P0361' target='_self'>ANDRONACO INDUSTRIES</a>,Kent,True Minor,P0361,1.0,2023-05-15
+ANDRONACO INDUSTRIES,<a href='?srn=P0361' target='_self'>ANDRONACO INDUSTRIES</a>,Kent,True Minor,P0361,2.0,2026-06-03
 ANDRONACO INDUSTRIES,<a href='?srn=N5535' target='_self'>ANDRONACO INDUSTRIES</a>,Kent,Synthetic Minor,N5535,1.0,2023-05-15
-"ALCO PRODUCTS, LLC","<a href='?srn=N8308' target='_self'>ALCO PRODUCTS, LLC</a>",Wayne,True Minor,N8308,1.0,2023-05-18
+"ALCO PRODUCTS, LLC","<a href='?srn=N8308' target='_self'>ALCO PRODUCTS, LLC</a>",Wayne,True Minor,N8308,2.0,2026-04-13
 ACE-SAGINAW PAVING COMPANY - PLANT 9,<a href='?srn=N1580' target='_self'>ACE-SAGINAW PAVING COMPANY - PLANT 9</a>,Saginaw,Synthetic Minor,N1580,1.0,2023-06-14
 AGGREGATE RESOURCES,<a href='?srn=B6114' target='_self'>AGGREGATE RESOURCES</a>,Kalamazoo,True Minor,B6114,1.0,2023-06-22
 LAKELAND MEDICAL CENTER (FORMER MEMORIAL HOSPITAL),<a href='?srn=C5704' target='_self'>LAKELAND MEDICAL CENTER (FORMER MEMORIAL HOSPITAL)</a>,Berrien,Synthetic Minor,C5704,1.0,2023-06-29
@@ -654,7 +654,7 @@ SEBEWAING LIGHT AND WATER DEPT.,<a href='?srn=N2726' target='_self'>SEBEWAING LI
 OMIMEX ENERGY - WHITE RIVER PRODUCTION LLC,<a href='?srn=P1173' target='_self'>OMIMEX ENERGY - WHITE RIVER PRODUCTION LLC</a>,Muskegon,True Minor,P1173,1.0,2021-03-29
 OMIMEX ENERGY- CLAYBANKS 2 FACILITY,<a href='?srn=N2096' target='_self'>OMIMEX ENERGY- CLAYBANKS 2 FACILITY</a>,Oceana,Synthetic Minor,N2096,1.0,2021-03-29
 GREAT LAKES RUBBER CO INC,<a href='?srn=B8919' target='_self'>GREAT LAKES RUBBER CO INC</a>,Oakland,Synthetic Minor,B8919,1.0,2021-04-16
-QUAKER HOUGHTON,<a href='?srn=A7513' target='_self'>QUAKER HOUGHTON</a>,Wayne,True Minor,A7513,1.0,2021-04-29
+QUAKER HOUGHTON,<a href='?srn=A7513' target='_self'>QUAKER HOUGHTON</a>,Wayne,True Minor,A7513,2.0,2025-10-09
 FORD MOTOR CO/ WAYNE COMPLEX,<a href='?srn=A8650' target='_self'>FORD MOTOR CO/ WAYNE COMPLEX</a>,Wayne,Major,A8650,1.0,2021-05-06
 "TOP GRADE AGGREGATES, LLC","<a href='?srn=E2842' target='_self'>TOP GRADE AGGREGATES, LLC</a>",Kalamazoo,True Minor,E2842,1.0,2021-05-06
 "ELITE CUSTOM CRUSHING, LLC","<a href='?srn=P1011' target='_self'>ELITE CUSTOM CRUSHING, LLC</a>",Midland,True Minor,P1011,1.0,2021-05-10
@@ -662,13 +662,13 @@ ASSOCIATED CONSTRUCTORS LLC,<a href='?srn=N7162' target='_self'>ASSOCIATED CONST
 ASSOCIATED CONSTRUCTORS LLC,<a href='?srn=N6667' target='_self'>ASSOCIATED CONSTRUCTORS LLC</a>,Marquette,True Minor,N6667,1.0,2021-05-10
 ARAUCO NORTH AMERICA,<a href='?srn=P0699' target='_self'>ARAUCO NORTH AMERICA</a>,Crawford,Major,P0699,1.0,2021-05-11
 MARSH PLATING CORPORATION,<a href='?srn=B2576' target='_self'>MARSH PLATING CORPORATION</a>,Washtenaw,True Minor,B2576,1.0,2021-05-11
-INTERNATIONAL AUTOMOTIVE COMPONENTS,<a href='?srn=B6625' target='_self'>INTERNATIONAL AUTOMOTIVE COMPONENTS</a>,Saint Clair,Synthetic Minor,B6625,1.0,2021-05-12
+INTERNATIONAL AUTOMOTIVE COMPONENTS,<a href='?srn=B6625' target='_self'>INTERNATIONAL AUTOMOTIVE COMPONENTS</a>,Saint Clair,Synthetic Minor,B6625,2.0,2026-04-22
 "RIETH RILEY CONSTRUCTION CO., INC.","<a href='?srn=B1646' target='_self'>RIETH RILEY CONSTRUCTION CO., INC.</a>",Eaton,Synthetic Minor,B1646,1.0,2021-06-14
 DELTA OIL COMPANY - AVERY 24/31,<a href='?srn=N6070' target='_self'>DELTA OIL COMPANY - AVERY 24/31</a>,Montmorency,Synthetic Minor,N6070,1.0,2020-12-02
 "NORBROOK PLATING, INC.","<a href='?srn=B6660' target='_self'>NORBROOK PLATING, INC.</a>",Macomb,True Minor,B6660,1.0,2020-11-30
 CARBON GREEN BIOENERGY,<a href='?srn=N7412' target='_self'>CARBON GREEN BIOENERGY</a>,Barry,Synthetic Minor,N7412,2.0,2023-11-27
 MICHIGAN PAVING & MATERIALS CO.,<a href='?srn=N0758' target='_self'>MICHIGAN PAVING & MATERIALS CO.</a>,Kent,Synthetic Minor,N0758,1.0,2020-11-19
-"CONFORMANCE COATING AND PROTOTYPE, INC","<a href='?srn=N0871' target='_self'>CONFORMANCE COATING AND PROTOTYPE, INC</a>",Saint Clair,Synthetic Minor,N0871,1.0,2020-04-03
+"CONFORMANCE COATING AND PROTOTYPE, INC","<a href='?srn=N0871' target='_self'>CONFORMANCE COATING AND PROTOTYPE, INC</a>",Saint Clair,Synthetic Minor,N0871,3.0,2026-06-09
 MOTOR PRODUCTS - A DIVISION OF ALLIED MOTION TECH.,<a href='?srn=H2781' target='_self'>MOTOR PRODUCTS - A DIVISION OF ALLIED MOTION TECH.</a>,Shiawassee,Synthetic Minor,H2781,3.0,2023-11-08
 DEVEREAUX SAWMILL,<a href='?srn=N2157' target='_self'>DEVEREAUX SAWMILL</a>,Ionia,True Minor,N2157,1.0,2020-04-10
 FIBER BY PRODUCTS CORP,<a href='?srn=N7708' target='_self'>FIBER BY PRODUCTS CORP</a>,Saint Joseph,True Minor,N7708,1.0,2020-04-20
@@ -680,32 +680,32 @@ ADVANCE PACKAGING CORPORATION,<a href='?srn=N7771' target='_self'>ADVANCE PACKAG
 COSMA CASTING MICHIGAN,<a href='?srn=N8223' target='_self'>COSMA CASTING MICHIGAN</a>,Calhoun,Synthetic Minor,N8223,1.0,2020-08-14
 "LENOX CREMATION SERVICES OF MICHIGAN, INC","<a href='?srn=P0746' target='_self'>LENOX CREMATION SERVICES OF MICHIGAN, INC</a>",Saint Clair,True Minor,P0746,1.0,2020-08-18
 IRON CITY ENTERPRISES INC.,<a href='?srn=N3931' target='_self'>IRON CITY ENTERPRISES INC.</a>,Menominee,True Minor,N3931,1.0,2020-08-21
-"A & K FINISHING, INC.","<a href='?srn=N5155' target='_self'>A & K FINISHING, INC.</a>",Kent,Synthetic Minor,N5155,2.0,2024-11-14
+"A & K FINISHING, INC.","<a href='?srn=N5155' target='_self'>A & K FINISHING, INC.</a>",Kent,Synthetic Minor,N5155,3.0,2024-11-14
 PET & ANIMAL CREMATION EXCHANGE,<a href='?srn=P0993' target='_self'>PET & ANIMAL CREMATION EXCHANGE</a>,Macomb,True Minor,P0993,1.0,2020-08-25
 ASCENSION ST. JOHN HOSPITAL,<a href='?srn=M1812' target='_self'>ASCENSION ST. JOHN HOSPITAL</a>,Wayne,Synthetic Minor,M1812,2.0,2026-09-09
 CLARIOS APS PRODUCTION,<a href='?srn=P0194' target='_self'>CLARIOS APS PRODUCTION</a>,Allegan,Synthetic Minor,P0194,2.0,2024-08-02
 GMI - HMA PLANT 19,<a href='?srn=B7068' target='_self'>GMI - HMA PLANT 19</a>,Lenawee,Synthetic Minor,B7068,3.0,2024-08-02
 "LAKE PAINTING, INC.","<a href='?srn=N8056' target='_self'>LAKE PAINTING, INC.</a>",Midland,True Minor,N8056,1.0,2020-09-15
 ZF AXLE DRIVES MARYSVILLE,<a href='?srn=N7795' target='_self'>ZF AXLE DRIVES MARYSVILLE</a>,Saint Clair,Synthetic Minor,N7795,1.0,2020-09-16
-US ENERGY DISTRIBUTION LLC - NOVI TERMINAL,<a href='?srn=B2881' target='_self'>US ENERGY DISTRIBUTION LLC - NOVI TERMINAL</a>,Oakland,Synthetic Minor,B2881,2.0,2023-10-02
+US ENERGY DISTRIBUTION LLC - NOVI TERMINAL,<a href='?srn=B2881' target='_self'>US ENERGY DISTRIBUTION LLC - NOVI TERMINAL</a>,Oakland,Synthetic Minor,B2881,4.0,2026-09-15
 K & W LANDFILL INC,<a href='?srn=N6039' target='_self'>K & W LANDFILL INC</a>,Ontonagon,Major,N6039,1.0,2020-09-22
 DAFTER SANITARY LANDFILL INC,<a href='?srn=N6033' target='_self'>DAFTER SANITARY LANDFILL INC</a>,Chippewa,Major,N6033,1.0,2020-09-22
 MICHIGAN ENVIRONS INC,<a href='?srn=N6037' target='_self'>MICHIGAN ENVIRONS INC</a>,Menominee,Major,N6037,1.0,2020-09-22
 MID MICHIGAN CRUSHING & RECYCLING LLC-FENTON,<a href='?srn=P0294' target='_self'>MID MICHIGAN CRUSHING & RECYCLING LLC-FENTON</a>,Genesee,True Minor,P0294,1.0,2020-09-25
-OAKLAND CO. SERVICE CENTER,<a href='?srn=G5252' target='_self'>OAKLAND CO. SERVICE CENTER</a>,Oakland,Synthetic Minor,G5252,1.0,2020-09-25
+OAKLAND CO. SERVICE CENTER,<a href='?srn=G5252' target='_self'>OAKLAND CO. SERVICE CENTER</a>,Oakland,Synthetic Minor,G5252,2.0,2025-12-11
 WYOMING ASPHALT PAVING INC,<a href='?srn=N3626' target='_self'>WYOMING ASPHALT PAVING INC</a>,Van Buren,Synthetic Minor,N3626,1.0,2020-09-28
 "CADILLAC ASPHALT, L.L.C., CLARKSTON","<a href='?srn=B4287' target='_self'>CADILLAC ASPHALT, L.L.C., CLARKSTON</a>",Oakland,Synthetic Minor,B4287,1.0,2020-09-28
 AVL POWERTRAIN ENGINEERING,<a href='?srn=N6989' target='_self'>AVL POWERTRAIN ENGINEERING</a>,Washtenaw,Major,N6989,1.0,2020-09-30
 MAGNA MIRRORS CORPORATION,<a href='?srn=N1781' target='_self'>MAGNA MIRRORS CORPORATION</a>,Ottawa,Synthetic Minor,N1781,2.0,2024-07-02
-CARMEUSE LIME & STONE DRUMMOND ISLAND,<a href='?srn=B2362' target='_self'>CARMEUSE LIME & STONE DRUMMOND ISLAND</a>,Chippewa,True Minor,B2362,1.0,2021-06-17
+CARMEUSE LIME & STONE DRUMMOND ISLAND,<a href='?srn=B2362' target='_self'>CARMEUSE LIME & STONE DRUMMOND ISLAND</a>,Chippewa,True Minor,B2362,3.0,2025-10-07
 PEERLESS METAL POWDERS & ABRASIVES,<a href='?srn=M3754' target='_self'>PEERLESS METAL POWDERS & ABRASIVES</a>,Wayne,True Minor,M3754,1.0,2021-06-24
 WIL-KAST INC,<a href='?srn=N7534' target='_self'>WIL-KAST INC</a>,Kent,True Minor,N7534,1.0,2021-06-28
 DICK HUVAERE AUTO BODY REPAIR SHOP,<a href='?srn=P0680' target='_self'>DICK HUVAERE AUTO BODY REPAIR SHOP</a>,Macomb,Synthetic Minor,P0680,1.0,2021-09-27
-CORIUM INTERNATIONAL INC.,<a href='?srn=P0308' target='_self'>CORIUM INTERNATIONAL INC.</a>,Kent,True Minor,P0308,1.0,2021-10-04
+CORIUM INTERNATIONAL INC.,<a href='?srn=P0308' target='_self'>CORIUM INTERNATIONAL INC.</a>,Kent,True Minor,P0308,2.0,2026-03-20
 ADM GRAIN COMPANY - WEBBERVILLE,<a href='?srn=B8863' target='_self'>ADM GRAIN COMPANY - WEBBERVILLE</a>,Ingham,True Minor,B8863,1.0,2021-10-04
 "ACRA CAST, INC.","<a href='?srn=N0940' target='_self'>ACRA CAST, INC.</a>",Bay,True Minor,N0940,1.0,2021-10-07
 "GREAT LAKES AGGREGATES, TAYLOR PLANT","<a href='?srn=B4686' target='_self'>GREAT LAKES AGGREGATES, TAYLOR PLANT</a>",Wayne,Synthetic Minor,B4686,1.0,2021-10-07
-PLASTIC PLATE INC,<a href='?srn=B6138' target='_self'>PLASTIC PLATE INC</a>,Kent,Synthetic Minor,B6138,1.0,2021-10-08
+PLASTIC PLATE INC,<a href='?srn=B6138' target='_self'>PLASTIC PLATE INC</a>,Kent,Synthetic Minor,B6138,2.0,2025-09-18
 A LINDBERG & SONS INC #48-99,<a href='?srn=N6717' target='_self'>A LINDBERG & SONS INC #48-99</a>,Marquette,True Minor,N6717,1.0,2021-10-08
 OAKLAND UNIVERSITY,<a href='?srn=N3422' target='_self'>OAKLAND UNIVERSITY</a>,Oakland,Synthetic Minor,N3422,1.0,2021-10-12
 WEST MICHIGAN STRIPPING,<a href='?srn=P1229' target='_self'>WEST MICHIGAN STRIPPING</a>,Kent,True Minor,P1229,1.0,2021-10-21
@@ -726,25 +726,25 @@ DTE GAS CO. - BELLE RIVER MILLS COMPRESSOR STATION,<a href='?srn=B6478' target='
 "MARCELLUS METALCASTERS, INC.","<a href='?srn=P0759' target='_self'>MARCELLUS METALCASTERS, INC.</a>",Cass,Unknown,P0759,1.0,2022-03-23
 AJAX METAL PROCESSING INC.,<a href='?srn=B5830' target='_self'>AJAX METAL PROCESSING INC.</a>,Wayne,Major,B5830,1.0,2022-04-12
 ALUDYNE,<a href='?srn=B2864' target='_self'>ALUDYNE</a>,Gratiot,True Minor,B2864,2.0,2024-02-20
-SUPERIOR ASPHALT,<a href='?srn=P1162' target='_self'>SUPERIOR ASPHALT</a>,Kent,True Minor,P1162,1.0,2022-04-14
+SUPERIOR ASPHALT,<a href='?srn=P1162' target='_self'>SUPERIOR ASPHALT</a>,Kent,True Minor,P1162,2.0,2025-12-08
 SEBRIGHT PRODUCTS INC.,<a href='?srn=P0401' target='_self'>SEBRIGHT PRODUCTS INC.</a>,Allegan,Unknown,P0401,1.0,2022-04-15
 INNOTEC,<a href='?srn=P1126' target='_self'>INNOTEC</a>,Ottawa,True Minor,P1126,1.0,2022-04-15
 "EAST JORDAN FOUNDRY, LLC","<a href='?srn=N6052' target='_self'>EAST JORDAN FOUNDRY, LLC</a>",Antrim,Major,N6052,1.0,2022-04-22
-IRWIN SEATING COMPANY,<a href='?srn=B0333' target='_self'>IRWIN SEATING COMPANY</a>,Kent,True Minor,B0333,1.0,2021-09-30
+IRWIN SEATING COMPANY,<a href='?srn=B0333' target='_self'>IRWIN SEATING COMPANY</a>,Kent,True Minor,B0333,2.0,2026-08-11
 AZON USA INC,<a href='?srn=N3124' target='_self'>AZON USA INC</a>,Kalamazoo,True Minor,N3124,1.0,2021-09-24
 "CENTENNIAL COATINGS, LLC","<a href='?srn=A5814' target='_self'>CENTENNIAL COATINGS, LLC</a>",Ottawa,True Minor,A5814,1.0,2021-07-12
 "HUTCHINSON ANTIVIBRATION SYSTEMS, INC.","<a href='?srn=E5094' target='_self'>HUTCHINSON ANTIVIBRATION SYSTEMS, INC.</a>",Kent,Major,E5094,2.0,2024-10-08
 LAKELAND MONROE GROUP - PLANT 2,<a href='?srn=N7645' target='_self'>LAKELAND MONROE GROUP - PLANT 2</a>,Kent,Synthetic Minor,N7645,2.0,2024-07-09
 "BUCKEYE TERMINALS, LLC-MARSHALL TERMINAL","<a href='?srn=B9052' target='_self'>BUCKEYE TERMINALS, LLC-MARSHALL TERMINAL</a>",Calhoun,Synthetic Minor,B9052,1.0,2021-07-19
 "COMPASSIONATE ADVISORS-PINCANNA, LLC","<a href='?srn=P1098' target='_self'>COMPASSIONATE ADVISORS-PINCANNA, LLC</a>",Bay,True Minor,P1098,1.0,2021-07-23
-STATE HEAT TREATING COMPANY,<a href='?srn=P1208' target='_self'>STATE HEAT TREATING COMPANY</a>,Kent,True Minor,P1208,2.0,2024-11-01
+STATE HEAT TREATING COMPANY,<a href='?srn=P1208' target='_self'>STATE HEAT TREATING COMPANY</a>,Kent,True Minor,P1208,3.0,2024-11-01
 KENT FOUNDRY CO.,<a href='?srn=B1737' target='_self'>KENT FOUNDRY CO.</a>,Montcalm,Synthetic Minor,B1737,1.0,2021-07-29
 MARQUETTE BRANCH PRISON,<a href='?srn=K2153' target='_self'>MARQUETTE BRANCH PRISON</a>,Marquette,Synthetic Minor,K2153,1.0,2021-08-05
 STEELCASE INC.- KENTWOOD COMPLEX,<a href='?srn=N0677' target='_self'>STEELCASE INC.- KENTWOOD COMPLEX</a>,Kent,Major,N0677,1.0,2021-08-06
 FCA US LLC STERLING HEIGHTS ASSEMBLY PLANT,<a href='?srn=B7248' target='_self'>FCA US LLC STERLING HEIGHTS ASSEMBLY PLANT</a>,Macomb,Major,B7248,1.0,2021-08-09
 STELMI AMERICA LLC,<a href='?srn=N7166' target='_self'>STELMI AMERICA LLC</a>,Calhoun,True Minor,N7166,1.0,2021-08-09
 PERRY MOUNT PARK CEMETERY,<a href='?srn=N3768' target='_self'>PERRY MOUNT PARK CEMETERY</a>,Oakland,True Minor,N3768,1.0,2021-08-10
-MOLD MASTERS LIMITED,<a href='?srn=P0609' target='_self'>MOLD MASTERS LIMITED</a>,Oakland,True Minor,P0609,3.0,2026-08-12
+MOLD MASTERS LIMITED,<a href='?srn=P0609' target='_self'>MOLD MASTERS LIMITED</a>,Oakland,True Minor,P0609,5.0,2026-08-12
 MUNSON MEDICAL CENTER,<a href='?srn=D5884' target='_self'>MUNSON MEDICAL CENTER</a>,Grand Traverse,True Minor,D5884,1.0,2021-08-10
 NORTH SHORE MARINE TERMINAL,<a href='?srn=N2969' target='_self'>NORTH SHORE MARINE TERMINAL</a>,Delta,True Minor,N2969,1.0,2021-08-17
 DETROIT WATER AND SEWERAGE - CITY OF DETROIT,<a href='?srn=M4845' target='_self'>DETROIT WATER AND SEWERAGE - CITY OF DETROIT</a>,Wayne,Synthetic Minor,M4845,1.0,2021-08-20
@@ -774,9 +774,9 @@ ROUSH INDUSTRIES,<a href='https://planet-detroit.github.io/air-permit-violation-
 BLUEWATER THERMAL SOLUTIONS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1241' target='_blank'>BLUEWATER THERMAL SOLUTIONS</a>,Berrien,True Minor,P1241,1.0,2023-10-16
 SMITHS CREEK LANDFILL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6207' target='_blank'>SMITHS CREEK LANDFILL</a>,Saint Clair,Major,N6207,9.0,2024-07-19
 ASH STEVENS LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7519' target='_blank'>ASH STEVENS LLC</a>,Wayne,Synthetic Minor,N7519,1.0,2023-10-26
-"BRIGHTMARK WILLOW POINT RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1157' target='_blank'>BRIGHTMARK WILLOW POINT RNG, LLC</a>",Ionia,Unknown,P1157,2.0,2024-09-25
-"BRIGHTMARK MEADOW ROCK RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1152' target='_blank'>BRIGHTMARK MEADOW ROCK RNG, LLC</a>",Montcalm,Unknown,P1152,2.0,2024-09-25
-"BRIGHTMARK CASTOR RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1125' target='_blank'>BRIGHTMARK CASTOR RNG, LLC</a>",Ottawa,Unknown,P1125,3.0,2024-09-25
+"BRIGHTMARK WILLOW POINT RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1157' target='_blank'>BRIGHTMARK WILLOW POINT RNG, LLC</a>",Ionia,Unknown,P1157,5.0,2026-09-23
+"BRIGHTMARK MEADOW ROCK RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1152' target='_blank'>BRIGHTMARK MEADOW ROCK RNG, LLC</a>",Montcalm,Unknown,P1152,5.0,2026-09-24
+"BRIGHTMARK CASTOR RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1125' target='_blank'>BRIGHTMARK CASTOR RNG, LLC</a>",Ottawa,Unknown,P1125,6.0,2026-09-24
 MICHIGAN AGRICULTURAL COMMODITIES-BLISSFIELD,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1810' target='_blank'>MICHIGAN AGRICULTURAL COMMODITIES-BLISSFIELD</a>,Lenawee,True Minor,N1810,1.0,2023-10-31
 ELITE CLEANROOM SERVICES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0455' target='_blank'>ELITE CLEANROOM SERVICES</a>,Lapeer,True Minor,P0455,2.0,2024-05-28
 DART CONTAINER CORPORATION OF MICHIGAN,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=D8065' target='_blank'>DART CONTAINER CORPORATION OF MICHIGAN</a>,Ingham,Major,D8065,1.0,2023-11-01
@@ -785,7 +785,7 @@ MICHIGAN STATE UNIVERSITY,<a href='https://planet-detroit.github.io/air-permit-v
 "RIETH RILEY CONSTRUCTION CO., INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6413' target='_blank'>RIETH RILEY CONSTRUCTION CO., INC.</a>",Charlevoix,True Minor,N6413,1.0,2023-10-06
 PARKER HANNIFIN CORPORATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7585' target='_blank'>PARKER HANNIFIN CORPORATION</a>,Allegan,True Minor,B7585,1.0,2023-12-07
 "MERSEN USA GS CORP, BAY CITY BRANCH","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=M0705' target='_blank'>MERSEN USA GS CORP, BAY CITY BRANCH</a>",Bay,Synthetic Minor,M0705,1.0,2023-11-20
-"JBS PLAINWELL, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7244' target='_blank'>JBS PLAINWELL, INC.</a>",Allegan,Synthetic Minor,B7244,1.0,2023-12-14
+"JBS PLAINWELL, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7244' target='_blank'>JBS PLAINWELL, INC.</a>",Allegan,Synthetic Minor,B7244,2.0,2026-09-16
 "MARTIN MARIETTA MAGNESIA SPECIALTIES, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=A3900' target='_blank'>MARTIN MARIETTA MAGNESIA SPECIALTIES, LLC</a>",Manistee,Major,A3900,1.0,2023-12-18
 TRANSITIONS PET MEMORIAL SERVICES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0230' target='_blank'>TRANSITIONS PET MEMORIAL SERVICES</a>,Oakland,True Minor,P0230,1.0,2023-12-18
 "TUSCOLA ENERGY, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7394' target='_blank'>TUSCOLA ENERGY, INC.</a>",Lapeer,True Minor,B7394,1.0,2024-01-19
@@ -797,19 +797,19 @@ X-CEL INDUSTRIES INC.,<a href='https://planet-detroit.github.io/air-permit-viola
 ACTION PACKAGING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N3293' target='_blank'>ACTION PACKAGING</a>,Jackson,True Minor,N3293,1.0,2024-02-13
 ESSENTRA POROUS TECHNOLOGIES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N3900' target='_blank'>ESSENTRA POROUS TECHNOLOGIES</a>,Saginaw,True Minor,N3900,1.0,2024-01-29
 FUSION FLEXO,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2020' target='_blank'>FUSION FLEXO</a>,Allegan,True Minor,N2020,1.0,2024-02-16
-BPV ENVIRONMENTAL LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1036' target='_blank'>BPV ENVIRONMENTAL LLC</a>,Kent,True Minor,P1036,1.0,2024-02-22
+BPV ENVIRONMENTAL LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1036' target='_blank'>BPV ENVIRONMENTAL LLC</a>,Kent,True Minor,P1036,4.0,2026-12-09
 "PEOPLES LANDFILL, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5397' target='_blank'>PEOPLES LANDFILL, INC.</a>",Saginaw,Major,N5397,1.0,2024-02-26
 NORTHWEST HARDWOODS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=E4437' target='_blank'>NORTHWEST HARDWOODS</a>,Kent,True Minor,E4437,1.0,2024-03-12
 TRIBAR TECHNOLOGIES INC (PLANT 3),<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7202' target='_blank'>TRIBAR TECHNOLOGIES INC (PLANT 3)</a>,Oakland,Synthetic Minor,N7202,1.0,2024-02-08
-ELITE FENCE PRODUCTS INC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5706' target='_blank'>ELITE FENCE PRODUCTS INC.</a>,Macomb,True Minor,N5706,1.0,2024-03-19
+ELITE FENCE PRODUCTS INC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5706' target='_blank'>ELITE FENCE PRODUCTS INC.</a>,Macomb,True Minor,N5706,3.0,2026-04-14
 ROSATI SPECIALTIES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0808' target='_blank'>ROSATI SPECIALTIES</a>,Macomb,Synthetic Minor,P0808,1.0,2024-03-21
 CENTRAL MICHIGAN UNIVERSITY,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=K2460' target='_blank'>CENTRAL MICHIGAN UNIVERSITY</a>,Isabella,Major,K2460,1.0,2024-03-21
 POTLATCHDELTIC LAND & LUMBER LLC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5940' target='_blank'>POTLATCHDELTIC LAND & LUMBER LLC.</a>,Marquette,Major,N5940,1.0,2024-04-01
 "ARISTEO INSTALLATION, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0972' target='_blank'>ARISTEO INSTALLATION, LLC</a>",Genesee,Synthetic Minor,P0972,1.0,2024-04-10
-"GOMA RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1192' target='_blank'>GOMA RNG, LLC</a>",Sanilac,True Minor,P1192,2.0,2024-11-01
+"GOMA RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1192' target='_blank'>GOMA RNG, LLC</a>",Sanilac,True Minor,P1192,3.0,2024-11-01
 ZOETIS LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7149' target='_blank'>ZOETIS LLC</a>,Kalamazoo,True Minor,B7149,1.0,2024-05-01
 ANGELO LUPPINO INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1287' target='_blank'>ANGELO LUPPINO INC</a>,Gogebic,Unknown,P1287,1.0,2024-05-02
-"SLOBODNIK GRAVEL & EXCAVATING, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1039' target='_blank'>SLOBODNIK GRAVEL & EXCAVATING, LLC</a>",Ontonagon,True Minor,P1039,1.0,2024-05-02
+"SLOBODNIK GRAVEL & EXCAVATING, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1039' target='_blank'>SLOBODNIK GRAVEL & EXCAVATING, LLC</a>",Ontonagon,True Minor,P1039,2.0,2025-05-21
 ANGELO LUPPINO INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1276' target='_blank'>ANGELO LUPPINO INC</a>,Gogebic,Unknown,P1276,1.0,2024-05-02
 ORIGINAL FOOTWEAR,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B2981' target='_blank'>ORIGINAL FOOTWEAR</a>,Mecosta,Synthetic Minor,B2981,1.0,2024-05-03
 ORCHARD HILL SANITARY LANDFILL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5719' target='_blank'>ORCHARD HILL SANITARY LANDFILL</a>,Berrien,Major,N5719,1.0,2024-05-06
@@ -823,50 +823,199 @@ DOUBLE EAGLE STEEL COATING COMPANY,<a href='https://planet-detroit.github.io/air
 JOSEPH LUNGHAMER CHEVROLET INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N3789' target='_blank'>JOSEPH LUNGHAMER CHEVROLET INC</a>,Oakland,Synthetic Minor,N3789,1.0,2024-05-23
 CREATIVE FOAM CORPORATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6574' target='_blank'>CREATIVE FOAM CORPORATION</a>,Genesee,Synthetic Minor,N6574,1.0,2024-05-23
 MARQUETTE BOARD OF LIGHT & POWER,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5887' target='_blank'>MARQUETTE BOARD OF LIGHT & POWER</a>,Marquette,Unknown,N5887,1.0,2024-05-28
-ASCENSION GENESYS HOSPITAL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6016' target='_blank'>ASCENSION GENESYS HOSPITAL</a>,Genesee,Synthetic Minor,N6016,2.0,2024-10-01
-R L M INDUSTRIES INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7348' target='_blank'>R L M INDUSTRIES INC</a>,Oakland,True Minor,B7348,2.0,2024-09-06
-BRUCE WALDRON EXCAVATING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1166' target='_blank'>BRUCE WALDRON EXCAVATING</a>,Gratiot,True Minor,P1166,2.0,2024-09-20
+ASCENSION GENESYS HOSPITAL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6016' target='_blank'>ASCENSION GENESYS HOSPITAL</a>,Genesee,Synthetic Minor,N6016,4.0,2025-07-18
+R L M INDUSTRIES INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7348' target='_blank'>R L M INDUSTRIES INC</a>,Oakland,True Minor,B7348,4.0,2026-09-02
+BRUCE WALDRON EXCAVATING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1166' target='_blank'>BRUCE WALDRON EXCAVATING</a>,Gratiot,True Minor,P1166,3.0,2024-09-20
 "VIBRACOUSTIC USA, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=A6445' target='_blank'>VIBRACOUSTIC USA, INC.</a>",Sanilac,Synthetic Minor,A6445,1.0,2024-06-10
 BILLCO PRODUCTS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N0984' target='_blank'>BILLCO PRODUCTS</a>,Allegan,Unknown,N0984,1.0,2024-06-17
-LAYLINE OIL & GAS LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1318' target='_blank'>LAYLINE OIL & GAS LLC</a>,Clare,Unknown,P1318,1.0,2024-06-18
-ATMOSPHERE HEAT TREATING INC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7379' target='_blank'>ATMOSPHERE HEAT TREATING INC.</a>,Oakland,True Minor,N7379,1.0,2024-06-24
+LAYLINE OIL & GAS LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1318' target='_blank'>LAYLINE OIL & GAS LLC</a>,Clare,Unknown,P1318,3.0,2025-07-23
+ATMOSPHERE HEAT TREATING INC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7379' target='_blank'>ATMOSPHERE HEAT TREATING INC.</a>,Oakland,True Minor,N7379,3.0,2025-07-23
 SILICONATURE CORPORATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0742' target='_blank'>SILICONATURE CORPORATION</a>,Kent,Synthetic Minor,P0742,1.0,2024-07-10
-POWDER COTE II,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N3308' target='_blank'>POWDER COTE II</a>,Macomb,True Minor,N3308,1.0,2024-07-12
+POWDER COTE II,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N3308' target='_blank'>POWDER COTE II</a>,Macomb,True Minor,N3308,3.0,2025-09-22
 VERSATILE WOOD SOLUTIONS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0334' target='_blank'>VERSATILE WOOD SOLUTIONS</a>,Ottawa,True Minor,P0334,1.0,2024-07-12
 BEDNARYCZK FARMS LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7942' target='_blank'>BEDNARYCZK FARMS LLC</a>,Lapeer,True Minor,N7942,1.0,2024-07-16
 "MOLDED PLASTIC INDUSTRIES, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N0034' target='_blank'>MOLDED PLASTIC INDUSTRIES, INC.</a>",Ingham,Major,N0034,2.0,2026-09-09
-"CADILLAC ASPHALT LLC., WIXOM","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B1960' target='_blank'>CADILLAC ASPHALT LLC., WIXOM</a>",Oakland,Synthetic Minor,B1960,2.0,2024-10-18
-"BRIGHTMARK SUNRYZ RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1158' target='_blank'>BRIGHTMARK SUNRYZ RNG, LLC</a>",Lenawee,Unknown,P1158,1.0,2024-07-31
+"CADILLAC ASPHALT LLC., WIXOM","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B1960' target='_blank'>CADILLAC ASPHALT LLC., WIXOM</a>",Oakland,Synthetic Minor,B1960,4.0,2024-10-18
+"BRIGHTMARK SUNRYZ RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1158' target='_blank'>BRIGHTMARK SUNRYZ RNG, LLC</a>",Lenawee,Unknown,P1158,2.0,2024-07-31
 NATRON ENERGY INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1361' target='_blank'>NATRON ENERGY INC</a>,Allegan,Unknown,P1361,1.0,2024-08-08
-HARVEST OAK MANUFACTURING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0862' target='_blank'>HARVEST OAK MANUFACTURING</a>,Branch,Synthetic Minor,P0862,2.0,2024-09-20
+HARVEST OAK MANUFACTURING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0862' target='_blank'>HARVEST OAK MANUFACTURING</a>,Branch,Synthetic Minor,P0862,4.0,2024-09-20
 DTE GAS COMPANY  - COLUMBUS COMPRESSOR STATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B6480' target='_blank'>DTE GAS COMPANY  - COLUMBUS COMPRESSOR STATION</a>,Saint Clair,Major,B6480,1.0,2024-07-30
-BECKER METAL WORKS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N3842' target='_blank'>BECKER METAL WORKS</a>,Saint Clair,True Minor,N3842,1.0,2024-09-06
-"BARRON INDUSTRIES, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2631' target='_blank'>BARRON INDUSTRIES, INC.</a>",Oakland,True Minor,N2631,1.0,2024-09-06
-"PPG INDUSTRIES, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2033' target='_blank'>PPG INDUSTRIES, INC.</a>",Ottawa,True Minor,N2033,1.0,2024-09-11
-"PYRAMID PEAK COATINGS, LCC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2362' target='_blank'>PYRAMID PEAK COATINGS, LCC</a>",Shiawassee,Synthetic Minor,N2362,1.0,2024-09-13
-UNIVERSAL CASKET COMPANY,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1371' target='_blank'>UNIVERSAL CASKET COMPANY</a>,Cass,Unknown,P1371,1.0,2024-09-16
-WHEELOCK & SONS WELDING SHOP,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6813' target='_blank'>WHEELOCK & SONS WELDING SHOP</a>,Grand Traverse,True Minor,N6813,2.0,2024-10-16
+BECKER METAL WORKS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N3842' target='_blank'>BECKER METAL WORKS</a>,Saint Clair,True Minor,N3842,3.0,2025-09-30
+"BARRON INDUSTRIES, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2631' target='_blank'>BARRON INDUSTRIES, INC.</a>",Oakland,True Minor,N2631,3.0,2025-09-30
+"PPG INDUSTRIES, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2033' target='_blank'>PPG INDUSTRIES, INC.</a>",Ottawa,True Minor,N2033,2.0,2024-09-11
+"PYRAMID PEAK COATINGS, LCC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2362' target='_blank'>PYRAMID PEAK COATINGS, LCC</a>",Shiawassee,Synthetic Minor,N2362,2.0,2024-09-13
+UNIVERSAL CASKET COMPANY,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1371' target='_blank'>UNIVERSAL CASKET COMPANY</a>,Cass,Unknown,P1371,2.0,2024-09-16
+WHEELOCK & SONS WELDING SHOP,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6813' target='_blank'>WHEELOCK & SONS WELDING SHOP</a>,Grand Traverse,True Minor,N6813,6.0,2025-05-13
 SEKISUI VOLTEK LLC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B8786' target='_blank'>SEKISUI VOLTEK LLC.</a>,Branch,Major,B8786,1.0,2024-09-26
-WESTROCK-MULTI PACKAGING SOLUTIONS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6727' target='_blank'>WESTROCK-MULTI PACKAGING SOLUTIONS</a>,Allegan,True Minor,N6727,2.0,2024-10-21
-BACCO CONSTRUCTION CO PLANT PUC-10250,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0781' target='_blank'>BACCO CONSTRUCTION CO PLANT PUC-10250</a>,Dickinson,Synthetic Minor,P0781,1.0,2024-10-02
-PLYMOUTH ROAD I LLC C/O DELTA MANAGEMENT CO,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=A8627' target='_blank'>PLYMOUTH ROAD I LLC C/O DELTA MANAGEMENT CO</a>,Wayne,Major,A8627,1.0,2024-10-07
-BELL SITE DEVELOPMENT,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1360' target='_blank'>BELL SITE DEVELOPMENT</a>,Oakland,Unknown,P1360,2.0,2024-10-31
-CREATIVE FOAM CORP,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2115' target='_blank'>CREATIVE FOAM CORP</a>,Genesee,Synthetic Minor,N2115,1.0,2024-10-16
-"BLUEWATER GAS STORAGE, LLC - OMO ROAD","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0994' target='_blank'>BLUEWATER GAS STORAGE, LLC - OMO ROAD</a>",Macomb,True Minor,P0994,1.0,2024-10-22
-AXSON NORTH AMERICA INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5561' target='_blank'>AXSON NORTH AMERICA INC</a>,Eaton,True Minor,N5561,1.0,2024-10-11
-PIRANHA HOSE PRODUCTS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7275' target='_blank'>PIRANHA HOSE PRODUCTS</a>,Wexford,True Minor,N7275,1.0,2024-11-07
+WESTROCK-MULTI PACKAGING SOLUTIONS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6727' target='_blank'>WESTROCK-MULTI PACKAGING SOLUTIONS</a>,Allegan,True Minor,N6727,3.0,2024-10-21
+BACCO CONSTRUCTION CO PLANT PUC-10250,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0781' target='_blank'>BACCO CONSTRUCTION CO PLANT PUC-10250</a>,Dickinson,Synthetic Minor,P0781,2.0,2024-10-02
+PLYMOUTH ROAD I LLC C/O DELTA MANAGEMENT CO,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=A8627' target='_blank'>PLYMOUTH ROAD I LLC C/O DELTA MANAGEMENT CO</a>,Wayne,Major,A8627,2.0,2024-10-07
+BELL SITE DEVELOPMENT,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1360' target='_blank'>BELL SITE DEVELOPMENT</a>,Oakland,Unknown,P1360,5.0,2025-08-19
+CREATIVE FOAM CORP,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2115' target='_blank'>CREATIVE FOAM CORP</a>,Genesee,Synthetic Minor,N2115,2.0,2024-10-16
+"BLUEWATER GAS STORAGE, LLC - OMO ROAD","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0994' target='_blank'>BLUEWATER GAS STORAGE, LLC - OMO ROAD</a>",Macomb,True Minor,P0994,2.0,2024-10-22
+AXSON NORTH AMERICA INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5561' target='_blank'>AXSON NORTH AMERICA INC</a>,Eaton,True Minor,N5561,2.0,2024-10-11
+PIRANHA HOSE PRODUCTS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7275' target='_blank'>PIRANHA HOSE PRODUCTS</a>,Wexford,True Minor,N7275,2.0,2024-11-07
 MICHIGAN TECHNOLOGICAL UNIVERSITY,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7350' target='_blank'>MICHIGAN TECHNOLOGICAL UNIVERSITY</a>,Houghton,True Minor,N7350,1.0,2024-11-22
-GRAND TRAVERSE FRUIT LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7902' target='_blank'>GRAND TRAVERSE FRUIT LLC</a>,Grand Traverse,True Minor,N7902,1.0,2024-11-26
+GRAND TRAVERSE FRUIT LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7902' target='_blank'>GRAND TRAVERSE FRUIT LLC</a>,Grand Traverse,True Minor,N7902,3.0,2025-01-15
 SOMERO ENTERPRISES INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6729' target='_blank'>SOMERO ENTERPRISES INC</a>,Houghton,True Minor,N6729,1.0,2024-11-19
-BRANCH COUNTY ROAD COMMISSION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B5579' target='_blank'>BRANCH COUNTY ROAD COMMISSION</a>,Branch,Synthetic Minor,B5579,1.0,2026-08-26
+BRANCH COUNTY ROAD COMMISSION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B5579' target='_blank'>BRANCH COUNTY ROAD COMMISSION</a>,Branch,Synthetic Minor,B5579,2.0,2026-08-26
 ULTIUM CELLS LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1269' target='_blank'>ULTIUM CELLS LLC</a>,Eaton,Unknown,P1269,2.0,2026-08-17
-CARGO KING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1369' target='_blank'>CARGO KING</a>,Saint Joseph,True Minor,N1369,1.0,2026-07-22
+CARGO KING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1369' target='_blank'>CARGO KING</a>,Saint Joseph,True Minor,N1369,3.0,2026-11-23
 SELFRIDGE PLATING INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B6220' target='_blank'>SELFRIDGE PLATING INC</a>,Macomb,Synthetic Minor,B6220,1.0,2026-09-04
 DTE ELECTRIC COMPANY - FERMI ENERGY CENTER,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B4321' target='_blank'>DTE ELECTRIC COMPANY - FERMI ENERGY CENTER</a>,Monroe,Major,B4321,1.0,2026-09-11
 ALPHA BAKING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7543' target='_blank'>ALPHA BAKING</a>,Kent,True Minor,N7543,1.0,2026-09-15
 "AHERN CONTRACTING, INC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1288' target='_blank'>AHERN CONTRACTING, INC</a>",Macomb,Unknown,P1288,2.0,2026-10-07
 OWENS-BROCKWAY GLASS CONTAINER INC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B1592' target='_blank'>OWENS-BROCKWAY GLASS CONTAINER INC.</a>,Eaton,Major,B1592,2.0,2026-09-16
-"KALITTA AIR, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0789' target='_blank'>KALITTA AIR, LLC</a>",Iosco,Synthetic Minor,P0789,1.0,2026-09-21
+"KALITTA AIR, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0789' target='_blank'>KALITTA AIR, LLC</a>",Iosco,Synthetic Minor,P0789,2.0,2026-09-21
 WEBSTER AND GARNER OIL AND PROPANE,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B8533' target='_blank'>WEBSTER AND GARNER OIL AND PROPANE</a>,Genesee,True Minor,B8533,2.0,2026-09-29
-GRUPO ANTOLIN,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2039' target='_blank'>GRUPO ANTOLIN</a>,Sanilac,Synthetic Minor,N2039,1.0,2026-10-12
+GRUPO ANTOLIN,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2039' target='_blank'>GRUPO ANTOLIN</a>,Sanilac,Synthetic Minor,N2039,2.0,2026-10-12
 SHIELDS MANUFACTURING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1529' target='_blank'>SHIELDS MANUFACTURING</a>,Saginaw,True Minor,N1529,1.0,2026-10-13
+OAK + ASH PET MEMORIAL SERVICES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1627' target='_blank'>OAK + ASH PET MEMORIAL SERVICES</a>,Kent,Unknown,P1627,1.0,2026-12-22
+OTTAWA FOREST PRODUCTS INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N3449' target='_blank'>OTTAWA FOREST PRODUCTS INC</a>,Gogebic,True Minor,N3449,6.0,2026-12-22
+DTE MARSHALL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1499' target='_blank'>DTE MARSHALL</a>,Calhoun,Unknown,P1499,1.0,2026-12-17
+"D & B METAL FINISHINGS, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6760' target='_blank'>D & B METAL FINISHINGS, LLC</a>",Macomb,Synthetic Minor,N6760,1.0,2026-12-11
+AMERICAN MULCH PRODUCERS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1682' target='_blank'>AMERICAN MULCH PRODUCERS</a>,Oakland,Unknown,P1682,2.0,2026-12-09
+"CYGNET AUTOMATED CLEANING, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0997' target='_blank'>CYGNET AUTOMATED CLEANING, LLC</a>",Wayne,Synthetic Minor,P0997,1.0,2026-12-09
+BOLD COMPANIES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N8204' target='_blank'>BOLD COMPANIES</a>,Muskegon,Synthetic Minor,N8204,2.0,2026-12-09
+LAMBDA ENERGY RESOURCES LLC - BEAR LAKE 22,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B9136' target='_blank'>LAMBDA ENERGY RESOURCES LLC - BEAR LAKE 22</a>,Manistee,Synthetic Minor,B9136,1.0,2026-12-07
+BEAUMONT HOSPITAL FARMINGTON HILLS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=K2729' target='_blank'>BEAUMONT HOSPITAL FARMINGTON HILLS</a>,Oakland,Synthetic Minor,K2729,1.0,2026-11-19
+WEST SHORE RECYCLING AND TRANSFER STATION LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0663' target='_blank'>WEST SHORE RECYCLING AND TRANSFER STATION LLC</a>,Allegan,True Minor,P0663,1.0,2026-11-04
+"JORDAN DEVELOPMENT COMPANY, L.L.C.- MILTON BRADLEY","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7817' target='_blank'>JORDAN DEVELOPMENT COMPANY, L.L.C.- MILTON BRADLEY</a>",Antrim,Synthetic Minor,N7817,1.0,2026-10-19
+AAR MOBILITY SYSTEMS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6420' target='_blank'>AAR MOBILITY SYSTEMS</a>,Wexford,Synthetic Minor,N6420,1.0,2026-10-19
+MORGAN COMPOSTING - DAIRY DOO - MARION ORGANIC FERTILIZER PLANT,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1711' target='_blank'>MORGAN COMPOSTING - DAIRY DOO - MARION ORGANIC FERTILIZER PLANT</a>,Osceola,Unknown,P1711,1.0,2026-10-14
+"OTTAWA FOREST PRODUCTS, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N0911' target='_blank'>OTTAWA FOREST PRODUCTS, INC.</a>",Iron,True Minor,N0911,3.0,2026-10-13
+SUNOCO PIPELINE L.P. -  MARYSVILLE PUMP STATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B6646' target='_blank'>SUNOCO PIPELINE L.P. -  MARYSVILLE PUMP STATION</a>,Saint Clair,Synthetic Minor,B6646,1.0,2026-10-12
+JACKSON METAL CLEANING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1590' target='_blank'>JACKSON METAL CLEANING</a>,Ingham,Unknown,P1590,1.0,2026-10-02
+BLUEBIRD FIBER GRAND RAPIDS DATA CENTER,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1671' target='_blank'>BLUEBIRD FIBER GRAND RAPIDS DATA CENTER</a>,Kent,Unknown,P1671,1.0,2026-10-01
+"I.I. STANLEY CO., INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2137' target='_blank'>I.I. STANLEY CO., INC.</a>",Calhoun,Synthetic Minor,N2137,1.0,2026-09-29
+MAGNA ELECTRIC VEHICLE STRUCTURES-MICHIGAN,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1199' target='_blank'>MAGNA ELECTRIC VEHICLE STRUCTURES-MICHIGAN</a>,Saint Clair,Unknown,P1199,2.0,2026-09-28
+THE GRIFFON INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5330' target='_blank'>THE GRIFFON INC</a>,Muskegon,True Minor,N5330,1.0,2026-09-28
+NEUVOKAS CORPORATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1607' target='_blank'>NEUVOKAS CORPORATION</a>,Keweenaw,Unknown,P1607,3.0,2026-09-25
+MATALCO MICHIGAN LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1454' target='_blank'>MATALCO MICHIGAN LLC</a>,Ionia,Unknown,P1454,1.0,2026-09-24
+"GREAT LAKES AGGRAGATES, HIGHLAND PARK PLANT","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=M3733' target='_blank'>GREAT LAKES AGGRAGATES, HIGHLAND PARK PLANT</a>",Wayne,True Minor,M3733,1.0,2026-09-24
+"HOWMET CORPORATION,  HRC AND PLANTS 5 & 10","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B8723' target='_blank'>HOWMET CORPORATION,  HRC AND PLANTS 5 & 10</a>",Muskegon,Synthetic Minor,B8723,1.0,2026-09-24
+OLIVER HEALTH CARE PACKAGING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B6712' target='_blank'>OLIVER HEALTH CARE PACKAGING</a>,Kent,Synthetic Minor,B6712,1.0,2026-09-24
+NEOGEN CORPORATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1446' target='_blank'>NEOGEN CORPORATION</a>,Ingham,Unknown,P1446,2.0,2026-09-23
+"SUPERNAP GRAND RAPIDS, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0709' target='_blank'>SUPERNAP GRAND RAPIDS, LLC</a>",Kent,True Minor,P0709,1.0,2026-09-22
+KAY AUTOMOTIVE GRAPHICS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2702' target='_blank'>KAY AUTOMOTIVE GRAPHICS</a>,Oakland,Synthetic Minor,N2702,2.0,2026-09-18
+BLACK GOLD HOLDINGS LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1346' target='_blank'>BLACK GOLD HOLDINGS LLC</a>,Allegan,Unknown,P1346,1.0,2026-09-16
+"BROOK & SCENIC RNG, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1497' target='_blank'>BROOK & SCENIC RNG, LLC</a>",Allegan,Unknown,P1497,1.0,2026-09-16
+"JOGUE, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1622' target='_blank'>JOGUE, INC.</a>",Wayne,Unknown,P1622,1.0,2026-09-15
+HEARTHSIDE FOOD SOLUTIONS LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N8265' target='_blank'>HEARTHSIDE FOOD SOLUTIONS LLC</a>,Kent,Synthetic Minor,N8265,1.0,2026-09-15
+"PROLIANT DAIRY MICHIGAN, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1638' target='_blank'>PROLIANT DAIRY MICHIGAN, LLC</a>",Clinton,Unknown,P1638,1.0,2026-09-09
+RIVER VALLEY EQUINE CLINIC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0192' target='_blank'>RIVER VALLEY EQUINE CLINIC</a>,Berrien,True Minor,P0192,1.0,2026-09-09
+"BODDY CONSTRUCTION COMPANY, INC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1343' target='_blank'>BODDY CONSTRUCTION COMPANY, INC</a>",Saint Clair,Unknown,P1343,1.0,2026-09-04
+TECHNI-COMP COMPOSTING SPECIALIST,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1214' target='_blank'>TECHNI-COMP COMPOSTING SPECIALIST</a>,Saint Clair,Unknown,P1214,3.0,2026-09-02
+WEST MICHIGAN IRON & METAL CORPORATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7634' target='_blank'>WEST MICHIGAN IRON & METAL CORPORATION</a>,Kent,True Minor,B7634,1.0,2026-08-28
+ACENSION ST. MARYS SAGINAW,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=M1952' target='_blank'>ACENSION ST. MARYS SAGINAW</a>,Saginaw,True Minor,M1952,1.0,2026-08-17
+"ENAMELITE INDUSTRIES, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2283' target='_blank'>ENAMELITE INDUSTRIES, LLC</a>",Kent,Synthetic Minor,N2283,2.0,2026-08-10
+OMIMEX ENERGY - BLUE LAKE E 18,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6281' target='_blank'>OMIMEX ENERGY - BLUE LAKE E 18</a>,Kalkaska,Synthetic Minor,N6281,1.0,2026-07-28
+FIBROSAN INC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1593' target='_blank'>FIBROSAN INC.</a>,Cass,Unknown,P1593,1.0,2026-07-23
+GREAVES TRUCKING INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0190' target='_blank'>GREAVES TRUCKING INC</a>,Gladwin,True Minor,P0190,1.0,2026-07-23
+WESTROCK-MULTI PACKAGING SOLUTIONS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5214' target='_blank'>WESTROCK-MULTI PACKAGING SOLUTIONS</a>,Ottawa,Synthetic Minor,N5214,1.0,2026-07-21
+HILBORN CRUSHED AGGREGATE,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1678' target='_blank'>HILBORN CRUSHED AGGREGATE</a>,Ontonagon,Unknown,P1678,1.0,2026-07-08
+"ILMOR MARINE, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1522' target='_blank'>ILMOR MARINE, LLC</a>",Oakland,Unknown,P1522,2.0,2026-07-07
+US SIGNAL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1669' target='_blank'>US SIGNAL</a>,Kent,Unknown,P1669,1.0,2026-06-25
+KOENIG FUEL AND SUPPLY COMPANY,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B4369' target='_blank'>KOENIG FUEL AND SUPPLY COMPANY</a>,Wayne,True Minor,B4369,2.0,2026-06-23
+"FAIRLIFE, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1512' target='_blank'>FAIRLIFE, LLC</a>",Ottawa,Unknown,P1512,1.0,2026-06-22
+COOPER STANDARD AUTOMOTIVE INC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7240' target='_blank'>COOPER STANDARD AUTOMOTIVE INC.</a>,Iosco,True Minor,N7240,1.0,2026-06-16
+MICHIGAN DEPARTMENT OF TRANSPORTATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1516' target='_blank'>MICHIGAN DEPARTMENT OF TRANSPORTATION</a>,Macomb,Unknown,P1516,1.0,2026-06-11
+BIT-MAT PRODUCTS OF MICHIGAN INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7108' target='_blank'>BIT-MAT PRODUCTS OF MICHIGAN INC</a>,Bay,True Minor,N7108,1.0,2026-06-08
+TORE CORP DBA ELITE CRUSHING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1322' target='_blank'>TORE CORP DBA ELITE CRUSHING</a>,Wayne,Unknown,P1322,1.0,2026-06-04
+MIERZWA CRUSHING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1496' target='_blank'>MIERZWA CRUSHING</a>,Hillsdale,Unknown,P1496,2.0,2026-06-03
+CITY OF CHELSEA,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6603' target='_blank'>CITY OF CHELSEA</a>,Washtenaw,Synthetic Minor,N6603,2.0,2026-06-03
+ROSEVILLE CRUSHED LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1664' target='_blank'>ROSEVILLE CRUSHED LLC</a>,Macomb,Unknown,P1664,1.0,2026-06-03
+"MEADOWBROOK AG-GRID, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1317' target='_blank'>MEADOWBROOK AG-GRID, LLC</a>",Ionia,Unknown,P1317,1.0,2026-05-27
+BAY CARBON INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1832' target='_blank'>BAY CARBON INC</a>,Bay,True Minor,N1832,1.0,2026-05-22
+"SHANNON PRECISION FASTENERS, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=K2800' target='_blank'>SHANNON PRECISION FASTENERS, LLC</a>",Oakland,True Minor,K2800,1.0,2026-05-21
+TIMBER PRODUCTS MICHIGAN,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B1471' target='_blank'>TIMBER PRODUCTS MICHIGAN</a>,Alger,Synthetic Minor,B1471,1.0,2026-05-20
+BAY AREA WATER TREATMENT PLANT,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1662' target='_blank'>BAY AREA WATER TREATMENT PLANT</a>,Bay,Unknown,P1662,1.0,2026-05-19
+"A3 CRUSHING & AGGREGATE, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0488' target='_blank'>A3 CRUSHING & AGGREGATE, LLC</a>",Huron,True Minor,P0488,1.0,2026-05-05
+"A3 CRUSHING & AGGREGATE, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0456' target='_blank'>A3 CRUSHING & AGGREGATE, LLC</a>",Huron,True Minor,P0456,1.0,2026-05-05
+NORTHERN HARDWOODS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B1631' target='_blank'>NORTHERN HARDWOODS</a>,Houghton,True Minor,B1631,2.0,2026-05-04
+HARDWOOD SOLUTIONS INC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1661' target='_blank'>HARDWOOD SOLUTIONS INC.</a>,Washtenaw,Unknown,P1661,1.0,2026-04-30
+TURBO COMPONENTS INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1627' target='_blank'>TURBO COMPONENTS INC</a>,Ottawa,True Minor,N1627,1.0,2026-04-17
+MICHIGAN CRUSHED CONCRETE,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B4745' target='_blank'>MICHIGAN CRUSHED CONCRETE</a>,Wayne,True Minor,B4745,1.0,2026-04-10
+MID MICHIGAN REGIONAL MEDICAL CENTER,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=F5551' target='_blank'>MID MICHIGAN REGIONAL MEDICAL CENTER</a>,Midland,True Minor,F5551,1.0,2026-03-31
+"THIERICA, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B3007' target='_blank'>THIERICA, INC.</a>",Kent,Synthetic Minor,B3007,1.0,2026-03-27
+MARTIN BROS MILL AND FOUNDRY SUPPLY CO.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N0630' target='_blank'>MARTIN BROS MILL AND FOUNDRY SUPPLY CO.</a>,Berrien,True Minor,N0630,1.0,2026-03-26
+DOMICO MED-DEVICE,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1912' target='_blank'>DOMICO MED-DEVICE</a>,Genesee,Synthetic Minor,N1912,1.0,2026-03-17
+AMERICAN MSC INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5067' target='_blank'>AMERICAN MSC INC</a>,Oakland,True Minor,N5067,1.0,2026-03-16
+QUALI TONE CORP,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7452' target='_blank'>QUALI TONE CORP</a>,Berrien,True Minor,N7452,1.0,2026-03-09
+VETERINARY MEDICAL HOSPITAL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B6004' target='_blank'>VETERINARY MEDICAL HOSPITAL</a>,Genesee,True Minor,B6004,1.0,2026-03-06
+ISP COATINGS CORP,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7525' target='_blank'>ISP COATINGS CORP</a>,Macomb,Unknown,B7525,1.0,2026-03-05
+JABIL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6867' target='_blank'>JABIL</a>,Oakland,Synthetic Minor,N6867,1.0,2026-03-02
+"MARYSVILLE HYDROCARBONS, LLC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B4282' target='_blank'>MARYSVILLE HYDROCARBONS, LLC.</a>",Saint Clair,Synthetic Minor,B4282,1.0,2026-02-24
+PENSKE VEHICLE SERVICES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1502' target='_blank'>PENSKE VEHICLE SERVICES</a>,Oakland,Unknown,P1502,1.0,2026-02-24
+GRAND RAPIDS LABEL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=A2318' target='_blank'>GRAND RAPIDS LABEL</a>,Kent,True Minor,A2318,1.0,2026-02-11
+"HYDRO ALUMINUM METALS USA, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1242' target='_blank'>HYDRO ALUMINUM METALS USA, LLC</a>",Cass,Unknown,P1242,3.0,2026-02-10
+123NET,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1634' target='_blank'>123NET</a>,Oakland,Unknown,P1634,1.0,2026-01-29
+CALHOUN FOUNDRY CO,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=A0617' target='_blank'>CALHOUN FOUNDRY CO</a>,Calhoun,Unknown,A0617,2.0,2026-01-27
+CONSUMERS CONCRETE,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B6291' target='_blank'>CONSUMERS CONCRETE</a>,Van Buren,True Minor,B6291,1.0,2026-01-22
+"CRM, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1577' target='_blank'>CRM, INC.</a>",Grand Traverse,True Minor,N1577,1.0,2026-01-15
+"CONTINENTAL DAIRY FACILITIES, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7038' target='_blank'>CONTINENTAL DAIRY FACILITIES, LLC</a>",Ottawa,Synthetic Minor,B7038,1.0,2026-01-13
+LOUIS PADNOS IRON & METAL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1081' target='_blank'>LOUIS PADNOS IRON & METAL</a>,Livingston,True Minor,P1081,2.0,2026-01-07
+PAWS’D IN TIME ANIMAL CREMATION SERVICES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1616' target='_blank'>PAWS’D IN TIME ANIMAL CREMATION SERVICES</a>,Grand Traverse,Unknown,P1616,2.0,2026-01-06
+SILBOND CORP,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B2952' target='_blank'>SILBOND CORP</a>,Lenawee,Synthetic Minor,B2952,1.0,2026-01-06
+"ELECTROPLATING INDUSTRIES,  INC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B6010' target='_blank'>ELECTROPLATING INDUSTRIES,  INC</a>",Macomb,Synthetic Minor,B6010,1.0,2025-12-30
+PETOSKEY PLASTICS INC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7306' target='_blank'>PETOSKEY PLASTICS INC.</a>,Emmet,Synthetic Minor,N7306,1.0,2025-11-17
+MESSINA CONCRETE,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=A7734' target='_blank'>MESSINA CONCRETE</a>,Wayne,True Minor,A7734,1.0,2025-11-14
+"M.S.V. CONSTRUCTION, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0546' target='_blank'>M.S.V. CONSTRUCTION, INC.</a>",Kent,True Minor,P0546,2.0,2025-11-12
+P FOUR FARMS LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1621' target='_blank'>P FOUR FARMS LLC</a>,St. Joseph,Unknown,P1621,2.0,2025-10-29
+"ROBBIN HARSH EXCAVATING, INC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1342' target='_blank'>ROBBIN HARSH EXCAVATING, INC</a>",Clare,Unknown,P1342,1.0,2025-10-27
+H&J MANUFACTURING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=M4645' target='_blank'>H&J MANUFACTURING</a>,Wayne,True Minor,M4645,1.0,2025-10-03
+"CADILLAC ASPHALT, LLC, MT. CLEMENS","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=A3352' target='_blank'>CADILLAC ASPHALT, LLC, MT. CLEMENS</a>",Macomb,Synthetic Minor,A3352,1.0,2025-10-03
+AJAX MATERIALS CORPORATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6579' target='_blank'>AJAX MATERIALS CORPORATION</a>,Macomb,Synthetic Minor,N6579,1.0,2025-10-03
+RUBY RECYCLING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1379' target='_blank'>RUBY RECYCLING</a>,Wayne,Unknown,P1379,1.0,2025-10-03
+LEAR CORPORATION DBA EAGLE OTTAWA,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5677' target='_blank'>LEAR CORPORATION DBA EAGLE OTTAWA</a>,Oakland,Synthetic Minor,N5677,1.0,2025-09-30
+GERALD R FORD INTERNATIONAL AIRPORT,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0383' target='_blank'>GERALD R FORD INTERNATIONAL AIRPORT</a>,Kent,True Minor,P0383,1.0,2025-09-30
+"A & E AGGREGATES, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1031' target='_blank'>A & E AGGREGATES, INC.</a>",Livingston,Unknown,P1031,1.0,2025-09-29
+GOODALE ENTERPRISES WAYLAND FACILITY,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7189' target='_blank'>GOODALE ENTERPRISES WAYLAND FACILITY</a>,Allegan,Synthetic Minor,B7189,1.0,2025-09-29
+MOTUS INTEGRATED TECHNOLOGIES - MAPLEWOOD FACILITY,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5455' target='_blank'>MOTUS INTEGRATED TECHNOLOGIES - MAPLEWOOD FACILITY</a>,Allegan,Synthetic Minor,N5455,1.0,2025-09-28
+CADILLAC ASPHALT - SHELBY PLANT,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N0989' target='_blank'>CADILLAC ASPHALT - SHELBY PLANT</a>,Macomb,Synthetic Minor,N0989,1.0,2025-09-19
+"ROSEVILLE CRUSHED, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1407' target='_blank'>ROSEVILLE CRUSHED, LLC</a>",Macomb,Unknown,P1407,2.0,2025-09-15
+SUMPTER ENERGY ASSOCIATES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N8004' target='_blank'>SUMPTER ENERGY ASSOCIATES</a>,Macomb,Major,N8004,2.0,2025-09-11
+D&K VENTURES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1462' target='_blank'>D&K VENTURES</a>,Bay,Unknown,P1462,1.0,2025-09-09
+"JOHNSON & SONS EXCAVATING, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1431' target='_blank'>JOHNSON & SONS EXCAVATING, INC.</a>",Genesee,Unknown,P1431,1.0,2025-09-04
+CAPITAL ASPHALT,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0198' target='_blank'>CAPITAL ASPHALT</a>,Eaton,Synthetic Minor,P0198,1.0,2025-09-02
+CONNOR AGA  SPORTS FLOORING LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7099' target='_blank'>CONNOR AGA  SPORTS FLOORING LLC</a>,Iron,Synthetic Minor,B7099,1.0,2025-08-26
+HONEYWELL INTERNATIONAL  (BURDICK & JACKSON),<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B4303' target='_blank'>HONEYWELL INTERNATIONAL  (BURDICK & JACKSON)</a>,Muskegon,Synthetic Minor,B4303,1.0,2025-08-26
+EXCEL PATTERN AND TOOL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5716' target='_blank'>EXCEL PATTERN AND TOOL</a>,Shiawassee,Synthetic Minor,N5716,2.0,2025-08-15
+"WILLBEE TRANSIT MIX COMPANY, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1444' target='_blank'>WILLBEE TRANSIT MIX COMPANY, INC.</a>",Jackson,Unknown,P1444,3.0,2025-08-14
+"REQUEST FOODS, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N8192' target='_blank'>REQUEST FOODS, INC.</a>",Ottawa,True Minor,N8192,1.0,2025-08-11
+GREAT LAKES MINERAL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7801' target='_blank'>GREAT LAKES MINERAL</a>,Houghton,True Minor,N7801,1.0,2025-08-04
+ASTECH INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B4350' target='_blank'>ASTECH INC</a>,Tuscola,True Minor,B4350,1.0,2025-08-04
+"CADILLAC ASPHALT, LLC, TROY","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B4134' target='_blank'>CADILLAC ASPHALT, LLC, TROY</a>",Oakland,Synthetic Minor,B4134,1.0,2025-08-04
+"OWOSSO GRAPHIC ARTS, INC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6646' target='_blank'>OWOSSO GRAPHIC ARTS, INC</a>",Shiawassee,Synthetic Minor,N6646,2.0,2025-07-30
+NATIONAL INDUSTRIAL SHOP COATINGS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1350' target='_blank'>NATIONAL INDUSTRIAL SHOP COATINGS</a>,Midland,True Minor,N1350,1.0,2025-07-24
+HOMESTEAD TOOL INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1925' target='_blank'>HOMESTEAD TOOL INC</a>,Midland,True Minor,N1925,1.0,2025-07-23
+MICHIGAN SUGAR COMPANY - CARROLLTON FACTORY,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B2874' target='_blank'>MICHIGAN SUGAR COMPANY - CARROLLTON FACTORY</a>,Saginaw,True Minor,B2874,3.0,2025-07-18
+PADNOS RECYCLING- DOWAGIAC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1577' target='_blank'>PADNOS RECYCLING- DOWAGIAC</a>,Cass,Unknown,P1577,1.0,2025-07-11
+STANEK RACK COMPANY,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1450' target='_blank'>STANEK RACK COMPANY</a>,Wayne,Unknown,P1450,1.0,2025-07-02
+"SENSIENT FLAVORS, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B1633' target='_blank'>SENSIENT FLAVORS, INC.</a>",Huron,True Minor,B1633,1.0,2025-06-26
+SARGENT DOCKS & TERMINAL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1339' target='_blank'>SARGENT DOCKS & TERMINAL</a>,Saginaw,Unknown,P1339,1.0,2025-06-17
+"ASAHI KASEI PLASTICS NORTH AMERICA, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6707' target='_blank'>ASAHI KASEI PLASTICS NORTH AMERICA, INC.</a>",Livingston,Synthetic Minor,N6707,1.0,2025-06-11
+PETER-LACKE USA,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1726' target='_blank'>PETER-LACKE USA</a>,Oakland,Synthetic Minor,N1726,1.0,2025-06-10
+SMITH CONSTRUCTION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1439' target='_blank'>SMITH CONSTRUCTION</a>,Marquette,Unknown,P1439,1.0,2025-06-10
+"GREEN POLYMERIC MATERIALS, INC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7416' target='_blank'>GREEN POLYMERIC MATERIALS, INC</a>",Wayne,Synthetic Minor,N7416,1.0,2025-06-09
+NON FERROUS CAST ALLOYS INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6561' target='_blank'>NON FERROUS CAST ALLOYS INC</a>,Muskegon,True Minor,N6561,1.0,2025-05-28
+BARNES AEROSPACE,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=A1614' target='_blank'>BARNES AEROSPACE</a>,Ingham,True Minor,A1614,1.0,2025-05-28
+"ADVANCED MICRONUTRIENT PRODUCTS, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B1989' target='_blank'>ADVANCED MICRONUTRIENT PRODUCTS, INC.</a>",Saginaw,Synthetic Minor,B1989,1.0,2025-05-23
+UNIBAND USA LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1328' target='_blank'>UNIBAND USA LLC</a>,Kent,Unknown,P1328,1.0,2025-05-22
+HICKS PLASTICS COMPANY LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0457' target='_blank'>HICKS PLASTICS COMPANY LLC</a>,Macomb,Synthetic Minor,P0457,1.0,2025-05-22
+BASE SAND & GRAVEL LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1074' target='_blank'>BASE SAND & GRAVEL LLC</a>,Otsego,True Minor,P1074,1.0,2025-05-16
+CROSWELL LIGHT AND POWER DEPT,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5545' target='_blank'>CROSWELL LIGHT AND POWER DEPT</a>,Sanilac,Synthetic Minor,N5545,1.0,2025-05-15
+"MSV CONSTRUCTION, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0844' target='_blank'>MSV CONSTRUCTION, INC.</a>",Kent,True Minor,P0844,1.0,2025-05-14
+R & P RESTORATION & PAINT,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5345' target='_blank'>R & P RESTORATION & PAINT</a>,Cass,Unknown,N5345,1.0,2025-04-04
+"MICHIGAN FOAM PRODUCTS, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1507' target='_blank'>MICHIGAN FOAM PRODUCTS, LLC</a>",Kent,Unknown,P1507,3.0,2025-03-18
+"AMERICHEM OF MICHIGAN, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B5644' target='_blank'>AMERICHEM OF MICHIGAN, INC.</a>",Kent,True Minor,B5644,1.0,2025-03-13
+"WALMART STORES EAST, LP SUPERCENTER #5842","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1337' target='_blank'>WALMART STORES EAST, LP SUPERCENTER #5842</a>",Wayne,Unknown,P1337,1.0,2025-03-12
+"WALMART STORES EAST, LP SUPERCENTER #2872","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1335' target='_blank'>WALMART STORES EAST, LP SUPERCENTER #2872</a>",Wayne,Unknown,P1335,1.0,2025-03-12
+PRO V ENTERPRISES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=M4798' target='_blank'>PRO V ENTERPRISES</a>,Wayne,True Minor,M4798,1.0,2025-03-05
+CHOICE LABORATORIES,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1422' target='_blank'>CHOICE LABORATORIES</a>,Jackson,Unknown,P1422,1.0,2025-01-14
+UPLIFT'N LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1534' target='_blank'>UPLIFT'N LLC</a>,Iron,Unknown,P1534,1.0,2025-01-14
+CERTAINTEED CEILINGS CORP,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B1479' target='_blank'>CERTAINTEED CEILINGS CORP</a>,Baraga,Synthetic Minor,B1479,1.0,2025-01-07
+"FERROUS PROCESSING & TRADING CO. PONTIAC, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B4146' target='_blank'>FERROUS PROCESSING & TRADING CO. PONTIAC, LLC</a>",Oakland,True Minor,B4146,1.0,2024-12-27
+AMERICAN JETWAY CORP,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B8735' target='_blank'>AMERICAN JETWAY CORP</a>,Wayne,True Minor,B8735,1.0,2024-12-05
+GRAND RAPIDS IRON & METAL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1508' target='_blank'>GRAND RAPIDS IRON & METAL</a>,Kent,Unknown,P1508,1.0,2024-11-04
+"NORPLAS INDUSTRIES, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1491' target='_blank'>NORPLAS INDUSTRIES, INC.</a>",Wayne,Unknown,P1491,1.0,2024-09-10
