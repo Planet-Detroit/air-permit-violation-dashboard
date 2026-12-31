@@ -3,7 +3,18 @@
 #### by [Shelby Jouppi](https://www.shelbyjouppi.com), Data Reporter
 This dashboard contains an interactive map of Michigan facilities that have violatated their [air permits](https://www.epa.gov/sites/default/files/2013-09/documents/cmspolicy.pdf) within the past five and a half years, as well as a digest of the most recent violation notices issued by the Michigan Department of Environment Great Lakes and Energy (EGLE) that oversees the air quality program.
 
-The map updates daily with new violation notices posted to [EGLE's Air Quality Division database.](https://www.egle.state.mi.us/aps/downloads/srn/)
+The map updates daily with new violation notices collected from [EGLE's MiEnviro portal](https://mienviro.michigan.gov/nsite/map/help). Maintenance guide: [MAINTENANCE.md](MAINTENANCE.md).
+
+### Data source update (December 2026)
+
+Since December 31, 2026 the dashboard collects violation notices directly from
+MiEnviro with `mienviro_collector.py` (Shelby Jouppi's document scraper, which
+it used to read, stopped on October 27, 2026). Each night it finds the air
+facilities with a compliance notice last month and this month, reads their
+document lists, and keeps the violation notice from each enforcement record.
+Notices from September 2024 through December 2026 were backfilled the same
+day. See [MAINTENANCE.md](MAINTENANCE.md) for how it works and what to do when
+it breaks.
 
 ### Data source update (September 2026)
 
@@ -18,9 +29,8 @@ MiEnviro URLs (old URLs still parse from the filename), and the map builder
 adds a count column for any new calendar year. `test_parser_helpers.py` covers
 both; the workflow runs the tests before scraping.
 
-Known gap: the dataset has no documents for January 2025 through June 2026, so
-violation notices from that period are not on the map until they are backfilled
-from MiEnviro.
+(The gap this left, January 2025 through mid-2026, was backfilled from
+MiEnviro in December 2026.)
 
 ### How it works
 🔍 **1. Finding and parsing new violation notices** 

@@ -1,0 +1,103 @@
+# Maintaining the Michigan Air Permit Violation Dashboard
+
+_Last updated: December 31, 2026_
+
+## What this does
+
+dashboard.planetdetroit.org maps every Michigan facility that EGLE's Air
+Quality Division has sent a **violation notice** since 2018, with the text of
+each notice and a link to the original PDF.
+
+Every night, a GitHub Action (the "scrape" job) runs four steps:
+
+1. **Collect.** `mienviro_collector.py` asks EGLE's MiEnviro portal which air
+   facilities got a compliance notice last month and this month, reads each
+   facility's document list, and keeps the violation notices it doesn't
+   already have. About 30 to 60 requests, one second apart, identified as
+   Planet Detroit.
+2. **Read.** `EGLE-AQD-violation-parser-mapbuilder.py` downloads each new
+   notice PDF, pulls out what EGLE cited, and updates the map files.
+3. **Check.** `mienviro_collector.py --finish` confirms that every
+   violation-notice record MiEnviro showed for the facilities checked made it
+   into the published data, then writes `output/status.json` (when the run
+   finished, how many notices were added, anything missing). It makes no
+   requests to the state.
+4. **Publish.** The job commits the new data (GitHub Pages serves it within
+   minutes) and updates the public Google Sheet.
+
+## How to tell it's working
+
+- **On the page:** under the title it says "Data updated _date_." If the last
+  successful run is more than 48 hours old, a yellow "Heads up" banner
+  appears at the top.
+- **On GitHub:** [Actions tab → scrape](https://github.com/Planet-Detroit/air-permit-violation-dashboard/actions/workflows/scrape.yml)
+  shows a green check for each night.
+- **When it fails:** the job opens a GitHub issue labeled
+  `data-update-failed` (later failures add comments to the same issue). GitHub
+  emails people who watch the repository. **Make sure you are watching it**
+  (repo page → Watch → All activity, or Custom → Issues).
+- **Completeness:** `output/status.json` lists each month's check, for
+  example "18 of 18 notice records published." `recall_problem: true` means
+  a finished month is missing more than 5%, and each problem is spelled out:
+  "no notice file found" (EGLE filed only emails or attachments under that
+  record) or "collected but not in the published data" (the parser dropped
+  it). Note: MiEnviro's own map filters can't serve as this check. They
+  match a facility with a violation notice at *any* time plus *any*
+  compliance letter that month.
+
+## If EGLE or the State asks us to stop
+
+Planet Detroit wrote to EGLE asking for permission to collect automatically
+(no reply as of Dec 31, 2026). Michigan.gov's terms say automated access
+needs a written agreement. **If anyone from the State asks us to stop, stop
+the same day:**
+
+1. In the repository, add a file named `PAUSE_COLLECTION` (any content, for
+   example who asked and when). Ask Claude, or on GitHub: Add file → Create
+   new file → name it `PAUSE_COLLECTION` → Commit.
+2. That's it. Every later run sees the file and stops **before contacting
+   MiEnviro**. The page keeps the existing data, and after 48 hours it shows
+   the stale-data banner, so readers aren't misled.
+3. To resume (only with the State's OK), delete the file.
+
+## Common problems
+
+| What you see | Likely cause | What to do |
+|---|---|---|
+| Red X on the nightly run, issue opened | Read the issue's link to the run. Usually one of the rows below. | Ask Claude to read the failed run's log. |
+| "the issue-date filter was probably ignored" | EGLE renamed a filter in MiEnviro. The collector refused to pull every site. | Ask Claude to re-find the filter names (see the top of `mienviro_collector.py`). |
+| A 4xx/5xx error from mienviro.michigan.gov | MiEnviro is down, or has changed. | Wait a day. If it persists, check MiEnviro in a browser. If access is blocked on purpose, treat it as a request to stop (above). |
+| "Python version … not found", or install errors | GitHub updated its servers (this caused the Oct–Dec 2026 outage). | Ask Claude to update `.github/workflows/scrape.yml`. `test_workflow.py` checks this. |
+| The run is green but the page shows the banner | The job was switched off. GitHub turns off scheduled jobs after 60 days with no commits. | Actions tab → scrape → "Enable workflow". |
+| `recall_problem: true` | A record had no recognizable notice file, or a notice didn't make it through the parser. | The problems are listed in `output/status.json`. Look the record up in MiEnviro, or ask Claude to investigate. |
+| Notices at "sites without an EGLE ID" | A few MiEnviro sites have no facility ID (SRN) in their name, so they can't go on the map. | Listed in `output/collector-unmatched.json`. Usually a handful. |
+
+## Files
+
+- `mienviro_collector.py`: collection, completeness check, status file
+- `EGLE-AQD-violation-parser-mapbuilder.py`: reads PDFs, builds map files
+- `output/mienviro-documents.csv`: every notice collected from MiEnviro
+- `output/EGLE-AQD-Violation-Notices-2018-Present.csv`: the public dataset
+- `output/report-collector.csv`: one row per month per run (sites, new notices)
+- `output/status.json` / `status.js`: what the page's "Data updated" line reads
+- `docs/EGLE-AQD-source-directory-geocoded.csv`: facility directory (from 2022; new facilities are added automatically from MiEnviro)
+- `archive/`: copies of notice PDFs from the nightly runs (the 2024–26 backfill did not save copies, to keep the site under GitHub Pages' size limit)
+
+## Backfilling a date range
+
+Actions tab → scrape → "Run workflow". Enter months (for example
+`2025-01:2025-06`) and set "archive_pdfs" to `0`. It collects that range,
+skipping anything already in the data.
+
+## Dependencies
+
+- EGLE MiEnviro (nSITE) public map explorer: undocumented, no login
+- GitHub Actions (nightly job) and GitHub Pages (the page)
+- Google Sheets, via a service-account key stored as the `PYG_SHEETS_AUTH` GitHub secret
+- Mapbox (map tiles)
+
+## Tests
+
+`python -m pytest` runs 50+ tests, also before every nightly run. They
+use a real MiEnviro response recorded Dec 31, 2026 (`fixtures/`), so
+they never contact the State.

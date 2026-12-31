@@ -1557,3 +1557,16 @@ ul {
       line-height: 1.7em;
     }
    
+
+/* Stale-data banner (shown by docs/freshness.js when data is over 48 hours old) */
+.stale-banner {
+	background: #FFF4CE;
+	border-bottom: 2px solid #FFBD00;
+	padding: 0.6em 1.2em;
+	font-size: 0.95em;
+	text-align: center;
+}
+.data-updated {
+	font-size: 0.85em;
+	font-style: italic;
+}

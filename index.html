@@ -54,22 +54,11 @@
 		<img src = "img/PlanetDetroitLogo.svg" id="logo-link" alt="Planet Detroit Logo link which leads to planetdetroit.org"/>
 	</a>
 </div>
-<div id="constructionPopup" class="modal">
-
-	<!-- Modal content -->
-	<div class="modal-content">
-		<span class="close-construction">&times;</span>
-		<h4>🚧 As of 2025, the Michigan Air Violation Tracker is no longer updating.</h4>
-		<p>Due to a change in how EGLE manages Air Quality Division documents, our dashboard can no longer access new information.
-		We are working on updating the tracker this spring so we can once again provide you with daily updates.</p>
-		<p>In the meantime, you can look up the most recent violations for a particular facility by using EGLE's <a href="https://mienviro.michigan.gov/nsite/map/help" class="article" target="_blank">
-			MIEnviro Portal.</a> All you need is the facility's name or SRN. And you can still use the tracker to explore 
-			violations from from 2018-2024.</p>
-		<p>If you have any questions or comments, feel free to reach out to Planet Detroit by 
-			<a href="https://docs.google.com/forms/d/e/1FAIpQLSeyD9fDYQl-aESPyL99OUJtepMMdAImj5yvUR-1hUkvZfzznQ/viewform" class="article" target="_blank">
-				filling out this form.</a></p>
-	</div>
-
+<div id="stale-banner" class="stale-banner" style="display:none;" role="status">
+	<p><strong>Heads up:</strong> this map has not updated<span class="stale-since"></span>.
+	The violations shown may not include the most recent notices. We are working on it; in the meantime,
+	EGLE's <a href="https://mienviro.michigan.gov/nsite/map/help" class="article" target="_blank">MiEnviro portal</a>
+	has every facility's documents.</p>
 </div>
 <div id="intro-container">
 	<div id="small-screen-alert">
@@ -78,7 +67,8 @@
 	</div>
 	<div id="title-mobile">
 		<h1 style="text-align:center;">Michigan Air Permit Violations</h1>
-		<h2 style="text-align:center;">2018 - 2024</h2>
+		<h2 style="text-align:center;">2018 - present</h2>
+		<p class="data-updated" style="text-align:center;"></p>
 	</div>
 	<div id="intro-mobile">
 		<h2>Welcome to Planet Detroit's interactive map of Michigan air permit violations.</h2>
@@ -88,7 +78,7 @@
 		<p>Violation notices may be about excessive pollution levels, failure to keep records,
 			maintain equipment, renew permits and more.</p>
 			<p>Each circle represents one facility and is sized by the number of violation notices
-				the company received between 2018-2024.</p>
+				the company received since 2018.</p>
 			<p>Click on the circles to read more about the specific violations
 				and find links to each document. Or search for a location and 
 				browse the facilities nearby.</p>
@@ -103,7 +93,7 @@
 
 	<div id = "mobile-legend">
 		<div>
-            <h4>Violation Notices Issued 2018-2024</h4>
+            <h4>Violation Notices Issued Since 2018</h4>
 			<p>Click on a facility for details about its violation notices.</p>
 			<img src="img/legend-dots-02.svg" id="dot-size-img"/>
         </div>
@@ -126,7 +116,7 @@
 		</div>
 		<div class="legend-container">
 		<div id="violations-legend" class="legend2">
-            <h4>Violation Notices Issued <br/>2018 - 2024</h4>
+            <h4>Violation Notices Issued <br/>Since 2018</h4>
 			<p>Click on a facility for details about its violation notices.</p>
 			<img src="img/legend-dots-02.svg" id="dot-size-img"/>
         </div>
@@ -139,7 +129,7 @@
             <div><span style="background-color: #FFBD00"></span>True Minor Source</div>
         </div>
 		<div id= "data-source">
-			<p>Source: EGLE's database of <a href="https://www.shelbyjouppi.com/egle-air-database" target="_blank">air polluter documents.</a></p>
+			<p>Source: EGLE Air Quality Division violation notices, collected from <a href="https://mienviro.michigan.gov/nsite/map/help" target="_blank">MiEnviro</a>.</p>
 		</div>
 		</div>
 
@@ -181,7 +171,8 @@
 		<div id="company-profile">
 			<div id="title-desktop">
 				<h1 style="text-align:center;">Michigan Air Permit Violations</h1>
-				<h2 style="text-align:center;">2018 - 2024</h2>
+				<h2 style="text-align:center;">2018 - present</h2>
+		<p class="data-updated" style="text-align:center;"></p>
 			</div>
 		</div>
 		<div id="company-violations">
@@ -193,7 +184,7 @@
 				<p>Violation notices may be about excessive pollution levels, failure to keep records,
 					maintain equipment, renew permits and more.</p>
 				<p>Each circle represents one facility and is sized by the number of violation notices
-					the company received between 2018 - 2024.</p>
+					the company received since 2018.</p>
 				<p>Click on the circles to read more about the specific violations
 					and find links to each document. Or search for a location and 
 				    browse the facilities nearby.</p>
@@ -263,16 +254,16 @@
 	<p>It could be that the source has emitted more air pollution than is allowed, 
 	or failed to track its emissions, maintain equipment or acquire a permit in the first place.</p>
 
-	<p>These violations are public records, but they are not easy to find as they live in a <a class="article" href="https://www.egle.state.mi.us/aps/downloads/SRN/" target="_blank">system of folders</a>
-		in EGLE's database. Planet Detroit's Air Permit Violation Dashboard is an attempt 
+	<p>These violations are public records, but they are not easy to find: they live among
+		hundreds of thousands of documents in EGLE's <a class="article" href="https://mienviro.michigan.gov/nsite/map/help" target="_blank">MiEnviro portal</a>.
+		Planet Detroit's Air Permit Violation Dashboard is an attempt
 		to make this information more accessible.</p>
-		
-		<p>The map and recent violations are no longer updating on a daily basis due to the change to
-			EGLE's data management. You can explore sources of air pollution that have violated
-		their permits between 2018-2024. To find the most recent violations for a 
-		particular facility, use <a class="article" href="https://mienviro.michigan.gov/nsite/map/help" target="_blank">EGLE's MIEnviro Portal.</a>
-		You can find more information about these facilities 
-		and others by browsing the <a class="article" href="https://www.tinyurl.com/egle-air-documents" target="_blank">full dataset</a>  
+
+		<p>The map and recent violations update daily. Each night we collect new violation notices
+		from MiEnviro, read each notice and add it to the map, with a link to the original document.
+		<span class="data-updated"></span>
+		You can find more information about these facilities
+		and others by browsing the <a class="article" href="https://www.tinyurl.com/egle-air-documents" target="_blank">full dataset</a>
 		for inspection reports, enforcement notices, older violations and more.
 		<em>Pro Tip: Find a specific facility by using its "SRN" or State Registration Number located
 		at the top right of their profile on the map.</em>
@@ -285,7 +276,8 @@
 	<p><b>Get the data</b></p>
 	<p><a class="data-btn" href="https://tinyurl.com/mi-air-violations" target="_blank">Google Sheet</a><a class="data-btn" href="https://raw.githubusercontent.com/Planet-Detroit/air-permit-violation-dashboard/main/output/EGLE-AQD-Violation-Notices-2018-Present.csv" target="_blank">Live Link to CSV</a><a class="data-btn" href="https://github.com/Planet-Detroit/air-permit-violation-dashboard/blob/main/README.md" target="_blank">Read Documentation</a></p>
 	 <hr/>
-	 <p><em>Data collection, automation and dashboard design by <a class="article" target="_blank" href="https://www.shelbyjouppi.com">Shelby Jouppi.</a> Editing by <a href="https://planetdetroit.org/author/nina-ignaczak/" target="_blank" class="article">Nina Ignaczak.</a></em>
+	 <p><em>Data collection, automation and dashboard design by <a class="article" target="_blank" href="https://www.shelbyjouppi.com">Shelby Jouppi.</a> Editing by <a href="https://planetdetroit.org/author/nina-ignaczak/" target="_blank" class="article">Nina Ignaczak.</a>
+	 Data collection rebuilt by Planet Detroit in December 2026, after EGLE moved its documents to MiEnviro.</em>
 	</p>
 	</div>
 </div>
@@ -336,6 +328,8 @@
 	<!-- Loading Data -->
 	<script type="text/javascript" src="output/violation-map-geo-data.js"></script>
 	<script type="text/javascript" src="output/recent-violations.js"></script>
+	<script type="text/javascript" src="output/status.js"></script>
+	<script type="text/javascript" src="docs/freshness.js"></script>
 
 	<!-- Loading Map & Dashboard -->
 	<script type="text/javascript" src="docs/dashboard.js"></script>

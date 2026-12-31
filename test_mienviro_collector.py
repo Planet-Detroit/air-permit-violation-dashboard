@@ -98,6 +98,32 @@ def test_a_second_notice_is_picked_over_the_old_copy_filed_with_it():
     assert mc.pick_notice(record)["docMgmtDocMgmtId"] == "second"
 
 
+def test_a_notice_with_a_description_is_still_found():
+    # Real case, record VN-017233 (N5345): the notice itself has a description.
+    record = [doc("Violation Notice", doc_id="n5345", date="2025-04-04T00:00:00-04:00",
+                  name="N5345 VN No. 1 – First Violation Notice in response to", descr="N5345 Violation Notice")]
+    assert mc.pick_notice(record)["docMgmtDocMgmtId"] == "n5345"
+
+
+def test_replies_and_extensions_are_never_picked_even_with_a_vn_name():
+    record = [doc("Violation Notice", doc_id="rvn", name="Update Response Letter - Signed.pdf", descr="Updated RVN"),
+              doc("Violation Notice", doc_id="ext", name="Extension request for VN-020137.pdf", descr="Extension granted"),
+              doc("Violation Notice", doc_id="log", name="WP Load Logs .pdf", descr="Loading/unloading log"),
+              doc("Violation Notice", doc_id="reply", name="Response to Violation Notice VN-017233.pdf", descr="Company reply")]
+    assert mc.pick_notice(record) is None
+
+
+def test_every_record_seen_is_accounted_for():
+    # Completeness: each violation-notice record MiEnviro shows (in the window)
+    # is either collected, already in our data, or listed as a problem.
+    result = mc.collect(FakeClient(), ["2026-11"], known_urls=set())
+    statuses = {r["record"]: r["status"] for r in result.records}
+    assert statuses["VN-019999"] == "collected"
+    assert statuses["VN-020064"] == "no_egle_id"  # Rust Doctors
+    assert set(statuses.values()) <= {"collected", "already_had", "no_notice_file", "no_egle_id"}
+    assert sum(1 for v in statuses.values() if v == "collected") == len(result.rows)
+
+
 def test_facility_id_and_name_come_from_the_site_name():
     assert mc.srn_from_site_name("Aurorium Zeeland LLC (B2817)") == "B2817"
     assert mc.facility_name_from_site_name("Aurorium Zeeland LLC (B2817)") == "Aurorium Zeeland LLC"
@@ -145,7 +171,7 @@ def test_rows_have_the_columns_the_parser_reads():
 def test_notices_already_collected_are_not_added_again():
     first = mc.collect(FakeClient(), ["2026-11"], known_urls=set()).rows
     by_url = mc.collect(FakeClient(), ["2026-11"], known_urls=set(first.doc_url)).rows
-    by_record = mc.collect(FakeClient(), ["2026-11"], known_urls=set(), known_records=set(first.nsite_record)).rows
+    by_record = mc.collect(FakeClient(), ["2026-11"], known_urls=set(), known_records=dict(zip(first.nsite_record, first.doc_url))).rows
     assert len(by_url) == 0 and len(by_record) == 0
 
 
@@ -271,31 +297,117 @@ def test_parser_counts_scanned_pdfs_without_crashing():
     assert parser.index("unparsable_pdfs = 0") < parser.index("unparsable_pdfs = unparsable_pdfs + 1")
 
 
-def test_recall_matches_nsite_facilities_against_the_dataset():
-    # nSITE lists the facilities with a Violation Notice that month; each one
-    # should have a notice in our data dated within the look-back.
-    nsite = {"totalSiteCount": 3, "insertUpdateList": [
-        {"siteId": "1", "siteName": "A (N0001)"}, {"siteId": "2", "siteName": "B (N0002)"},
-        {"siteId": "3", "siteName": "No ID Co"}]}
-    dataset = pd.DataFrame({"srn": ["N0001", "N0002"], "date": pd.to_datetime(["2026-10-20", "2025-01-01"])})
-    check = mc.recall_check(FakeClient(search_response=nsite), "2026-11", dataset, current_month="2026-12")
-    assert check["expected"] == 2 and check["found"] == 1   # N0002's only notice is too old
-    assert check["missing"] == ["N0002"] and check["no_egle_id"] == 1
-    assert check["flag"] is True
+def test_recall_summary_flags_records_we_could_not_use_or_did_not_publish():
+    records = [{"record": "VN-1", "month": "2026-10", "status": "collected", "doc_url": "u1", "srn": "N0001"},
+               {"record": "VN-2", "month": "2026-10", "status": "already_had", "doc_url": "u2", "srn": "N0002"},
+               {"record": "VN-3", "month": "2026-10", "status": "no_notice_file", "doc_url": None, "srn": "N0003"},
+               {"record": "VN-4", "month": "2026-10", "status": "no_egle_id", "doc_url": "u4", "srn": None}]
+    dataset_urls = {"u1", "u2"}
+    summary = mc.recall_summary(records, dataset_urls, current_month="2026-12")
+    october = summary[0]
+    assert october["month"] == "2026-10"
+    assert october["expected"] == 3 and october["found"] == 2   # no-ID sites can't be mapped; listed separately
+    assert october["problems"] == ["VN-3 (N0003): no notice file found"]
+    assert october["flag"] is True
+
+    # A collected notice the parser failed to publish is a problem too.
+    summary = mc.recall_summary(records[:1], set(), current_month="2026-12")
+    assert summary[0]["found"] == 0 and "not in the published data" in summary[0]["problems"][0]
 
 
 def test_finish_writes_status_but_not_when_paused(tmp_path):
     (tmp_path / "output").mkdir()
-    pd.DataFrame({"srn": ["N0001"], "date": ["2026-11-03"], "doc_url": ["u"]}).to_csv(
+    pd.DataFrame({"srn": ["N0001"], "date": ["2026-11-03"], "doc_url": ["u1"]}).to_csv(
         tmp_path / mc.PARSED_FILE, index=False)
     pd.DataFrame({"run_date": ["2026-12-31"], "new_notices": [4]}).to_csv(tmp_path / mc.REPORT_FILE, index=False)
-    nsite = {"totalSiteCount": 1, "insertUpdateList": [{"siteId": "1", "siteName": "A (N0001)"}]}
-    status = mc.finish(FakeClient(search_response=nsite), ["2026-11"], root=tmp_path,
-                       now=pd.Timestamp("2026-12-31T09:00:00-05:00"))
+    (tmp_path / mc.RECORDS_FILE).write_text(json.dumps(
+        [{"record": "VN-1", "month": "2026-11", "status": "collected", "doc_url": "u1", "srn": "N0001"}]))
+    status = mc.finish(["2026-11"], root=tmp_path, now=pd.Timestamp("2026-12-31T09:00:00-05:00"))
     assert status["recall"][0]["found"] == 1 and status["recall_problem"] is False
     assert (tmp_path / "output" / "status.json").exists()
 
     (tmp_path / mc.PAUSE_FILE).write_text("stop")
     (tmp_path / "output" / "status.json").unlink()
-    assert mc.finish(FakeClient(), ["2026-11"], root=tmp_path) == "paused"
+    assert mc.finish(["2026-11"], root=tmp_path) == "paused"
     assert not (tmp_path / "output" / "status.json").exists()
+
+
+def test_a_cluster_at_a_single_point_is_searched_with_a_small_margin():
+    # Several permits at one address make a cluster whose area has zero size;
+    # MiEnviro rejects that, so the collector widens it slightly.
+    cluster = {"siteId": None, "minLat": 42.5, "maxLat": 42.5, "minLong": -83.1, "maxLong": -83.1,
+               "clusterSites": json.dumps([{"siteId": "a", "siteName": "A (N0001)"}, {"siteId": "b", "siteName": "B (N0002)"}])}
+    seen = []
+
+    def answer(filters, bbox):
+        seen.append(bbox)
+        if bbox == mc.MICHIGAN_BBOX:
+            return {"totalSiteCount": 2, "insertUpdateList": [cluster]}
+        return {"totalSiteCount": 2, "insertUpdateList": [
+            {"siteId": "a", "siteName": "A (N0001)", "geographyWKT": "POINT(-83.1 42.5)"},
+            {"siteId": "b", "siteName": "B (N0002)", "geographyWKT": "POINT(-83.1 42.5)"}]}
+
+    sites = mc.find_sites(FakeClient(search_response=answer), "2026-11")
+    south, north, west, east = seen[1]
+    assert south < 42.5 < north and west < -83.1 < east
+    assert {s["site_id"] for s in sites} == {"a", "b"}
+
+
+def test_a_rejected_zoom_in_falls_back_to_the_cluster_list():
+    import requests
+    cluster = {"siteId": None, "minLat": 42.3, "maxLat": 42.6, "minLong": -83.2, "maxLong": -82.9,
+               "clusterSites": json.dumps([{"siteId": "a", "siteName": "A (N0001)"}])}
+
+    def answer(filters, bbox):
+        if bbox == mc.MICHIGAN_BBOX:
+            return {"totalSiteCount": 1, "insertUpdateList": [cluster]}
+        raise requests.HTTPError("400 Client Error: Bad Request")
+
+    sites = mc.find_sites(FakeClient(search_response=answer), "2026-11")
+    assert [s["srn"] for s in sites] == ["N0001"]
+
+
+# Real records where "newest file without a description" picked the wrong paper.
+@pytest.mark.parametrize("record,expected", [
+    ([doc("Violation Notice", doc_id="vn", date="2024-09-05T00:00:00-04:00", name="P0727_Violation Notice_09-05-2024"),
+      doc("Violation Notice", doc_id="rvn", date="2025-08-06T00:00:00-04:00",
+          name="2024-9-26 Tribar-P5 RVN for 9-5 dynes VN(31120134.1).docx")], "vn"),
+    ([doc("Violation Notice", doc_id="vn", date="2024-12-06T00:00:00-05:00", name="B7357 VN 12-6-24.pdf", descr="Violation Notice"),
+      doc("Violation Notice", doc_id="reply", date="2024-12-24T00:00:00-05:00",
+          name="Letter EGLE responding to NOV dated 12.6.24.pdf", descr="RVN"),
+      doc("Violation Notice", doc_id="followup", date="2025-01-24T00:00:00-05:00", name="Follow up letter  01-24-2025.pdf")], "vn"),
+    ([doc("Violation Notice", doc_id="vn", date="2025-07-23T00:00:00-04:00", name="N7379_Air Violation Notice_073025"),
+      doc("Violation Notice", doc_id="body", date="2025-07-30T00:00:00-04:00", name="Email Body"),
+      doc("Violation Notice", doc_id="reply", date="2025-08-05T00:00:00-04:00", name="EGLE VN Response Letter 8.5.25.pdf")], "vn"),
+    ([doc("Violation Notice", doc_id="reply", date="2024-09-26T00:00:00-04:00",
+          name="P0727_Violation Notice Response_09-26-2024")], None),
+])
+def test_the_notice_wins_over_replies_and_follow_ups(record, expected):
+    picked = mc.pick_notice(record)
+    assert (picked["docMgmtDocMgmtId"] if picked else None) == expected
+
+
+def test_a_notice_filed_twice_on_the_same_day_is_kept_once():
+    # B7357: the same notice under record VN-016866 and as a loose file.
+    docs = {"site": {"queryResults": [
+        doc("Violation Notice", doc_id="numbered", date="2024-12-06T00:00:00-05:00", name="B7357 VN 12-6-24.pdf",
+            descr="Violation Notice", record="VN-016866"),
+        doc("Violation Notice", doc_id="loose", date="2024-12-06T00:00:00-05:00", name="B7357_Violation Notice_12-06-2024",
+            record=None)]}}
+    search = {"totalSiteCount": 1, "insertUpdateList": [{"siteId": "site", "siteName": "Temperform LLC (B7357)",
+                                                          "geographyWKT": "POINT(-83 42)"}]}
+    rows = mc.collect(FakeClient(search_response=search, documents=docs), ["2024-12"], known_urls=set()).rows
+    assert list(rows.nsite_doc_id) == ["numbered"]
+
+
+def test_a_record_already_collected_is_checked_against_the_link_we_stored():
+    first = mc.collect(FakeClient(), ["2026-11"], known_urls=set()).rows
+    stored = dict(zip(first.nsite_record, first.doc_url))
+    again = mc.collect(FakeClient(), ["2026-11"], known_urls=set(), known_records=stored)
+    entry = next(r for r in again.records if r["record"] == "VN-019999")
+    assert entry["status"] == "already_had" and entry["doc_url"] == stored["VN-019999"]
+
+
+def test_the_document_name_is_kept_for_auditing():
+    rows = mc.collect(FakeClient(), ["2026-11"], known_urls=set()).rows
+    assert "N7817_ Violation Notice 11-16-26" in set(rows.nsite_doc_name)

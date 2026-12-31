@@ -1,7 +1,7 @@
 # Feature Spec: Restore and harden the Michigan Air Permit Violation Dashboard
 
 **Date**: 2026-09-05
-**Status**: Draft (for Nina's approval; open decisions listed at the end)
+**Status**: Approved and built Dec 31, 2026 (see "Decisions" at the end and MAINTENANCE.md)
 
 ---
 
@@ -205,3 +205,32 @@ Stability
 
 _After approval: write the automated tests for each acceptance criterion
 first, then implement, then update MAINTENANCE.md._
+
+---
+
+## Decisions (Dec 31, 2026)
+
+- **Collect directly from MiEnviro: yes.** Shelby Jouppi is no longer
+  involved; her scraper stopped Oct 27, 2026. Planet Detroit has sent EGLE a
+  letter asking for permission (no reply yet). We collect, and **stop the
+  same day if the State asks**: the `PAUSE_COLLECTION` file halts every run
+  before it contacts MiEnviro.
+- **Scope: permitted air facilities.** MiEnviro no longer has a separate
+  Title V site type, so "Air - Air Facility" covers Title V plants. Asbestos
+  and dry-cleaner notices stay out (open decision 1, per the recommendation).
+- **Failure notification:** a GitHub issue (label `data-update-failed`) for
+  now, since it needs no new keys. Slack, via the Slack app per CLAUDE.md, is
+  a later upgrade that needs a bot token (open decision 2).
+- **Credit line:** kept Shelby's credit and added "Data collection rebuilt
+  by Planet Detroit in December 2026" (open decision 4, per the recommendation).
+- **Backfill review** (open decision 3): checked in-session before
+  publishing (letterhead check on every notice, duplicate check, sample read).
+
+What we learned building it (affects requirements 1 and 2):
+- EGLE files every paper in an enforcement case (the notice, cover emails,
+  company replies) under one record number (VN-019999). The collector keeps
+  one document per record: the notice itself.
+- The document date is when the file was created, often weeks before the
+  notice was issued (N7817: created Oct 19, issued Nov 16). The dataset has
+  used this date since Sept 2024. Reading the letter date from the PDF would
+  be more accurate (follow-up).

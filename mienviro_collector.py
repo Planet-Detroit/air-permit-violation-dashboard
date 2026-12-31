@@ -53,6 +53,7 @@ DOCUMENTS_FILE = "output/mienviro-documents.csv"
 PARSED_FILE = "output/EGLE-AQD-Violation-Notices-2018-Present.csv"
 DIRECTORY_FILE = "docs/EGLE-AQD-source-directory-geocoded.csv"
 REPORT_FILE = "output/report-collector.csv"
+RECORDS_FILE = "output/collector-records.json"  # this run's records, for the completeness check
 
 # nSITE filter names, found by testing against known counts on 2026-12-31.
 # nSITE ignores a filter name it doesn't know (and returns every site), which
@@ -63,6 +64,7 @@ ENFORCEMENT_FILTER = "4A_Enforcement Type"
 SITE_TYPE = "Air - Air Facility"  # "Air - Title V Facility" no longer exists in nSITE (Dec 2026)
 MAX_SITES_PER_MONTH = 600  # real months run 10-200; an ignored date filter returns 2,000+
 MAX_CLUSTER_DEPTH = 6
+CLUSTER_MARGIN = 0.002  # degrees (~200 m) added around a cluster's area; a zero-size area is rejected
 LOOKBACK_MONTHS = 3  # notice files are often created weeks before the issue date
 
 # Michigan, generously (south, north, west, east)
@@ -77,7 +79,7 @@ SRN_IN_NAME = re.compile(r"\(([A-Z]\d{4})\)\s*$")
 
 DOCUMENT_COLUMNS = ["date", "year", "facility_name", "doc_type", "type_name", "doc_url", "srn", "epa_class",
                     "city", "zip", "county", "type_simple", "address_full", "nsite_doc_id", "nsite_category",
-                    "nsite_site_id", "nsite_record", "notice_type"]
+                    "nsite_site_id", "nsite_record", "nsite_doc_name", "notice_type"]
 
 
 class CollectorError(RuntimeError):
@@ -91,16 +93,32 @@ def is_violation_notice(doc):
             and bool(NOTICE_TYPE.match((doc.get("docMgmtSourcetype") or "").strip())))
 
 
+# Replies and correspondence. "Response" alone is not enough: N5345's notice is
+# named "...First Violation Notice in response to..." (an inspection).
+NOT_THE_NOTICE = re.compile(
+    r"\bresponse\s+(letter|to\s+(the\s+)?(violation|vn))|notice\s+response|respond|\brvn\b|^re[_:]\s"
+    r"|extension|follow[ -]?up|reminder|email body",
+    re.IGNORECASE)
+MENTIONS_NOTICE = re.compile(r"violation notice|\bvn\b", re.IGNORECASE)
+
+
 def pick_notice(record_docs):
     """From all documents filed under one violation-notice record, the notice
-    itself: no description, not an email (.msg), not an "email body" draft.
+    itself. Never an email (.msg), a reply, an extension or a follow-up.
+    Prefer a file whose name or description says "violation notice" or "VN"
+    (B7357, N7379, P0727 showed that "newest file without a description" can
+    be a follow-up letter); failing that, a file with no description.
     If several qualify, the newest: a second notice's record also holds a
     copy of the earlier first notice for reference (SVN-02021, P1383).
     None if the record holds only attachments."""
-    candidates = [d for d in record_docs
-                  if not (d.get("docMgmtDocDescr") or "").strip()
-                  and not (d.get("docMgmtDocName") or "").lower().endswith(".msg")
-                  and "email body" not in (d.get("docMgmtDocName") or "").lower()]
+    def text(d):
+        return f"{d.get('docMgmtDocName') or ''} {d.get('docMgmtDocDescr') or ''}"
+    usable = [d for d in record_docs
+              if not (d.get("docMgmtDocName") or "").lower().strip().endswith(".msg")
+              and not NOT_THE_NOTICE.search(text(d))]
+    plain = [d for d in usable if not (d.get("docMgmtDocDescr") or "").strip()]
+    named = [d for d in usable if MENTIONS_NOTICE.search(text(d))]
+    candidates = named or plain
     if not candidates:
         return None
     return max(candidates, key=lambda d: (d.get("docMgmtDocRvcdCreatedDate") or "", d.get("docMgmtDocMgmtId") or ""))
@@ -203,9 +221,15 @@ def _expand(client, filters, bbox, depth, found):
         if item.get("siteId"):
             found.setdefault(str(item["siteId"]), _site_record(item))
         elif item.get("clusterSites"):
-            inner = (item.get("minLat"), item.get("maxLat"), item.get("minLong"), item.get("maxLong"))
-            if depth < MAX_CLUSTER_DEPTH and None not in inner and inner != bbox:
-                _expand(client, filters, inner, depth + 1, found)
+            edges = (item.get("minLat"), item.get("maxLat"), item.get("minLong"), item.get("maxLong"))
+            if depth < MAX_CLUSTER_DEPTH and None not in edges:
+                south, north, west, east = edges
+                inner = (south - CLUSTER_MARGIN, north + CLUSTER_MARGIN, west - CLUSTER_MARGIN, east + CLUSTER_MARGIN)
+                if inner != bbox:
+                    try:
+                        _expand(client, filters, inner, depth + 1, found)
+                    except requests.HTTPError as error:
+                        print(f"  Zoomed search rejected ({error}); using the cluster's own list.")
             # Anything the zoomed search still didn't return individually is
             # kept from the cluster list (no coordinates, which only matter for
             # facilities new to the directory).
@@ -227,23 +251,29 @@ def find_sites(client, month):
     return list(found.values())
 
 
-def recall_check(client, month, dataset, current_month):
-    """Completeness: the air facilities nSITE says got a Violation Notice in
-    `month`, and whether each has a notice in our dataset dated within the
-    look-back window. A facility-by-facility match, not a comparison of totals."""
-    filters = {SITE_TYPE_FILTER: SITE_TYPE, ISSUE_DATE_FILTER: month, ENFORCEMENT_FILTER: "Violation Notice"}
-    found_sites = {}
-    _expand(client, filters, MICHIGAN_BBOX, 0, found_sites)
-    expected = sorted({s["srn"] for s in found_sites.values() if s["srn"]})
-    period = pd.Period(month, freq="M")
-    start, end = (period - LOOKBACK_MONTHS).to_timestamp(), (period + 1).end_time
-    dates = pd.to_datetime(dataset.date)
-    have = set(dataset.srn[(dates >= start) & (dates <= end)])
-    missing = [srn for srn in expected if srn not in have]
-    found = len(expected) - len(missing)
-    return {"month": month, "expected": len(expected), "found": found, "missing": missing,
-            "no_egle_id": sum(1 for s in found_sites.values() if not s["srn"]),
-            "flag": recall_flag(found, len(expected), month, current_month)}
+def recall_summary(records, dataset_urls, current_month):
+    """Completeness, per month: every violation-notice record MiEnviro showed
+    for the facilities we checked should be in the published dataset.
+    (MiEnviro's own facility filters can't answer this: they match a facility
+    with a violation notice at any time plus any compliance letter that month.)
+    Sites with no EGLE ID are listed separately; they can't go on the map."""
+    months = {}
+    for r in records:
+        if r["status"] == "no_egle_id":
+            continue
+        m = months.setdefault(r["month"], {"month": r["month"], "expected": 0, "found": 0, "problems": []})
+        m["expected"] += 1
+        label = f"{r['record']} ({r['srn']})"
+        if r["status"] == "no_notice_file":
+            m["problems"].append(f"{label}: no notice file found")
+        elif r.get("doc_url") in dataset_urls:
+            m["found"] += 1
+        else:
+            m["problems"].append(f"{label}: collected but not in the published data")
+    summary = sorted(months.values(), key=lambda m: m["month"])
+    for m in summary:
+        m["flag"] = recall_flag(m["found"], m["expected"], m["month"], current_month)
+    return summary
 
 
 # --- Turning documents into rows ------------------------------------------------
@@ -259,56 +289,82 @@ def _row(doc, site, earliest):
             "doc_type": "VN", "type_name": notice_type, "doc_url": url, "srn": site["srn"],
             "type_simple": "VN", "nsite_doc_id": doc_id, "nsite_category": doc.get("docMgmtCategory"),
             "nsite_site_id": site["site_id"], "nsite_record": doc.get("docMgmtSourcenumber"),
+            "nsite_doc_name": doc.get("docMgmtDocName"),
             "notice_type": notice_type}
 
 
 @dataclass
 class CollectionResult:
     rows: pd.DataFrame
+    records: list = field(default_factory=list)     # every violation-notice record seen, and what happened to it
     sites: list = field(default_factory=list)       # facilities with at least one new notice
     unmatched: list = field(default_factory=list)   # notices at sites with no EGLE ID in the name
     per_month: list = field(default_factory=list)   # what each month's search returned
 
 
-def collect(client, months, known_urls, known_records=frozenset()):
+def collect(client, months, known_urls, known_records=None):
+    """known_records: {record number: the notice link we stored for it}."""
+    known_records = known_records or {}
     earliest = (pd.Period(min(months), freq="M") - LOOKBACK_MONTHS).to_timestamp()
     sites = {}
     per_month = []
     for month in months:
         found = find_sites(client, month)
+        print(f"  {month}: {len(found)} air facilities with a compliance notice", flush=True)
         per_month.append({"month": month, "sites_with_any_notice": len(found)})
         for site in found:
             sites.setdefault(site["site_id"], site)
 
-    rows, notice_sites, unmatched = [], {}, []
+    rows, notice_sites, unmatched, seen = [], {}, [], []
     for site in sites.values():
         records = {}
         for doc in client.documents(site["site_id"]):
             if is_violation_notice(doc):
                 key = doc.get("docMgmtSourcenumber") or doc.get("docMgmtDocMgmtId")
                 records.setdefault(key, []).append(doc)
-        for record_number, record_docs in records.items():
-            if record_number in known_records:
-                continue
+        # Picked notices first by numbered record, so a loose duplicate of the
+        # same notice (same day, no record number; B7357) can be recognised.
+        numbered_days = set()
+        for record_number, record_docs in sorted(records.items(), key=lambda kv: not kv[1][0].get("docMgmtSourcenumber")):
             notice = pick_notice(record_docs)
-            if notice is None:
-                continue
-            row = _row(notice, site, earliest)
-            if row is None or row["doc_url"] in known_urls:
-                continue
+            if notice is not None:
+                day = (notice.get("docMgmtDocRvcdCreatedDate") or "")[:10]
+                if notice.get("docMgmtSourcenumber"):
+                    numbered_days.add(day)
+                elif day in numbered_days:
+                    continue  # same notice filed twice
+            dated = notice or max(record_docs, key=lambda d: d.get("docMgmtDocRvcdCreatedDate") or "")
+            date = pd.to_datetime((dated.get("docMgmtDocRvcdCreatedDate") or "")[:10], errors="coerce")
+            if pd.isna(date) or date < earliest:
+                continue  # an older case; outside this run's window
+            url = (notice.get("docMgmtDocurl") or f"{NSITE}/ncore/downloadpdf/{notice.get('docMgmtDocMgmtId')}") if notice else None
+            entry = {"record": record_number, "month": date.strftime("%Y-%m"), "srn": site["srn"],
+                     "site_name": site["site_name"], "doc_url": url}
             if site["srn"] is None:
-                unmatched.append({"site_name": site["site_name"], "site_id": site["site_id"],
-                                  "date": row["date"].strftime("%Y-%m-%d"), "doc_url": row["doc_url"]})
-                continue
-            rows.append(row)
-            notice_sites[site["site_id"]] = site
+                entry["status"] = "no_egle_id"
+                if notice:
+                    unmatched.append({"site_name": site["site_name"], "site_id": site["site_id"],
+                                      "date": date.strftime("%Y-%m-%d"), "doc_url": url})
+            elif notice is None:
+                entry["status"] = "no_notice_file"
+            elif record_number in known_records:
+                entry["status"] = "already_had"
+                entry["doc_url"] = known_records[record_number]
+            elif url in known_urls:
+                entry["status"] = "already_had"
+            else:
+                entry["status"] = "collected"
+                rows.append(_row(notice, site, earliest))
+                notice_sites[site["site_id"]] = site
+            seen.append(entry)
 
-    row_columns = ["date", "year", "facility_name", "doc_type", "type_name", "doc_url", "srn",
-                   "type_simple", "nsite_doc_id", "nsite_category", "nsite_site_id", "nsite_record", "notice_type"]
+    row_columns = ["date", "year", "facility_name", "doc_type", "type_name", "doc_url", "srn", "type_simple",
+                   "nsite_doc_id", "nsite_category", "nsite_site_id", "nsite_record", "nsite_doc_name", "notice_type"]
     frame = pd.DataFrame(rows, columns=row_columns)
     if len(frame):
         frame = frame.drop_duplicates(subset="doc_url").sort_values(["date", "srn"]).reset_index(drop=True)
-    return CollectionResult(rows=frame, sites=list(notice_sites.values()), unmatched=unmatched, per_month=per_month)
+    return CollectionResult(rows=frame, records=seen, sites=list(notice_sites.values()), unmatched=unmatched,
+                            per_month=per_month)
 
 
 # --- Facility directory ---------------------------------------------------------
@@ -360,20 +416,19 @@ def write_status(root, notices_added, recall, unmatched, now=None):
     return status
 
 
-def finish(client, months, root=".", now=None):
-    """After the parser: run the completeness check and write the status file
-    the page reads. Skipped entirely while collection is paused, so the page's
-    stale-data banner appears and nobody mistakes old data for current."""
+def finish(months, root=".", now=None):
+    """After the parser: the completeness check and the status file the page
+    reads. Makes no requests. Skipped while collection is paused, so the
+    page's stale-data banner appears and nobody mistakes old data for current."""
     root = Path(root)
     if (root / PAUSE_FILE).exists():
-        print(f"{PAUSE_FILE} exists: not contacting MiEnviro, not updating status.")
+        print(f"{PAUSE_FILE} exists: collection paused, not updating status.")
         return "paused"
-    if client is None:
-        client = NSiteClient()
     now = now or pd.Timestamp(datetime.now(timezone("America/Detroit")))
-    dataset = pd.read_csv(root / PARSED_FILE, usecols=["srn", "date"])
-    current = now.strftime("%Y-%m")
-    recall = [recall_check(client, m, dataset, current) for m in months]
+    dataset_urls = set(pd.read_csv(root / PARSED_FILE, usecols=["doc_url"]).doc_url)
+    records_path = root / RECORDS_FILE
+    records = json.loads(records_path.read_text()) if records_path.exists() else []
+    recall = recall_summary(records, dataset_urls, now.strftime("%Y-%m"))
     report_path = root / REPORT_FILE
     added = 0
     if report_path.exists():
@@ -383,8 +438,8 @@ def finish(client, months, root=".", now=None):
     unmatched = json.loads(unmatched_path.read_text()) if unmatched_path.exists() else []
     status = write_status(root, added, recall, unmatched, now=now)
     for r in recall:
-        print(f"Completeness {r['month']}: {r['found']} of {r['expected']} facilities"
-              + (f" — CHECK: missing {', '.join(r['missing'])}" if r["flag"] else ""))
+        line = f"Completeness {r['month']}: {r['found']} of {r['expected']} notice records published"
+        print(line + (" — CHECK: " + "; ".join(r["problems"]) if r["problems"] else ""))
     return status
 
 
@@ -410,7 +465,8 @@ def run(client, months, root="."):
     existing = pd.read_csv(documents_path) if documents_path.exists() else pd.DataFrame(columns=DOCUMENT_COLUMNS)
     parsed = pd.read_csv(root / PARSED_FILE, usecols=["doc_url"])
     known_urls = set(existing.doc_url) | set(parsed.doc_url)
-    known_records = set(existing.nsite_record.dropna()) if "nsite_record" in existing else set()
+    known_records = ({str(k): u for k, u in zip(existing.nsite_record, existing.doc_url) if pd.notna(k)}
+                     if "nsite_record" in existing else {})
 
     result = collect(client, months, known_urls, known_records)
 
@@ -436,6 +492,7 @@ def run(client, months, root="."):
         "requests_this_run": getattr(client, "requests_made", None)} for m in result.per_month])
 
     (root / "output" / "collector-unmatched.json").write_text(json.dumps(result.unmatched, indent=1))
+    (root / RECORDS_FILE).write_text(json.dumps(result.records, indent=1))
     print(f"Collected {len(new_rows)} new violation notices for {', '.join(months)}; "
           f"{len(additions)} new facilities; {len(result.unmatched)} notices at sites without an EGLE ID; "
           f"{getattr(client, 'requests_made', '?')} requests.")
@@ -454,7 +511,7 @@ def main(argv=None):
     else:
         months = nightly_months(datetime.now(timezone("America/Detroit")))
     if args.finish:
-        finish(None, months)
+        finish(months)
         return 0
     outcome = run(None, months)
     return 0 if outcome == "paused" or isinstance(outcome, int) else 1
