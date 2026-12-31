@@ -17,7 +17,7 @@ RIVERVIEW LAND PRESERVE,<a href='?srn=M4469' target='_self'>RIVERVIEW LAND PRESE
 U S STEEL GREAT LAKES WORKS,<a href='?srn=A7809' target='_self'>U S STEEL GREAT LAKES WORKS</a>,Wayne,Megasite,A7809,8.0,2022-02-14
 DECORATIVE PANELS INTERNATIONAL,<a href='?srn=B1476' target='_self'>DECORATIVE PANELS INTERNATIONAL</a>,Alpena,Major,B1476,8.0,2023-06-01
 HASTINGS MANUFACTURING COMPANY,<a href='?srn=A0171' target='_self'>HASTINGS MANUFACTURING COMPANY</a>,Barry,True Minor,A0171,8.0,2022-05-04
-"CRIMSON HOLDINGS, LLC","<a href='?srn=E8117' target='_self'>CRIMSON HOLDINGS, LLC</a>",Lenawee,True Minor,E8117,14.0,2026-07-24
+"CRIMSON HOLDINGS, LLC","<a href='?srn=E8117' target='_self'>CRIMSON HOLDINGS, LLC</a>",Lenawee,True Minor,E8117,15.0,2026-07-24
 "MICHIGAN SUGAR COMPANY, CROSWELL FACTORY","<a href='?srn=B2876' target='_self'>MICHIGAN SUGAR COMPANY, CROSWELL FACTORY</a>",Sanilac,Major,B2876,9.0,2024-05-07
 "GREAT LAKES CREMATION, INC.","<a href='?srn=N8339' target='_self'>GREAT LAKES CREMATION, INC.</a>",Oakland,True Minor,N8339,7.0,2022-12-08
 ST MARYS CEMENT CHARLEVOIX PLANT,<a href='?srn=B1559' target='_self'>ST MARYS CEMENT CHARLEVOIX PLANT</a>,Charlevoix,Major,B1559,7.0,2022-11-15
@@ -42,7 +42,7 @@ PRATT INDUSTRIES INC.,<a href='?srn=N7486' target='_self'>PRATT INDUSTRIES INC.<
 DTE ELECTRIC COMPANY - MONROE POWER PLANT,<a href='?srn=B2816' target='_self'>DTE ELECTRIC COMPANY - MONROE POWER PLANT</a>,Monroe,Major,B2816,6.0,2023-07-11
 MICHIGAN FOAM PRODUCTS LLC,<a href='?srn=N3078' target='_self'>MICHIGAN FOAM PRODUCTS LLC</a>,Kent,Major,N3078,7.0,2024-01-31
 BASF CORPORATION - CHEMICAL PLANTS,<a href='?srn=B4359' target='_self'>BASF CORPORATION - CHEMICAL PLANTS</a>,Wayne,Major,B4359,5.0,2023-03-24
-"RECONSERVE OF MICHIGAN, INC.","<a href='?srn=N8081' target='_self'>RECONSERVE OF MICHIGAN, INC.</a>",Calhoun,Synthetic Minor,N8081,20.0,2026-11-18
+"RECONSERVE OF MICHIGAN, INC.","<a href='?srn=N8081' target='_self'>RECONSERVE OF MICHIGAN, INC.</a>",Calhoun,Synthetic Minor,N8081,21.0,2026-11-18
 "REAL ALLOY RECYCLING, LLC","<a href='?srn=N5957' target='_self'>REAL ALLOY RECYCLING, LLC</a>",Branch,Major,N5957,6.0,2023-10-19
 U S SILICA CO,<a href='?srn=A7757' target='_self'>U S SILICA CO</a>,Wayne,Synthetic Minor,A7757,5.0,2023-05-22
 MICHIGAN SUGAR COMPANY  -  SEBEWAING FACTORY,<a href='?srn=B2873' target='_self'>MICHIGAN SUGAR COMPANY  -  SEBEWAING FACTORY</a>,Huron,Major,B2873,6.0,2023-10-31
@@ -68,7 +68,7 @@ STANDARD COATING INC.,<a href='?srn=B2363' target='_self'>STANDARD COATING INC.<
 GRANGER WOOD STREET LANDFILL,<a href='?srn=N5997' target='_self'>GRANGER WOOD STREET LANDFILL</a>,Clinton,Major,N5997,7.0,2024-11-01
 DETROIT THERMAL  BEACON HEATING PLANT,<a href='?srn=B2814' target='_self'>DETROIT THERMAL  BEACON HEATING PLANT</a>,Wayne,Major,B2814,4.0,2018-05-18
 ST. CLAIR / BELLE RIVER POWER PLANT,<a href='?srn=B2796' target='_self'>ST. CLAIR / BELLE RIVER POWER PLANT</a>,Saint Clair,Major,B2796,4.0,2023-02-07
-MARTINREA BISHOP CIRCLE,<a href='?srn=B3658' target='_self'>MARTINREA BISHOP CIRCLE</a>,Washtenaw,Synthetic Minor,B3658,6.0,2026-08-04
+MARTINREA BISHOP CIRCLE,<a href='?srn=B3658' target='_self'>MARTINREA BISHOP CIRCLE</a>,Washtenaw,Synthetic Minor,B3658,7.0,2026-08-04
 "INDUSTRIAL CONTAINER SERVICES - MI, LLC","<a href='?srn=B1715' target='_self'>INDUSTRIAL CONTAINER SERVICES - MI, LLC</a>",Kent,Synthetic Minor,B1715,6.0,2025-08-13
 FCA US LLC WARREN TRUCK ASSEMBLY PLANT,<a href='?srn=B2767' target='_self'>FCA US LLC WARREN TRUCK ASSEMBLY PLANT</a>,Macomb,Major,B2767,4.0,2022-10-21
 YPSILANTI COMM. UTILITIES AUTHORITY,<a href='?srn=B6237' target='_self'>YPSILANTI COMM. UTILITIES AUTHORITY</a>,Washtenaw,True Minor,B6237,4.0,2022-02-01
@@ -909,7 +909,7 @@ TECHNI-COMP COMPOSTING SPECIALIST,<a href='https://planet-detroit.github.io/air-
 WEST MICHIGAN IRON & METAL CORPORATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B7634' target='_blank'>WEST MICHIGAN IRON & METAL CORPORATION</a>,Kent,True Minor,B7634,1.0,2026-08-28
 ACENSION ST. MARYS SAGINAW,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=M1952' target='_blank'>ACENSION ST. MARYS SAGINAW</a>,Saginaw,True Minor,M1952,1.0,2026-08-17
 "ENAMELITE INDUSTRIES, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N2283' target='_blank'>ENAMELITE INDUSTRIES, LLC</a>",Kent,Synthetic Minor,N2283,2.0,2026-08-10
-OMIMEX ENERGY - BLUE LAKE E 18,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6281' target='_blank'>OMIMEX ENERGY - BLUE LAKE E 18</a>,Kalkaska,Synthetic Minor,N6281,1.0,2026-07-28
+OMIMEX ENERGY - BLUE LAKE E 18,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6281' target='_blank'>OMIMEX ENERGY - BLUE LAKE E 18</a>,Kalkaska,Synthetic Minor,N6281,2.0,2026-07-28
 FIBROSAN INC.,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1593' target='_blank'>FIBROSAN INC.</a>,Cass,Unknown,P1593,1.0,2026-07-23
 GREAVES TRUCKING INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0190' target='_blank'>GREAVES TRUCKING INC</a>,Gladwin,True Minor,P0190,1.0,2026-07-23
 WESTROCK-MULTI PACKAGING SOLUTIONS,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N5214' target='_blank'>WESTROCK-MULTI PACKAGING SOLUTIONS</a>,Ottawa,Synthetic Minor,N5214,1.0,2026-07-21
@@ -922,7 +922,7 @@ COOPER STANDARD AUTOMOTIVE INC.,<a href='https://planet-detroit.github.io/air-pe
 MICHIGAN DEPARTMENT OF TRANSPORTATION,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1516' target='_blank'>MICHIGAN DEPARTMENT OF TRANSPORTATION</a>,Macomb,Unknown,P1516,1.0,2026-06-11
 BIT-MAT PRODUCTS OF MICHIGAN INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N7108' target='_blank'>BIT-MAT PRODUCTS OF MICHIGAN INC</a>,Bay,True Minor,N7108,1.0,2026-06-08
 TORE CORP DBA ELITE CRUSHING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1322' target='_blank'>TORE CORP DBA ELITE CRUSHING</a>,Wayne,Unknown,P1322,1.0,2026-06-04
-MIERZWA CRUSHING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1496' target='_blank'>MIERZWA CRUSHING</a>,Hillsdale,Unknown,P1496,2.0,2026-06-03
+MIERZWA CRUSHING,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1496' target='_blank'>MIERZWA CRUSHING</a>,Hillsdale,Unknown,P1496,3.0,2026-06-03
 CITY OF CHELSEA,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N6603' target='_blank'>CITY OF CHELSEA</a>,Washtenaw,Synthetic Minor,N6603,2.0,2026-06-03
 ROSEVILLE CRUSHED LLC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1664' target='_blank'>ROSEVILLE CRUSHED LLC</a>,Macomb,Unknown,P1664,1.0,2026-06-03
 "MEADOWBROOK AG-GRID, LLC","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1317' target='_blank'>MEADOWBROOK AG-GRID, LLC</a>",Ionia,Unknown,P1317,1.0,2026-05-27
@@ -1019,3 +1019,6 @@ CERTAINTEED CEILINGS CORP,<a href='https://planet-detroit.github.io/air-permit-v
 AMERICAN JETWAY CORP,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=B8735' target='_blank'>AMERICAN JETWAY CORP</a>,Wayne,True Minor,B8735,1.0,2024-12-05
 GRAND RAPIDS IRON & METAL,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1508' target='_blank'>GRAND RAPIDS IRON & METAL</a>,Kent,Unknown,P1508,1.0,2024-11-04
 "NORPLAS INDUSTRIES, INC.","<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P1491' target='_blank'>NORPLAS INDUSTRIES, INC.</a>",Wayne,Unknown,P1491,1.0,2024-09-10
+GARDEN STATE TANNING INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N3955' target='_blank'>GARDEN STATE TANNING INC</a>,Lenawee,Unknown,N3955,2.0,2025-10-31
+WALTERS-DIMMICK PETROLEUM INC,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=P0249' target='_blank'>WALTERS-DIMMICK PETROLEUM INC</a>,Hillsdale,Unknown,P0249,1.0,2025-08-18
+KIRCHHOFF VAN-ROB TECUMSEH,<a href='https://planet-detroit.github.io/air-permit-violation-dashboard/?srn=N1662' target='_blank'>KIRCHHOFF VAN-ROB TECUMSEH</a>,Lenawee,True Minor,N1662,1.0,2025-04-29
