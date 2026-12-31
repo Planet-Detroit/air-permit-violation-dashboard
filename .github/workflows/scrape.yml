@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install all necessary packages
-        run: pip install requests beautifulsoup4 pandas tqdm regex pdfplumber pytz pygsheets pytest
+        run: pip install requests beautifulsoup4 "pandas>=2.2,<3" tqdm regex pdfplumber pytz pygsheets pytest
       - name: Run the tests
         run: python -m pytest -q test_parser_helpers.py test_workflow.py
       - name: Run the scraping script

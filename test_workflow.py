@@ -35,3 +35,10 @@ def test_tests_run_before_scraping():
     # A broken parser should stop the job before it touches the data.
     text = _text()
     assert text.index("pytest") < text.index("EGLE-AQD-violation-parser-mapbuilder.py")
+
+
+def test_pandas_is_held_below_version_3():
+    # pandas 3 (released 2026) changes how missing values and copies behave.
+    # The scraper was written and verified on pandas 2; move to 3 deliberately,
+    # with a full test run, not by surprise on a nightly install.
+    assert re.search(r"pandas[^\s]*<3", _text()), "pin pandas below 3 in scrape.yml"
