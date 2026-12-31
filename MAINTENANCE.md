@@ -22,17 +22,27 @@ Every night, a GitHub Action (the "scrape" job) runs four steps:
    into the published data, then writes `output/status.json` (when the run
    finished, how many notices were added, anything missing). It makes no
    requests to the state.
-4. **Publish.** The job writes `output/sheet-data.csv` and commits the new
+4. **Publish.** The job writes `output/sheet/part-1.csv` … `part-8.csv` and commits the new
    data. GitHub Pages serves it within minutes.
 
 **The public Google Sheet** ([Michigan Air Permit Violation Notices, 2018 to
 present](https://docs.google.com/spreadsheets/d/1jkQB-G6Kc_IDIUZ9oFwN-95t_XyPdN-m7pT9055tgBE/edit))
-is owned by Planet Detroit (Nina's Drive). Its `data` tab is a single
-formula in A1, `=IMPORTDATA(...)`, that pulls `output/sheet-data.csv` from
-GitHub about every hour. No key or service account is involved. If the tab
-shows `#REF!`, open the Sheet and click "Allow access". If it's stale, check
-that the nightly job ran. The full text of each notice is left out (too
-long for Sheets); it's in the full CSV. (Until Dec 31, 2026 the job wrote to
+is owned by Planet Detroit (Nina's Drive) and shared view-only with anyone
+who has the link. The page's "Google Sheet" button opens it. Its `data` tab
+is one formula in A1 that imports `output/sheet/part-1.csv` through
+`part-8.csv` from GitHub (`IMPORTDATA`, refreshed by Google about hourly) and
+stacks them. No key or service account is involved. The data is split
+because Google won't import a file much over 1 MB. The parts hold up to 4,000
+notices (2,241 in Dec 2026). `test_parser_helpers.py` fails while about two
+years of room remain; then raise `SHEET_PARTS` in `parser_helpers.py` and
+add the new parts to the Sheet's formula.
+- `#REF!` in A1: open the Sheet and click "Allow access".
+- `#VALUE!`: the parts came back with different column counts. Check that
+  every part file has the same columns.
+- Stale data: check that the nightly job ran.
+
+The full text of each notice is left out (too long for Sheets); it's in the
+full CSV. (Until Dec 31, 2026 the job wrote to
 Shelby Jouppi's old Sheet with a service-account key. That step is gone,
 and the `PYG_SHEETS_AUTH` GitHub secret is no longer used.)
 
@@ -104,7 +114,7 @@ skipping anything already in the data.
 
 - EGLE MiEnviro (nSITE) public map explorer: undocumented, no login
 - GitHub Actions (nightly job) and GitHub Pages (the page)
-- Google Sheets: Planet Detroit's Sheet imports `output/sheet-data.csv` (no key)
+- Google Sheets: Planet Detroit's Sheet imports `output/sheet/part-*.csv` (no key)
 - Mapbox (map tiles)
 
 ## Tests

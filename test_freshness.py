@@ -54,3 +54,11 @@ def test_old_popup_placeholders_stay_hidden():
     css = (ROOT / "docs" / "violation-map.css").read_text()
     assert 'id="constructionPopup"' in page and 'class="close-construction"' in page
     assert "#constructionPopup" in css and "display: none !important" in css
+
+
+def test_google_sheet_button_points_to_planet_detroits_sheet():
+    # The old Sheet (tinyurl.com/mi-air-violations) belongs to Shelby and no
+    # longer updates; the button opens Planet Detroit's own Sheet.
+    page = (ROOT / "index.html").read_text()
+    assert "tinyurl.com/mi-air-violations" not in page
+    assert "docs.google.com/spreadsheets/d/1jkQB-G6Kc_IDIUZ9oFwN-95t_XyPdN-m7pT9055tgBE" in page
