@@ -411,3 +411,80 @@ def test_a_record_already_collected_is_checked_against_the_link_we_stored():
 def test_the_document_name_is_kept_for_auditing():
     rows = mc.collect(FakeClient(), ["2026-11"], known_urls=set()).rows
     assert "N7817_ Violation Notice 11-16-26" in set(rows.nsite_doc_name)
+
+
+@pytest.mark.parametrize("name", [
+    "Violation Notice Email.docx", "2nd Violation Notice Email.docx", "VN Response.pdf",
+    "06.03.2026 VN Response_COPY.pdf", "Response to Oct 14 2025 VN (002).pdf",
+    "Bulk Guys VN Response October-9-2025_COPY.docx", "SunRyz RNV for 7-31 vn(30998908.1)[54].pdf",
+    "EGLE letter to LOV response 11 6 2024 signed.pdf", "Picture Attached to Email VN Response 2",
+    "P1280_RVN_20250121.docx", "P6-3 Malfuction Abatement Plan.docx",
+    "NP Detroit Commerce LLC A8627 - Emails with External Parties.pdf",
+])
+def test_cover_emails_and_company_responses_are_never_picked(name):
+    # Real file names that slipped through the Dec 31 backfill.
+    assert mc.pick_notice([doc("Violation Notice", name=name)]) is None
+
+
+def test_a_published_notice_without_egle_letterhead_is_flagged():
+    rows = pd.DataFrame({"doc_url": ["a", "b", "c", "d"], "srn": ["N1", "N2", "N3", "N4"],
+                         "full_text": ["STATE OF MICHIGAN DEPARTMENT OF ENVIRONMENT, GREAT LAKES, AND ENERGY ...",
+                                       "Good morning. Please find attached a Violation Notice",
+                                       None,  # a scan with no text: fine, the PDF is linked
+                                       "  STATE OF MICHIGAN\\nDEPARTMENT OF ENVIRONMENT, GREAT LAKES AND ENERGY AIR QUALITY"]})
+    assert mc.without_letterhead(rows) == ["N2 b"]
+
+
+def test_a_bare_violation_notice_docx_is_a_cover_email():
+    # E8117 (VN-017541): the real notice has a description; the newer file
+    # named just "Violation Notice.docx" is EGLE's cover email.
+    record = [doc("Violation Notice", doc_id="notice", date="2025-06-10T00:00:00-04:00",
+                  name="VN No. 1 – First Violation Notice.docx", descr="Violation Notice issued 7-1-2025."),
+              doc("Violation Notice", doc_id="cover", date="2025-07-01T00:00:00-04:00", name="Violation Notice.docx")]
+    assert mc.pick_notice(record)["docMgmtDocMgmtId"] == "notice"
+    # With only the cover email (N1662, P1496), there is no notice to publish.
+    assert mc.pick_notice(record[1:]) is None
+
+
+def test_finish_lists_new_notices_without_letterhead_for_review(tmp_path):
+    (tmp_path / "output").mkdir()
+    pd.DataFrame({"srn": ["N0001", "N0002"], "date": ["2026-11-03", "2026-11-04"], "doc_url": ["u1", "u2"],
+                  "full_text": ["STATE OF MICHIGAN DEPARTMENT OF ENVIRONMENT, GREAT LAKES, AND ENERGY", "Good morning, attached is"]}
+                 ).to_csv(tmp_path / mc.PARSED_FILE, index=False)
+    (tmp_path / mc.RECORDS_FILE).write_text(json.dumps(
+        [{"record": "VN-1", "month": "2026-11", "status": "collected", "doc_url": "u1", "srn": "N0001"},
+         {"record": "VN-2", "month": "2026-11", "status": "collected", "doc_url": "u2", "srn": "N0002"}]))
+    status = mc.finish(["2026-11"], root=tmp_path, now=pd.Timestamp("2026-12-31T09:00:00-05:00"))
+    assert status["needs_review"] == ["N0002 u2"]
+
+
+def test_the_letterhead_check_allows_the_egle_logo_text():
+    # The logo's "EGLE" lands between "DEPARTMENT OF" and "ENVIRONMENT".
+    rows = pd.DataFrame({"doc_url": ["a"], "srn": ["A2809"], "full_text": [
+        "STATE OF MICHIGAN DEPARTMENT OF EGLE ENVIRONMENT, GREAT LAKES, AND ENERGY AIR QUALITY DIVISION"]})
+    assert mc.without_letterhead(rows) == []
+
+
+def test_a_loose_copy_with_a_numeric_record_number_is_still_a_duplicate():
+    # B7357: the loose copy's "record number" is numeric (24860126).
+    docs = {"site": {"queryResults": [
+        doc("Violation Notice", doc_id="numbered", date="2024-12-06T00:00:00-05:00", name="B7357 VN 12-6-24.pdf",
+            descr="Violation Notice", record="VN-016866"),
+        doc("Violation Notice", doc_id="loose", date="2024-12-06T00:00:00-05:00",
+            name="B7357_Violation Notice_12-06-2024", record="24860126")]}}
+    search = {"totalSiteCount": 1, "insertUpdateList": [{"siteId": "site", "siteName": "Temperform LLC (B7357)"}]}
+    rows = mc.collect(FakeClient(search_response=search, documents=docs), ["2024-12"], known_urls=set()).rows
+    assert list(rows.nsite_doc_id) == ["numbered"]
+
+
+def test_a_notice_named_for_another_facility_is_not_pinned_here():
+    # P1318's document list holds "P1075_Violation Notice_06-18-2024".
+    docs = {"site": {"queryResults": [
+        doc("Violation Notice", doc_id="own", date="2024-06-18T00:00:00-04:00", name="P1318_Violation Notice_06-18-2024",
+            record="24899762"),
+        doc("Violation Notice", doc_id="other", date="2024-06-18T00:00:00-04:00", name="P1075_Violation Notice_06-18-2024",
+            record="24899756")]}}
+    search = {"totalSiteCount": 1, "insertUpdateList": [{"siteId": "site", "siteName": "Some Co (P1318)"}]}
+    result = mc.collect(FakeClient(search_response=search, documents=docs), ["2024-06"], known_urls=set())
+    assert list(result.rows.nsite_doc_id) == ["own"]
+    assert {r["record"]: r["status"] for r in result.records}["24899756"] == "other_facility"

@@ -76,6 +76,8 @@ ENFORCEMENT_CATEGORY = "Air Enforcement Documents"
 # Deliberately excludes "... Response" (the company's reply).
 NOTICE_TYPE = re.compile(r"^(Second )?Violation Notice(\s*[-–]\s*(?!.*Response).+)?$")
 SRN_IN_NAME = re.compile(r"\(([A-Z]\d{4})\)\s*$")
+SRN_AT_START = re.compile(r"^\s*([A-Z]\d{4})[_ ]")      # "P1075_Violation Notice_06-18-2024"
+NUMBERED_RECORD = re.compile(r"^[A-Z]+-\d+$")           # VN-019999, SVN-02021 (not legacy 24860126)
 
 DOCUMENT_COLUMNS = ["date", "year", "facility_name", "doc_type", "type_name", "doc_url", "srn", "epa_class",
                     "city", "zip", "county", "type_simple", "address_full", "nsite_doc_id", "nsite_category",
@@ -93,12 +95,17 @@ def is_violation_notice(doc):
             and bool(NOTICE_TYPE.match((doc.get("docMgmtSourcetype") or "").strip())))
 
 
-# Replies and correspondence. "Response" alone is not enough: N5345's notice is
-# named "...First Violation Notice in response to..." (an inspection).
+# Cover emails, company replies and other correspondence filed under a notice
+# record. Built from real file names (Dec 31, 2026 backfill review). "Response"
+# in any form is excluded except "in response to", which EGLE uses in notice
+# names ("...First Violation Notice in response to [an inspection]", N5345).
 NOT_THE_NOTICE = re.compile(
-    r"\bresponse\s+(letter|to\s+(the\s+)?(violation|vn))|notice\s+response|respond|\brvn\b|^re[_:]\s"
-    r"|extension|follow[ -]?up|reminder|email body",
+    r"(?<!in )\brespons|respond|(?<![a-z])r(?:vn|nv)(?![a-z])|(?<![a-z])nov(?![a-z])|^re[_:]\s|e-?mails?\b|letter to|extension|follow[ -]?up"
+    r"|reminder|abatement plan|picture|_copy|\bcopy\b",
     re.IGNORECASE)
+# EGLE's cover emails are often saved as a file named just "Violation
+# Notice.docx" (N1662, P1496, E8117); real notices carry an ID, date or number.
+COVER_EMAIL_NAME = re.compile(r"^\s*violation notice(\.docx?)?\s*$", re.IGNORECASE)
 MENTIONS_NOTICE = re.compile(r"violation notice|\bvn\b", re.IGNORECASE)
 
 
@@ -115,7 +122,8 @@ def pick_notice(record_docs):
         return f"{d.get('docMgmtDocName') or ''} {d.get('docMgmtDocDescr') or ''}"
     usable = [d for d in record_docs
               if not (d.get("docMgmtDocName") or "").lower().strip().endswith(".msg")
-              and not NOT_THE_NOTICE.search(text(d))]
+              and not NOT_THE_NOTICE.search(text(d))
+              and not COVER_EMAIL_NAME.match(d.get("docMgmtDocName") or "")]
     plain = [d for d in usable if not (d.get("docMgmtDocDescr") or "").strip()]
     named = [d for d in usable if MENTIONS_NOTICE.search(text(d))]
     candidates = named or plain
@@ -251,6 +259,22 @@ def find_sites(client, month):
     return list(found.values())
 
 
+# The logo's "EGLE" can land mid-phrase: "DEPARTMENT OF EGLE ENVIRONMENT, GREAT LAKES".
+LETTERHEAD = re.compile(r"STATE\s+OF\s+MICHIGAN.{0,60}?ENVIRONMENT,?\s+GREAT\s+LAKES", re.IGNORECASE | re.DOTALL)
+
+
+def without_letterhead(rows):
+    """Published notices whose text doesn't open with EGLE's letterhead, so
+    probably a cover email or reply that got through. Scans with no text are
+    fine (the PDF is linked). Returns "SRN url" strings for review."""
+    flagged = []
+    for row in rows.itertuples():
+        text = row.full_text if isinstance(row.full_text, str) else ""
+        if text.strip() and not LETTERHEAD.search(text[:400]):
+            flagged.append(f"{row.srn} {row.doc_url}")
+    return flagged
+
+
 def recall_summary(records, dataset_urls, current_month):
     """Completeness, per month: every violation-notice record MiEnviro showed
     for the facilities we checked should be in the published dataset.
@@ -259,7 +283,7 @@ def recall_summary(records, dataset_urls, current_month):
     Sites with no EGLE ID are listed separately; they can't go on the map."""
     months = {}
     for r in records:
-        if r["status"] == "no_egle_id":
+        if r["status"] in ("no_egle_id", "other_facility"):
             continue
         m = months.setdefault(r["month"], {"month": r["month"], "expected": 0, "found": 0, "problems": []})
         m["expected"] += 1
@@ -325,14 +349,16 @@ def collect(client, months, known_urls, known_records=None):
         # Picked notices first by numbered record, so a loose duplicate of the
         # same notice (same day, no record number; B7357) can be recognised.
         numbered_days = set()
-        for record_number, record_docs in sorted(records.items(), key=lambda kv: not kv[1][0].get("docMgmtSourcenumber")):
+        def numbered(key):
+            return bool(NUMBERED_RECORD.match(str(key)))
+        for record_number, record_docs in sorted(records.items(), key=lambda kv: not numbered(kv[0])):
             notice = pick_notice(record_docs)
             if notice is not None:
                 day = (notice.get("docMgmtDocRvcdCreatedDate") or "")[:10]
-                if notice.get("docMgmtSourcenumber"):
+                if numbered(record_number):
                     numbered_days.add(day)
                 elif day in numbered_days:
-                    continue  # same notice filed twice
+                    continue  # same notice filed twice (numbered record + legacy/loose copy)
             dated = notice or max(record_docs, key=lambda d: d.get("docMgmtDocRvcdCreatedDate") or "")
             date = pd.to_datetime((dated.get("docMgmtDocRvcdCreatedDate") or "")[:10], errors="coerce")
             if pd.isna(date) or date < earliest:
@@ -340,6 +366,7 @@ def collect(client, months, known_urls, known_records=None):
             url = (notice.get("docMgmtDocurl") or f"{NSITE}/ncore/downloadpdf/{notice.get('docMgmtDocMgmtId')}") if notice else None
             entry = {"record": record_number, "month": date.strftime("%Y-%m"), "srn": site["srn"],
                      "site_name": site["site_name"], "doc_url": url}
+            named_for = SRN_AT_START.match((notice or {}).get("docMgmtDocName") or "")
             if site["srn"] is None:
                 entry["status"] = "no_egle_id"
                 if notice:
@@ -347,6 +374,8 @@ def collect(client, months, known_urls, known_records=None):
                                       "date": date.strftime("%Y-%m-%d"), "doc_url": url})
             elif notice is None:
                 entry["status"] = "no_notice_file"
+            elif named_for and named_for.group(1) != site["srn"]:
+                entry["status"] = "other_facility"  # misfiled; never pin it on this facility
             elif record_number in known_records:
                 entry["status"] = "already_had"
                 entry["doc_url"] = known_records[record_number]
@@ -404,11 +433,12 @@ def add_directory_details(rows, directory):
 
 # --- Status file (read by the page) and run report -----------------------------
 
-def write_status(root, notices_added, recall, unmatched, now=None):
+def write_status(root, notices_added, recall, unmatched, now=None, needs_review=()):
     now = now or pd.Timestamp(datetime.now(timezone("America/Detroit")))
     status = {"last_success": now.isoformat(), "notices_added": int(notices_added),
               "recall": recall, "unmatched_sites": unmatched,
-              "recall_problem": any(r.get("flag") for r in recall)}
+              "recall_problem": any(r.get("flag") for r in recall),
+              "needs_review": list(needs_review)}
     out = Path(root) / "output"
     out.mkdir(parents=True, exist_ok=True)
     (out / "status.json").write_text(json.dumps(status, indent=1, default=str))
@@ -425,9 +455,12 @@ def finish(months, root=".", now=None):
         print(f"{PAUSE_FILE} exists: collection paused, not updating status.")
         return "paused"
     now = now or pd.Timestamp(datetime.now(timezone("America/Detroit")))
-    dataset_urls = set(pd.read_csv(root / PARSED_FILE, usecols=["doc_url"]).doc_url)
+    dataset = pd.read_csv(root / PARSED_FILE)
+    dataset_urls = set(dataset.doc_url)
     records_path = root / RECORDS_FILE
     records = json.loads(records_path.read_text()) if records_path.exists() else []
+    collected_urls = {r["doc_url"] for r in records if r["status"] == "collected"}
+    needs_review = without_letterhead(dataset[dataset.doc_url.isin(collected_urls)]) if "full_text" in dataset else []
     recall = recall_summary(records, dataset_urls, now.strftime("%Y-%m"))
     report_path = root / REPORT_FILE
     added = 0
@@ -436,7 +469,9 @@ def finish(months, root=".", now=None):
         added = int(report.loc[report.run_date == now.strftime("%Y-%m-%d"), "new_notices"].sum())
     unmatched_path = root / "output" / "collector-unmatched.json"
     unmatched = json.loads(unmatched_path.read_text()) if unmatched_path.exists() else []
-    status = write_status(root, added, recall, unmatched, now=now)
+    status = write_status(root, added, recall, unmatched, now=now, needs_review=needs_review)
+    for item in needs_review:
+        print(f"Review: no EGLE letterhead, may not be a notice: {item}")
     for r in recall:
         line = f"Completeness {r['month']}: {r['found']} of {r['expected']} notice records published"
         print(line + (" — CHECK: " + "; ".join(r["problems"]) if r["problems"] else ""))
