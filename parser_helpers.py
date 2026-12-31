@@ -99,7 +99,8 @@ def sheet_parts(df, rows_per_part=SHEET_ROWS_PER_PART, parts=SHEET_PARTS):
     Sheet's formula drops."""
     if len(df) > rows_per_part * parts:
         raise ValueError(f"{len(df)} rows don't fit in {parts} parts of {rows_per_part}; add parts")
-    blank = "," * (len(df.columns) - 1) + "\n"
+    # Google drops a trailing empty cell, so the last cell carries a word.
+    blank = "," * (len(df.columns) - 1) + "unused\n"
     texts = []
     for i in range(parts):
         chunk = df.iloc[i * rows_per_part:(i + 1) * rows_per_part]

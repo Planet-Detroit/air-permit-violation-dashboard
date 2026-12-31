@@ -70,7 +70,10 @@ def test_sheet_parts_split_the_rows_and_pad_unused_parts():
     assert parts[0].splitlines()[0] == "srn,date"                        # header only in part 1
     assert len(parts[0].splitlines()) == 501 and len(parts[1].splitlines()) == 500
     assert len(parts[2].splitlines()) == 203
-    assert parts[3].strip() == ","                                       # padding row, right width
+    # Padding row: right width, first column empty (the Sheet drops it). The
+    # last cell holds text because Google drops a trailing empty cell, which
+    # made the spare files one column short and broke the stacked formula.
+    assert parts[3].strip() == ",unused"
     assert sum(1 for p in parts for line in p.splitlines() if line.startswith("N")) == 1203
 
 
