@@ -1,0 +1,37 @@
+"""Tests for the daily GitHub Actions job. Run: python -m pytest test_workflow.py
+
+Why this exists: on Oct 26, 2026 GitHub moved its runners to Ubuntu 26.04,
+which no longer offers Python 3.9. The job failed in setup every day for two
+months and nobody noticed. These checks catch that class of problem on a
+laptop, before it reaches GitHub.
+"""
+import re
+from pathlib import Path
+
+WORKFLOW = Path(__file__).parent / ".github" / "workflows" / "scrape.yml"
+OLDEST_SUPPORTED_PYTHON = (3, 11)
+
+
+def _text():
+    return WORKFLOW.read_text()
+
+
+def test_python_version_is_still_supported():
+    # The job must ask for a Python new enough that GitHub still provides it.
+    match = re.search(r"python-version:\s*['\"]?(\d+)\.(\d+)", _text())
+    assert match, "scrape.yml should pin a python-version"
+    version = (int(match.group(1)), int(match.group(2)))
+    assert version >= OLDEST_SUPPORTED_PYTHON, f"Python {version} is too old for current GitHub runners"
+
+
+def test_actions_use_current_major_versions():
+    # checkout@v4 and setup-python@v5 run on the deprecated Node 20.
+    text = _text()
+    assert "actions/checkout@v4" not in text
+    assert "actions/setup-python@v5" not in text
+
+
+def test_tests_run_before_scraping():
+    # A broken parser should stop the job before it touches the data.
+    text = _text()
+    assert text.index("pytest") < text.index("EGLE-AQD-violation-parser-mapbuilder.py")

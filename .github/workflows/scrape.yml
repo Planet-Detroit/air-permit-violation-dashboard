@@ -14,15 +14,15 @@ jobs:
           timezoneMacos: "America/New_York"
           timezoneWindows: "Eastern Standard Time"
       - name: Check out this repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
-          python-version: '3.9'
+          python-version: '3.12'
       - name: Install all necessary packages
         run: pip install requests beautifulsoup4 pandas tqdm regex pdfplumber pytz pygsheets pytest
       - name: Run the tests
-        run: python -m pytest -q test_parser_helpers.py
+        run: python -m pytest -q test_parser_helpers.py test_workflow.py
       - name: Run the scraping script
         run: python EGLE-AQD-violation-parser-mapbuilder.py
       - name: Commit and push if content changed
