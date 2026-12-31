@@ -1570,3 +1570,8 @@ ul {
 	font-size: 0.85em;
 	font-style: italic;
 }
+
+/* Retired pop-up: dashboard.js may still try to open it; never show it. */
+#constructionPopup {
+	display: none !important;
+}

@@ -43,3 +43,14 @@ def test_page_loads_the_status_before_the_dashboard():
     assert page.index("output/status.js") < page.index("docs/freshness.js") < page.index("docs/dashboard.js")
     assert "no longer updating" not in page.lower()
     assert 'id="stale-banner"' in page
+
+
+def test_old_popup_placeholders_stay_hidden():
+    # Shelby's dashboard.js (left untouched so GitHub doesn't re-scan its
+    # Mapbox token) looks up the old "no longer updating" pop-up and its close
+    # button; without them the script crashes and the "Read more" buttons die.
+    # The page keeps empty placeholders that CSS hides for good.
+    page = (ROOT / "index.html").read_text()
+    css = (ROOT / "docs" / "violation-map.css").read_text()
+    assert 'id="constructionPopup"' in page and 'class="close-construction"' in page
+    assert "#constructionPopup" in css and "display: none !important" in css
