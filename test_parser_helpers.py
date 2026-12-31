@@ -32,3 +32,15 @@ def test_new_year_gets_a_zero_column_and_existing_years_are_untouched():
     out = ensure_year_columns(map_df, pd.Series([2024, 2026, None]))
     assert year_columns(out) == ["2023", "2024", "2026"]
     assert list(out["2026"]) == [0] and list(out["2024"]) == [1]
+
+
+def test_long_text_is_shortened_for_the_google_sheet_only():
+    # Google Sheets refuses any cell over 50,000 characters; some notices'
+    # full PDF text is longer. The sheet gets a shortened copy with a note;
+    # the CSV and website keep the full text.
+    from parser_helpers import fit_for_google_sheets
+    df = pd.DataFrame({"full_text": ["x" * 60000, "short", None], "srn": ["A", "B", "C"]})
+    out = fit_for_google_sheets(df)
+    assert len(out.full_text[0]) <= 50000 and out.full_text[0].endswith("(shortened; full text in the CSV)")
+    assert out.full_text[1] == "short" and pd.isna(out.full_text[2])
+    assert len(df.full_text[0]) == 60000  # the original is untouched

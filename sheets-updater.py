@@ -14,6 +14,9 @@ wks = sh.worksheet_by_title("data")
 
 # Define a dataframe
 df = pd.read_csv('output/EGLE-AQD-Violation-Notices-2018-Present.csv')
+# Google Sheets caps a cell at 50,000 characters; some notices' full text is longer.
+from parser_helpers import fit_for_google_sheets
+df = fit_for_google_sheets(df)
 
 # Assign the dataframe to the worksheet
 wks.set_dataframe(df, start='A1', fit=True)

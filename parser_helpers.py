@@ -56,3 +56,20 @@ def ensure_year_columns(map_df, years):
         if str(year) not in map_df.columns:
             map_df[str(year)] = 0
     return map_df
+
+
+SHEETS_CELL_LIMIT = 50000  # Google Sheets' hard limit per cell
+SHORTENED_NOTE = " … (shortened; full text in the CSV)"
+
+
+def fit_for_google_sheets(df):
+    """A copy of `df` with any text cell over Google Sheets' 50,000-character
+    limit shortened and marked. Only the Google Sheet uses this; the CSV and
+    the website keep the full text."""
+    out = df.copy()
+    room = SHEETS_CELL_LIMIT - len(SHORTENED_NOTE) - 100  # margin for the API's own counting
+    for column in out.columns:
+        if out[column].dtype == object:
+            out[column] = out[column].map(
+                lambda v: v[:room] + SHORTENED_NOTE if isinstance(v, str) and len(v) > room else v)
+    return out
