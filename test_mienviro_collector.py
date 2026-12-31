@@ -196,18 +196,41 @@ def test_one_document_request_per_facility_per_run():
     assert len(doc_calls) == len({c[1] for c in doc_calls}) == 12
 
 
-def test_search_asks_for_air_facilities_with_a_notice_that_month():
+def test_each_month_runs_an_unfiltered_search_and_an_air_facility_search():
+    # MiEnviro's site-type filter matches only sites with exactly that one
+    # type, so Title V majors ("Air - Air Facility,Air - Title V Facility")
+    # never matched; found Dec 31 2026 when 22 notices at majors were missing.
     client = FakeClient()
     mc.collect(client, ["2026-11"], known_urls=set())
-    filters = [c[1] for c in client.calls if c[0] == "search"][0]
-    assert filters == {mc.SITE_TYPE_FILTER: "Air - Air Facility", mc.ISSUE_DATE_FILTER: "2026-11"}
+    searches = [c[1] for c in client.calls if c[0] == "search" and c[2] == mc.MICHIGAN_BBOX]
+    assert {mc.ISSUE_DATE_FILTER: "2026-11"} in searches
+    assert {mc.SITE_TYPE_FILTER: "Air - Air Facility", mc.ISSUE_DATE_FILTER: "2026-11"} in searches
+
+
+def test_a_title_v_major_found_only_without_the_type_filter_is_collected():
+    major = {"siteId": "coke", "siteName": "EES Coke Battery, LLC (P0408)", "geographyWKT": "POINT(-83.1 42.3)"}
+    wetland = {"siteId": "wet", "siteName": "Smith Wetland Permit", "geographyWKT": "POINT(-84 43)"}
+    rust = {"siteId": "rust", "siteName": "Rust Doctors Restoration", "geographyWKT": "POINT(-83.9 42.6)"}
+
+    def answer(filters, bbox):
+        if mc.SITE_TYPE_FILTER in filters:          # exact-type search: no majors
+            return {"totalSiteCount": 1, "insertUpdateList": [rust]}
+        return {"totalSiteCount": 3, "insertUpdateList": [major, wetland, rust]}
+
+    docs = {"coke": {"queryResults": [doc("Violation Notice", doc_id="vn", name="P0408_Air Violation Notice_111224",
+                                          date="2026-11-12T00:00:00-05:00", record="VN-1")]}}
+    client = FakeClient(search_response=answer, documents=docs)
+    rows = mc.collect(client, ["2026-11"], known_urls=set()).rows
+    assert list(rows.srn) == ["P0408"]
+    read = {c[1] for c in client.calls if c[0] == "documents"}
+    assert read == {"coke", "rust"}   # the no-ID non-air site is never read
 
 
 def test_a_suspiciously_large_month_stops_the_run():
     # MiEnviro silently ignores a filter it doesn't recognise and returns every
     # site. If EGLE renames the date filter, a "month" would suddenly hold
     # thousands of sites; the collector must stop instead of pulling them all.
-    huge = {"totalSiteCount": 2290, "insertUpdateList": []}
+    huge = {"totalSiteCount": 30000, "insertUpdateList": []}
     with pytest.raises(mc.CollectorError, match="filter"):
         mc.collect(FakeClient(search_response=huge), ["2026-11"], known_urls=set())
 

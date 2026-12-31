@@ -61,8 +61,11 @@ RECORDS_FILE = "output/collector-records.json"  # this run's records, for the co
 SITE_TYPE_FILTER = "1H_Site Type"
 ISSUE_DATE_FILTER = "4C_Compliance Notice Issue Date"
 ENFORCEMENT_FILTER = "4A_Enforcement Type"
-SITE_TYPE = "Air - Air Facility"  # "Air - Title V Facility" no longer exists in nSITE (Dec 2026)
-MAX_SITES_PER_MONTH = 600  # real months run 10-200; an ignored date filter returns 2,000+
+# The site-type filter matches only sites whose type is exactly this one value,
+# so it misses Title V majors ("Air - Air Facility,Air - Title V Facility").
+# Each month therefore runs two searches (see find_sites).
+SITE_TYPE = "Air - Air Facility"
+MAX_SITES_PER_MONTH = 1500  # unfiltered months run about 100-400; an ignored date filter returns 30,000+
 MAX_CLUSTER_DEPTH = 6
 CLUSTER_MARGIN = 0.002  # degrees (~200 m) added around a cluster's area; a zero-size area is rejected
 LOOKBACK_MONTHS = 3  # notice files are often created weeks before the issue date
@@ -280,15 +283,26 @@ def _expand(client, filters, bbox, depth, found):
 
 
 def find_sites(client, month):
-    """Every air facility nSITE says got a compliance notice in `month`."""
-    filters = {SITE_TYPE_FILTER: SITE_TYPE, ISSUE_DATE_FILTER: month}
+    """Air facilities with a compliance notice issued in `month`, from two searches:
+      1. no site-type filter, keeping sites with an EGLE ID (SRN) in the name,
+         which catches Title V majors that carry two site types;
+      2. the "Air - Air Facility" filter, keeping every site, which catches air
+         sites without an SRN in the name (reported, never mapped).
+    Sites without an SRN from search 1 (wetlands, wastewater, etc.) are skipped
+    so their document lists are never requested."""
     found = {}
-    top = _expand(client, filters, MICHIGAN_BBOX, 0, found)
-    total = top.get("totalSiteCount") or 0
-    if total > MAX_SITES_PER_MONTH:
-        raise CollectorError(
-            f"nSITE returned {total} sites for {month}; the issue-date filter was probably ignored "
-            f"(renamed?). Stopping rather than pulling every site.")
+    for filters, keep in (({ISSUE_DATE_FILTER: month}, lambda s: s["srn"] is not None),
+                          ({SITE_TYPE_FILTER: SITE_TYPE, ISSUE_DATE_FILTER: month}, lambda s: True)):
+        sites = {}
+        top = _expand(client, filters, MICHIGAN_BBOX, 0, sites)
+        total = top.get("totalSiteCount") or 0
+        if total > MAX_SITES_PER_MONTH:
+            raise CollectorError(
+                f"nSITE returned {total} sites for {month}; the issue-date filter was probably ignored "
+                f"(renamed?). Stopping rather than pulling every site.")
+        for site_id, site in sites.items():
+            if keep(site):
+                found.setdefault(site_id, site)
     return list(found.values())
 
 
