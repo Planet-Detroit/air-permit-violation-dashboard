@@ -22,8 +22,19 @@ Every night, a GitHub Action (the "scrape" job) runs four steps:
    into the published data, then writes `output/status.json` (when the run
    finished, how many notices were added, anything missing). It makes no
    requests to the state.
-4. **Publish.** The job commits the new data (GitHub Pages serves it within
-   minutes) and updates the public Google Sheet.
+4. **Publish.** The job writes `output/sheet-data.csv` and commits the new
+   data. GitHub Pages serves it within minutes.
+
+**The public Google Sheet** ([Michigan Air Permit Violation Notices, 2018 to
+present](https://docs.google.com/spreadsheets/d/1jkQB-G6Kc_IDIUZ9oFwN-95t_XyPdN-m7pT9055tgBE/edit))
+is owned by Planet Detroit (Nina's Drive). Its `data` tab is a single
+formula in A1, `=IMPORTDATA(...)`, that pulls `output/sheet-data.csv` from
+GitHub about every hour. No key or service account is involved. If the tab
+shows `#REF!`, open the Sheet and click "Allow access". If it's stale, check
+that the nightly job ran. The full text of each notice is left out (too
+long for Sheets); it's in the full CSV. (Until Dec 31, 2026 the job wrote to
+Shelby Jouppi's old Sheet with a service-account key. That step is gone,
+and the `PYG_SHEETS_AUTH` GitHub secret is no longer used.)
 
 ## How to tell it's working
 
@@ -93,7 +104,7 @@ skipping anything already in the data.
 
 - EGLE MiEnviro (nSITE) public map explorer: undocumented, no login
 - GitHub Actions (nightly job) and GitHub Pages (the page)
-- Google Sheets, via a service-account key stored as the `PYG_SHEETS_AUTH` GitHub secret
+- Google Sheets: Planet Detroit's Sheet imports `output/sheet-data.csv` (no key)
 - Mapbox (map tiles)
 
 ## Tests
