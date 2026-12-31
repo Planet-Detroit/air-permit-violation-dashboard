@@ -1,16 +1,22 @@
-"""Writes output/sheet-data.csv, the copy of the dataset that Planet
-Detroit's public Google Sheet reads.
+"""Writes output/sheet/part-1.csv ... part-8.csv, the copy of the dataset
+that Planet Detroit's public Google Sheet reads.
 
-Since Dec 31, 2026 the Sheet is owned by Planet Detroit and pulls this file
-itself: cell A1 holds =IMPORTDATA("https://raw.githubusercontent.com/
-Planet-Detroit/air-permit-violation-dashboard/main/output/sheet-data.csv").
-Google refreshes it about hourly. No service account or key is involved
-(the old Sheet was written with a key whose owner we didn't know).
+Since Dec 31, 2026 the Sheet is owned by Planet Detroit and pulls these files
+itself: cell A1 of its data tab stacks them with IMPORTDATA (see
+MAINTENANCE.md for the formula). Google refreshes it about hourly. No
+service account or key is involved. The files are split because Google's
+IMPORTDATA rejects files much over 1 MB.
 """
+from pathlib import Path
+
 import pandas as pd
 
-from parser_helpers import sheet_copy
+from parser_helpers import sheet_copy, sheet_parts
 
-df = pd.read_csv('output/EGLE-AQD-Violation-Notices-2018-Present.csv')
-sheet_copy(df).to_csv('output/sheet-data.csv', index=False)
-print(f"Wrote output/sheet-data.csv: {len(df)} notices")
+df = sheet_copy(pd.read_csv('output/EGLE-AQD-Violation-Notices-2018-Present.csv'))
+out = Path('output/sheet')
+out.mkdir(exist_ok=True)
+for number, text in enumerate(sheet_parts(df), start=1):
+    (out / f'part-{number}.csv').write_text(text)
+Path('output/sheet-data.csv').unlink(missing_ok=True)  # the single file Google couldn't import
+print(f"Wrote {len(df)} notices to output/sheet/part-1.csv ... part-8.csv")

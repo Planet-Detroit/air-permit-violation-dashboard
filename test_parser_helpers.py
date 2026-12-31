@@ -1,3 +1,4 @@
+import pytest
 """Tests for the URL/dataset helpers. Run: python -m pytest test_parser_helpers.py"""
 import pandas as pd
 from parser_helpers import archive_filename, ensure_year_columns, legacy_parts, srn_for_urls, year_columns
@@ -46,16 +47,46 @@ def test_long_text_is_shortened_for_the_google_sheet_only():
     assert len(df.full_text[0]) == 60000  # the original is untouched
 
 
-def test_sheet_copy_drops_full_text_and_keeps_every_row():
-    # The Planet Detroit Google Sheet pulls output/sheet-data.csv with
-    # IMPORTDATA, which can't take the 11 MB full CSV. The copy keeps every
-    # notice and column except the long full text (each row links its PDF).
-    from parser_helpers import sheet_copy
-    df = pd.DataFrame({"srn": ["A", "B"], "doc_url": ["u1", "u2"], "full_text": ["x" * 60000, "y"],
-                       "comment_list": ["z" * 60000, "ok"]})
+def test_sheet_copy_keeps_every_row_and_drops_long_or_duplicate_columns():
+    # The Google Sheet can't import the 11 MB full CSV. Its copy keeps every
+    # notice; it drops the full text (each row links its PDF) and columns that
+    # only duplicate others for the map.
+    from parser_helpers import sheet_copy, SHEET_COLUMNS
+    df = pd.DataFrame({c: ["v1", "v2"] for c in SHEET_COLUMNS} |
+                      {"full_text": ["x" * 60000, "y"], "comment_list_html": ["<ul>", "<ul>"], "geometry": ["[1,2]", "[3,4]"]})
+    df["comment_list"] = ["z" * 60000, "ok"]
     out = sheet_copy(df)
-    assert list(out.columns) == ["srn", "doc_url", "comment_list"] and len(out) == 2
+    assert list(out.columns) == SHEET_COLUMNS and len(out) == 2
     assert out.comment_list.str.len().max() <= 50000
+
+
+def test_sheet_parts_split_the_rows_and_pad_unused_parts():
+    # The Sheet stacks a fixed set of part files with one formula, so every
+    # part always exists; unused parts hold one blank row the Sheet drops.
+    from parser_helpers import sheet_parts
+    df = pd.DataFrame({"srn": [f"N{i:04d}" for i in range(1203)], "date": ["2026-01-01"] * 1203})
+    parts = sheet_parts(df, rows_per_part=500, parts=4)
+    assert len(parts) == 4
+    assert parts[0].splitlines()[0] == "srn,date"                        # header only in part 1
+    assert len(parts[0].splitlines()) == 501 and len(parts[1].splitlines()) == 500
+    assert len(parts[2].splitlines()) == 203
+    assert parts[3].strip() == ","                                       # padding row, right width
+    assert sum(1 for p in parts for line in p.splitlines() if line.startswith("N")) == 1203
+
+
+def test_sheet_parts_refuse_to_overflow():
+    from parser_helpers import sheet_parts
+    with pytest.raises(ValueError, match="parts"):
+        sheet_parts(pd.DataFrame({"srn": range(11)}), rows_per_part=5, parts=2)
+
+
+def test_the_real_dataset_fits_with_room_to_spare():
+    # Fails while there's still about two years of room, so the formula
+    # and part count get raised before the Sheet stops showing new notices.
+    from pathlib import Path
+    from parser_helpers import SHEET_PARTS, SHEET_ROWS_PER_PART
+    rows = len(pd.read_csv(Path(__file__).parent / "output" / "EGLE-AQD-Violation-Notices-2018-Present.csv", usecols=["srn"]))
+    assert rows + 500 <= SHEET_PARTS * SHEET_ROWS_PER_PART
 
 
 def test_workflow_publishes_the_sheet_csv_without_a_service_account():
@@ -63,3 +94,9 @@ def test_workflow_publishes_the_sheet_csv_without_a_service_account():
     workflow = (Path(__file__).parent / ".github" / "workflows" / "scrape.yml").read_text()
     assert "PYG_SHEETS_AUTH" not in workflow and "pygsheets" not in workflow
     assert workflow.index("python sheets-updater.py") < workflow.index("git add -A")
+
+
+def test_each_sheet_part_is_small_enough_for_google():
+    from pathlib import Path
+    for part in sorted((Path(__file__).parent / "output" / "sheet").glob("part-*.csv")):
+        assert part.stat().st_size < 400_000, part.name

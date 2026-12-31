@@ -75,9 +75,36 @@ def fit_for_google_sheets(df):
     return out
 
 
+# What the public Google Sheet shows. Left out: the full PDF text (too long;
+# each row links its PDF) and columns that only duplicate others for the map
+# (comment_list_html, geometry, date_str, facility_name).
+SHEET_COLUMNS = ["srn", "date", "year", "facility_name_title", "epa_class", "epa_class_full", "comment_list",
+                 "county", "city", "location_clean", "address_full", "lat", "long", "doc_url", "vn_map_url"]
+# Google's IMPORTDATA rejects files around 1-2 MB, so the Sheet stacks a fixed
+# set of small part files with one formula. 8 x 500 = 4,000 notices
+# (2,241 in Dec 2026, about 200 a year). Raising this means adding parts to
+# the Sheet's formula too; a test fails while two years of room remain.
+SHEET_PARTS = 8
+SHEET_ROWS_PER_PART = 500
+
+
 def sheet_copy(df):
-    """What the public Google Sheet shows: every notice and column except the
-    long full PDF text, with any over-long cell shortened. The Sheet pulls
-    this file (output/sheet-data.csv) itself with IMPORTDATA, which can't
-    take the 11 MB full CSV."""
-    return fit_for_google_sheets(df.drop(columns=["full_text"], errors="ignore"))
+    """The dataset as the Google Sheet shows it."""
+    return fit_for_google_sheets(df.reindex(columns=[c for c in SHEET_COLUMNS if c in df.columns]))
+
+
+def sheet_parts(df, rows_per_part=SHEET_ROWS_PER_PART, parts=SHEET_PARTS):
+    """CSV text for each part file. Part 1 carries the header. Every part
+    exists; an unused part holds one blank row of the right width, which the
+    Sheet's formula drops."""
+    if len(df) > rows_per_part * parts:
+        raise ValueError(f"{len(df)} rows don't fit in {parts} parts of {rows_per_part}; add parts")
+    blank = "," * (len(df.columns) - 1) + "\n"
+    texts = []
+    for i in range(parts):
+        chunk = df.iloc[i * rows_per_part:(i + 1) * rows_per_part]
+        if len(chunk) == 0:
+            texts.append(blank)
+        else:
+            texts.append(chunk.to_csv(index=False, header=(i == 0)))
+    return texts
