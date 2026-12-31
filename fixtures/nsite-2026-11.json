@@ -1,0 +1,4377 @@
+{
+"_about": "Recorded from MiEnviro nSITE on 2026-12-31: statewide search for Air Facility sites with a compliance notice issued 2026-11, and each site's document list (fields trimmed to those the collector reads).",
+"search": {
+"totalSiteCount": 12,
+"insertUpdateList": [
+{
+"id": "BF0297AF-C6C5-49E4-9546-B852B9E603B6",
+"city": "Zeeland",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-86.012 42.8164)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "215 North Centennial Street",
+"siteId": "-8393250061401807716",
+"siteName": "Aurorium Zeeland LLC (B2817)",
+"STATE": "MI",
+"zip": "494641309"
+},
+{
+"id": "A59982DD-9411-46B3-9651-608B84E4DAEC",
+"city": "Marysville",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-82.480241 42.883144)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "2530 Vicksburg Street",
+"siteId": "-8620974090479672803",
+"siteName": "Bulk Guys LLC (P1383)",
+"STATE": "MI",
+"zip": "480401973"
+},
+{
+"id": "F3BDE368-7780-4D20-BC43-7A7B670A0494",
+"city": "Pontiac",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-83.2547 42.6392)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "155 N OPDYKE RD",
+"siteId": "-491224580258862681",
+"siteName": "Clinton River WRRF (B1950)",
+"STATE": "MI",
+"zip": "483422965"
+},
+{
+"id": "242B2C26-3CB7-4D35-9499-4D47B78F0ADD",
+"city": "White Pigeon",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-85.652858 41.793653)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "600 South Miller Road",
+"siteId": "-7700498260205963943",
+"siteName": "Fiber By-Product Corp. (N1369)",
+"STATE": "MI",
+"zip": "490998423"
+},
+{
+"id": "5B560DBF-4155-4214-BA58-A1076E6698C6",
+"city": "Kewadin",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-85.3579 44.9702)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "4600 Carin Highway",
+"siteId": "-2963438069905652615",
+"siteName": "Jordan Development Company LLC - Milton Bradley  (N7817)",
+"STATE": "MI",
+"zip": "496489126"
+},
+{
+"id": "F1986E46-B371-4C6F-9FBC-F0D3248CA2C0",
+"city": "Marion",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-85.148532 44.1086616)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "639 North Mill Street",
+"siteId": "-2866667620910885291",
+"siteName": "Morgan Composting - Dairy Doo - Marion Organic Fertilizer Plant (P1711)",
+"STATE": "MI",
+"zip": "49679"
+},
+{
+"id": "1AA4BF0E-7831-4143-AA53-F7393C427C99",
+"city": "Ahmeek",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-88.383893 47.292748)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "3206 Number 6 Road",
+"siteId": "-1403391219832170204",
+"siteName": "Neuvokas Corporation (P1607)",
+"STATE": "MI",
+"zip": "499015122"
+},
+{
+"id": "37976216-8F33-4117-ABF3-9BCD60A2511F",
+"city": "Amasa",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-88.4378 46.249)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "Corral Road",
+"siteId": "4049114184661047500",
+"siteName": "Ottawa Forest Products, Inc. (N0911)",
+"STATE": "MI",
+"zip": "49903"
+},
+{
+"id": "067A4EFC-ADFD-497C-8A67-1170EDCB5608",
+"city": "Battle Creek",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-85.2088 42.3232)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "170 Angell Street",
+"siteId": "-4494765596695222659",
+"siteName": "ReConserve of Michigan, Inc. (N8081)",
+"STATE": "MI",
+"zip": "490378273"
+},
+{
+"id": "A4869B65-7716-444A-B01A-7F876537445E",
+"city": "Holland",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-86.136338 42.737697)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "4368 60th Street",
+"siteId": "9148679584098059567",
+"siteName": "Republic Services (P0663)",
+"STATE": "MI",
+"zip": "494239329"
+},
+{
+"id": "00A85A3E-EB58-4293-BA7B-EAC25F2FBBF4",
+"city": "Howell",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-84.012129 42.641851)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "4921 W Grand River Rd",
+"siteId": "-101321958322936911",
+"siteName": "Rust Doctors Restoration",
+"STATE": "MI",
+"zip": "48855"
+},
+{
+"id": "39C608C4-AD68-4520-A425-FA01E788B9D8",
+"city": "Jackson",
+"clusterCount": null,
+"clusterSites": null,
+"color": "#FF02A0",
+"geographyWKT": "POINT(-84.372603 42.210477)",
+"isMappable": 1,
+"maxLat": null,
+"maxLong": null,
+"minLat": null,
+"minLong": null,
+"radius": null,
+"siteAddress": "2400 Brooklyn Road",
+"siteId": "-7433894505873746134",
+"siteName": "Willbee Transit Mix Company, Inc. (P1444)",
+"STATE": "MI",
+"zip": "492034804"
+}
+],
+"metadata": null
+},
+"documents": {
+"-8393250061401807716": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-9073393521258126446",
+"docMgmtDocName": "B2817_Air Other Evaluation_04-18-2013.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2013-04-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-9073393521258126446",
+"docMgmtSourcetype": "Air Other Evaluation (04/18/2013)",
+"docMgmtSourcenumber": "B281720965"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8941825047155085297",
+"docMgmtDocName": "297-96B.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2001-07-10T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8941825047155085297",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "297-96B v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8723641735491937337",
+"docMgmtDocName": "RE_ PEAS - 36485 - Rupture Disk failure at Aurorium Contained  - Ottawa.msg",
+"docMgmtDocDescr": "Additional information on rupture disk.",
+"docMgmtCategory": "Misc. Submittal Docs",
+"docMgmtDocRvcdCreatedDate": "2026-04-22T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8723641735491937337",
+"docMgmtSourcetype": "Schedule - Air General Compliance Report",
+"docMgmtSourcenumber": "HQM-VX5Y-KACS0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8622639766791063619",
+"docMgmtDocName": "B2817_On-Site Inspection_07-18-2017.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2017-07-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8622639766791063619",
+"docMgmtSourcetype": "On-Site Inspection (07/18/2017)",
+"docMgmtSourcenumber": "B281740958"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8158812293267966745",
+"docMgmtDocName": "104-09C.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2014-01-30T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-8158812293267966745",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "104-09C v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8063181747706105607",
+"docMgmtDocName": "B2817_Air Violation Notice_09-30-25",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-24T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8063181747706105607",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-018135"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7828260021029931466",
+"docMgmtDocName": "Air Permit to Install - Modification of Existing Permit_Aurorium Zeeland LLC (B2817)_PKG-0001223_HQN-PF9V-3BVFR_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7828260021029931466",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7533392646436589590",
+"docMgmtDocName": "575-82A_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7533392646436589590",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "575-82A v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7144248508934885177",
+"docMgmtDocName": "Violation Notice Response_Aurorium Zeeland LLC (B2817)HQG-GR6N-AMHN2_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2025-10-21T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7144248508934885177",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQG-GR6N-AMHN2"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7000378691255457447",
+"docMgmtDocName": "Ammonia Project Description.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7000378691255457447",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6742452794370701864",
+"docMgmtDocName": "PTI EU Storage Tank Application_Aurorium Zeeland LLC (B2817)_PKG-0001223_HQN-PFBF-YY2GR_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6742452794370701864",
+"docMgmtSourcetype": "Package Form - Air Permit to Install (PTI) Storage Tank Form",
+"docMgmtSourcenumber": "HQN-PFBF-YY2GR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6682746449155789498",
+"docMgmtDocName": "128-08A.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2008-08-05T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6682746449155789498",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "128-08A v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6431742960573802950",
+"docMgmtDocName": "43-03.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2003-08-01T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6431742960573802950",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "43-03 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6045830201755583392",
+"docMgmtDocName": "PFD-ASAA-001 R_0b.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6045830201755583392",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5476079222929119354",
+"docMgmtDocName": "B2817_Site Review_10-23-2018.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2018-10-23T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-5476079222929119354",
+"docMgmtSourcetype": "Site Review (10/23/2018)",
+"docMgmtSourcenumber": "B281746747"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4955185930375873977",
+"docMgmtDocName": "916-85A_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4955185930375873977",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "916-85A v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4766129568938451067",
+"docMgmtDocName": "HQM-WPTD-9CFH6-v1-SubmissionDownload.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4766129568938451067",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4555123866965659751",
+"docMgmtDocName": "EF Ammonium Benzoate in Building 5 rev1.xls",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4555123866965659751",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4457746417323124902",
+"docMgmtDocName": "104-09D.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2016-06-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4457746417323124902",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "104-09D v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4457363550447085822",
+"docMgmtDocName": "B2817_On-Site Inspection_05-18-2011.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2011-05-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4457363550447085822",
+"docMgmtSourcetype": "On-Site Inspection (05/18/2011)",
+"docMgmtSourcenumber": "B281714405"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadfile/-4312352401319183703",
+"docMgmtDocName": "2025 Insp Records.zip",
+"docMgmtDocDescr": "2025 Inspection Records",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-23T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4312352401319183703",
+"docMgmtSourcetype": "On-Site Inspection (08/06/2025)",
+"docMgmtSourcenumber": "E-8TKP-ZKNC-B146"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4165370180669730354",
+"docMgmtDocName": "B2817_On-Site Inspection_10-06-2022.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2022-10-06T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4165370180669730354",
+"docMgmtSourcetype": "On-Site Inspection (10/06/2022)",
+"docMgmtSourcenumber": "B281765422"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4136076928512614035",
+"docMgmtDocName": "ERP for Anhydrous Ammonia City of Zeeland Fire Dept Approval 04292026-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4136076928512614035",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3800884677097779653",
+"docMgmtDocName": "B2817_PTI104-09G v2.0 Approval Letter.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2026-06-22T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3800884677097779653",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "104-09G v2.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3608596392162325501",
+"docMgmtDocName": "Violation Notice Response_Aurorium Zeeland LLC (B2817)HQT-QTAJ-7YPKN_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-11T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-3608596392162325501",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-QTAJ-7YPKN"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3530168206803022533",
+"docMgmtDocName": "297-88B_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3530168206803022533",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "297-88B v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3468509853701485564",
+"docMgmtDocName": "826-90B.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "1997-01-06T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-3468509853701485564",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "826-90B v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3441451104381396370",
+"docMgmtDocName": "B2817_Application Equipment Inventory Form (3MSC-50TB-0GPD).pdf",
+"docMgmtDocDescr": "Equipment/Emissions Submission",
+"docMgmtCategory": "Equipment/Emissions Documents",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3441451104381396370",
+"docMgmtSourcetype": "Equipment Review Form - Application Equipment Inventory Form",
+"docMgmtSourcenumber": "3MSC-50TB-0GPD"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3278162680330385690",
+"docMgmtDocName": "104-09E.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2018-02-23T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-3278162680330385690",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "104-09E v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2888206697508833577",
+"docMgmtDocName": "B2817_Air Other Evaluation_11-06-2012.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2012-11-06T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-2888206697508833577",
+"docMgmtSourcetype": "Air Other Evaluation (11/06/2012)",
+"docMgmtSourcenumber": "B281719786"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2707968229339352888",
+"docMgmtDocName": "B2817_Site Review_01-24-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-01-24T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-2707968229339352888",
+"docMgmtSourcetype": "Site Review (01/24/2023)",
+"docMgmtSourcenumber": "B281766213"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2443538050593457613",
+"docMgmtDocName": "444-96B.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2001-08-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-2443538050593457613",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "444-96B v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1897694232539025938",
+"docMgmtDocName": "B2817_PTI104-09G v2.0 Evaluation Document.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Application Documents",
+"docMgmtDocRvcdCreatedDate": "2026-06-16T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1897694232539025938",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1823634673443057941",
+"docMgmtDocName": "Aurorium Zeeland Site Layout 4k gal NH3 Tank Installation Location 04222026.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1823634673443057941",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1810591212624055594",
+"docMgmtDocName": "79-93_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1810591212624055594",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "79-93 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1631355143724809490",
+"docMgmtDocName": "Draft Ammonia response plan submittal to Zeeland Fire Dept 04132026-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1631355143724809490",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1512404555576278085",
+"docMgmtDocName": "B2817_On-Site Inspection_05-09-2013.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2013-05-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1512404555576278085",
+"docMgmtSourcetype": "On-Site Inspection (05/09/2013)",
+"docMgmtSourcenumber": "B281721181"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1447704754385277996",
+"docMgmtDocName": "139-94_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1447704754385277996",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "139-94 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1334549981184265565",
+"docMgmtDocName": "7-94A.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "1996-04-16T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1334549981184265565",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "7-94A v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1317296396998908532",
+"docMgmtDocName": "B2817_Air Other Evaluation_06-12-2008.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2008-06-12T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1317296396998908532",
+"docMgmtSourcetype": "Air Other Evaluation (06/12/2008)",
+"docMgmtSourcenumber": "B281702573"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-863897699078407575",
+"docMgmtDocName": "RE_ MiEnviro Portal - Submission Status Change Notification - HQH-40DQ-DVGT2_ Aurorium Zeeland LLC (B2817).msg",
+"docMgmtDocDescr": "Extension to MAP submittal and Vapor Balance System evaluation.",
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-26T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-863897699078407575",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "14ZX-N101-16W"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-802117370484372483",
+"docMgmtDocName": "B2817_On-Site Inspection_09-02-2009.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2009-09-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-802117370484372483",
+"docMgmtSourcetype": "On-Site Inspection (09/02/2009)",
+"docMgmtSourcenumber": "B281707680"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-799554199371955323",
+"docMgmtDocName": "B2817_Air Rule 912 Evaluation",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-799554199371955323",
+"docMgmtSourcetype": "Air Other Evaluation (11/10/2026)",
+"docMgmtSourcenumber": "E-HDAM-SMW8-GGMS"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-708348930894031801",
+"docMgmtDocName": "35-90_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-708348930894031801",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "35-90 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-206432463511217359",
+"docMgmtDocName": "2025-09-23 Aurorium Zeeland - Aggregated 12 Month Air Emissions.xlsx",
+"docMgmtDocDescr": "2025 Inspection Records",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-23T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-206432463511217359",
+"docMgmtSourcetype": "On-Site Inspection (08/06/2025)",
+"docMgmtSourcenumber": "E-8TKP-ZKNC-B146"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-175287235738187534",
+"docMgmtDocName": "B2817_Air On-Site Inspection",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-25T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-175287235738187534",
+"docMgmtSourcetype": "On-Site Inspection (08/06/2025)",
+"docMgmtSourcenumber": "E-8TKP-ZKNC-B146"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-167153314808197335",
+"docMgmtDocName": "B2817_Full Compliance Evaluation_06-20-2019",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2019-06-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-167153314808197335",
+"docMgmtSourcetype": "Full Compliance Evaluation (06/20/2019)",
+"docMgmtSourcenumber": "B281749191"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1911179822188907",
+"docMgmtDocName": "569-78A_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1911179822188907",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "569-78A v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/29369270238061073",
+"docMgmtDocName": "9197_NB 9197 Tank Drawing-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "29369270238061073",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/255445887658725849",
+"docMgmtDocName": "104-09B.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2012-03-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "255445887658725849",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "104-09B v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/324272886279807021",
+"docMgmtDocName": "REGO _AA3130_AA3135 Safety Relief Valves-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "324272886279807021",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/436803611416639971",
+"docMgmtDocName": "104-09F.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2019-03-05T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "436803611416639971",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "104-09F v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/626793665426338045",
+"docMgmtDocName": "18-83_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "626793665426338045",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "18-83 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1119076692838222189",
+"docMgmtDocName": "Aurorium Zeeland Air Permit Exceedance Response 2026-12-11.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-11T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "1119076692838222189",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-QTAJ-7YPKN"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1120446816085270118",
+"docMgmtDocName": "B2817_On-Site Inspection_06-06-2019.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2019-06-06T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1120446816085270118",
+"docMgmtSourcetype": "On-Site Inspection (06/06/2019)",
+"docMgmtSourcenumber": "B281749190"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1322719352159434647",
+"docMgmtDocName": "B2817_Air Violation Notice_11-23-26",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-17T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "1322719352159434647",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-020111"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1496792864324565684",
+"docMgmtDocName": "538-94.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1496792864324565684",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "538-94 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1547199066108661170",
+"docMgmtDocName": "B2817_Air Other Evaluation_06-17-2008.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2008-06-17T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1547199066108661170",
+"docMgmtSourcetype": "Air Other Evaluation (06/17/2008)",
+"docMgmtSourcenumber": "B281702735"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1772962902939891775",
+"docMgmtDocName": "635-85_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1772962902939891775",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "635-85 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2142411306447689254",
+"docMgmtDocName": "PTI104-09G v2.0.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2026-06-22T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2142411306447689254",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "104-09G v2.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3028270227654971773",
+"docMgmtDocName": "79-93.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "1993-11-01T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "3028270227654971773",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "79-93 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3160712658155491980",
+"docMgmtDocName": "RE_ PEAS - 36485 - Rupture Disc failure at Aurorium Contained  - Ottawa.msg",
+"docMgmtDocDescr": "Email from Aurorium to Dave Wierzbicki of RRD re: rupture disk follow-up.",
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2026-05-01T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3160712658155491980",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "14ZX-N101-16W"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3265978264865098060",
+"docMgmtDocName": "B2817_PTI 104-09G v2.0 Evaluation Attachment 1.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Application Documents",
+"docMgmtDocRvcdCreatedDate": "2026-06-22T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3265978264865098060",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3534259599289838928",
+"docMgmtDocName": "Aurorium Zeeland Site Layout 4k gal NH3 Tank Installation Location 04222026-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3534259599289838928",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3535214761126626462",
+"docMgmtDocName": "447-85_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3535214761126626462",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "447-85 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3683415541885630170",
+"docMgmtDocName": "518-85_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3683415541885630170",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "518-85 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4269165357844172933",
+"docMgmtDocName": "EF Ammonium Acetate in Building 5 rev1.xls",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4269165357844172933",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4408035890790504629",
+"docMgmtDocName": "104-09.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2009-07-16T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4408035890790504629",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "104-09 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4600101972871529850",
+"docMgmtDocName": "89-94_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4600101972871529850",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "89-94 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4982850050390208363",
+"docMgmtDocName": "18-06.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2006-03-01T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "4982850050390208363",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "18-06 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5150838007515022656",
+"docMgmtDocName": "PFD-ASAF-003 R_0b.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5150838007515022656",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5241465980489767382",
+"docMgmtDocName": "569-78B.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "1997-01-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5241465980489767382",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "569-78B v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5280063745931485503",
+"docMgmtDocName": "B2817_On-Site Inspection_08-10-2021.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2021-08-10T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5280063745931485503",
+"docMgmtSourcetype": "On-Site Inspection (08/10/2021)",
+"docMgmtSourcenumber": "B281759899"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5509335051282822829",
+"docMgmtDocName": "169-94_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5509335051282822829",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "169-94 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5607317658359266079",
+"docMgmtDocName": "608-95.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "1996-04-10T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5607317658359266079",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "608-95 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5675281472767213058",
+"docMgmtDocName": "B2817_Violation Notice_04-02-2019",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2019-04-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5675281472767213058",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24709206"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5721850824040253330",
+"docMgmtDocName": "444-96A.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2001-07-10T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5721850824040253330",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "444-96A v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5748753692649855536",
+"docMgmtDocName": "273-95.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "1996-02-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5748753692649855536",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "273-95 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5759132497958480248",
+"docMgmtDocName": "104-09A.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2010-04-05T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5759132497958480248",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "104-09A v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5975976780107832356",
+"docMgmtDocName": "B2817_Violation Notice_09-21-2021",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2021-09-21T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5975976780107832356",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24837960"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6002799368903023952",
+"docMgmtDocName": "212-94_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "6002799368903023952",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "212-94 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6408435541857299502",
+"docMgmtDocName": "444-96.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "1997-02-07T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "6408435541857299502",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "444-96 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6533188169751640466",
+"docMgmtDocName": "297-96A.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "1998-04-01T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "6533188169751640466",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "297-96A v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6736260824510481147",
+"docMgmtDocName": "128-08.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2008-05-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "6736260824510481147",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "128-08 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6884179123433954343",
+"docMgmtDocName": "530-94_Rev2.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "6884179123433954343",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "530-94 v1.2"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7197074413990676553",
+"docMgmtDocName": "Ammonia ERP draft-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7197074413990676553",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7303080626194980094",
+"docMgmtDocName": "B2817_Full Compliance Evaluation_08-04-2017",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2017-08-04T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7303080626194980094",
+"docMgmtSourcetype": "Full Compliance Evaluation (08/04/2017)",
+"docMgmtSourcenumber": "B281740969"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7503951430876525926",
+"docMgmtDocName": "RE_ PEAS - 36485 - Rupture Disk failure at Aurorium Contained  - Ottawa.msg",
+"docMgmtDocDescr": "Follow up information on rupture disk.",
+"docMgmtCategory": "Misc. Submittal Docs",
+"docMgmtDocRvcdCreatedDate": "2026-04-22T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7503951430876525926",
+"docMgmtSourcetype": "Schedule - Air General Compliance Report",
+"docMgmtSourcenumber": "HQN-25W4-JD7DA"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7538247826323732718",
+"docMgmtDocName": "104-09G.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2019-12-09T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "7538247826323732718",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "104-09G v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7725834748357178494",
+"docMgmtDocName": "759-90A_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7725834748357178494",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "759-90A v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7740159581948547154",
+"docMgmtDocName": "257-03.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2004-03-22T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "7740159581948547154",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "257-03 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7810752919588606474",
+"docMgmtDocName": "B2817_Full Compliance Evaluation_09-14-2021",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2021-09-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7810752919588606474",
+"docMgmtSourcetype": "Full Compliance Evaluation (09/14/2021)",
+"docMgmtSourcenumber": "B281759900"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8067175834758417402",
+"docMgmtDocName": "EF Ammonium Formate in Building 5.xls",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8067175834758417402",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8082055673992552455",
+"docMgmtDocName": "296-88_Rev1.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8082055673992552455",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "296-88 v1.1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8570475206111721388",
+"docMgmtDocName": "2025-10-21 Signed J SIMS Aurorium Zeeland EGLE AQD Compliance Notice Response with Attachments 10212025.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2025-10-21T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8570475206111721388",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQG-GR6N-AMHN2"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8641284980612323112",
+"docMgmtDocName": "B2817_Full Compliance Evaluation_11-16-2022",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2022-11-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "8641284980612323112",
+"docMgmtSourcetype": "Full Compliance Evaluation (11/16/2022)",
+"docMgmtSourcenumber": "B281765423"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8917948497864979843",
+"docMgmtDocName": "PFD-ASAB-002 R_0b.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-05-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8917948497864979843",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-PF9V-3BVFR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/9116010370320217640",
+"docMgmtDocName": "297-96.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "1997-02-04T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "9116010370320217640",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "297-96 v1.0"
+}
+]
+},
+"-8620974090479672803": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7135673498047049838",
+"docMgmtDocName": "P1383 Air Violation Notice_091225",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-04T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7135673498047049838",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017992"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6045433210728995436",
+"docMgmtDocName": "P1383_Violation Notice_03-19-2024",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-03-19T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6045433210728995436",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24866007"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4363799698980977041",
+"docMgmtDocName": "P1383_Enforcement Notice.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-4363799698980977041",
+"docMgmtSourcetype": "Enforcement Notice",
+"docMgmtSourcenumber": "EN-000342"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3890940923101375977",
+"docMgmtDocName": "Bulk Guys VN Response October-9-2025.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Misc Site Docs",
+"docMgmtDocRvcdCreatedDate": "2025-10-21T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3890940923101375977",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "G476-2N02-4RM"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3863044053394557789",
+"docMgmtDocName": "P1383_On-Site Inspection_06-20-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-06-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3863044053394557789",
+"docMgmtSourcetype": "On-Site Inspection (06/20/2023)",
+"docMgmtSourcenumber": "P138367838"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2695975841231627794",
+"docMgmtDocName": "P1383_Final Opportunity Letter.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-12-02T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-2695975841231627794",
+"docMgmtSourcetype": "Enforcement Notice",
+"docMgmtSourcenumber": "EN-000342"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1933798120557614049",
+"docMgmtDocName": "111-24.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-09-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1933798120557614049",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "111-24 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1809224875312236585",
+"docMgmtDocName": "P1383_On-Site Inspection_12-19-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-12-19T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-1809224875312236585",
+"docMgmtSourcetype": "On-Site Inspection (12/19/2023)",
+"docMgmtSourcenumber": "P138370229"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-112023392496755390",
+"docMgmtDocName": "P1383_Violation Notice_06-26-2023",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-06-26T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-112023392496755390",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24866007"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/111540657514646126",
+"docMgmtDocName": "P1383_Violation Notice Response_07-14-2023",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-07-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "111540657514646126",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24866007"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/227184450038975208",
+"docMgmtDocName": "P1383_On-Site Inspection_09-13-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-09-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "227184450038975208",
+"docMgmtSourcetype": "On-Site Inspection (09/13/2023)",
+"docMgmtSourcenumber": "P138369001"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1741759351460076617",
+"docMgmtDocName": "P1383_Air Second Violation Notice_100126",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-04T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1741759351460076617",
+"docMgmtSourcetype": "Second Violation Notice",
+"docMgmtSourcenumber": "SVN-02021"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2919975619330336251",
+"docMgmtDocName": "Bulk Guys VN Response October-9-2025_COPY.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-10-21T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2919975619330336251",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017992"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3820905316658967548",
+"docMgmtDocName": "P1383 Air Violation Notice_09122_COPY5",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-04T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3820905316658967548",
+"docMgmtSourcetype": "Second Violation Notice",
+"docMgmtSourcenumber": "SVN-02021"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3937137017313615362",
+"docMgmtDocName": "P1383_Air On-Site Inspection",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-04T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3937137017313615362",
+"docMgmtSourcetype": "On-Site Inspection (07/31/2026)",
+"docMgmtSourcenumber": "E-BBEG-SN84-V3Z1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8592866252075414632",
+"docMgmtDocName": "P1383_Air On-Site Inspection",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-05T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8592866252075414632",
+"docMgmtSourcetype": "On-Site Inspection (09/03/2025)",
+"docMgmtSourcenumber": "E-KHV2-D39R-GJHA"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8742901315385609920",
+"docMgmtDocName": "Bulk Guys VN Response October-9-2025_COPY.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Email",
+"docMgmtDocRvcdCreatedDate": "2025-10-21T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8742901315385609920",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": null
+}
+]
+},
+"-491224580258862681": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8983330834721368882",
+"docMgmtDocName": "B1950_Air Violation Notice_05-20-2025",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8983330834721368882",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017387"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8563923345168294677",
+"docMgmtDocName": "B1950_Violation Notice_01-24-2018",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2018-01-24T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-8563923345168294677",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24653403"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7455894779149389525",
+"docMgmtDocName": "B1950_Test Observation_09-27-2018.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2018-09-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7455894779149389525",
+"docMgmtSourcetype": "Test Observation (09/27/2018)",
+"docMgmtSourcenumber": "B195046551"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7448605501247388243",
+"docMgmtDocName": "B1950_Air Violation Notice_121025",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-12-09T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-7448605501247388243",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-018509"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7304891805672642357",
+"docMgmtDocName": "HQJ-N1HQ-QECPJ-v1-SubmissionDownload.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-05T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-7304891805672642357",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQD-8BD7-ENA1J"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7039261839972264652",
+"docMgmtDocName": "B1950_On-Site Inspection_09-24-2010.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2010-09-24T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7039261839972264652",
+"docMgmtSourcetype": "On-Site Inspection (09/24/2010)",
+"docMgmtSourcenumber": "B195011867"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6947770045490290563",
+"docMgmtDocName": "B1950_Air Violation Notice_112426",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-18T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6947770045490290563",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-020116"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6842263306842232876",
+"docMgmtDocName": "Violation Notice Response_Clinton River WRRF (B1950)HQT-T44K-V5E50_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-14T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6842263306842232876",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-T44K-V5E50"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6778063479821374502",
+"docMgmtDocName": "Pontiac WWTP 6-28-2022 Preliminary Test Raw Data.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6778063479821374502",
+"docMgmtSourcetype": "On-Site Inspection (03/25/2025)",
+"docMgmtSourcenumber": "E-4V7Z-G3RR-RCCM"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6328720012074883863",
+"docMgmtDocName": "294-04.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2005-01-31T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6328720012074883863",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "294-04 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6169810166686283388",
+"docMgmtDocName": "195-15C.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-14T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6169810166686283388",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-T44K-V5E50"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5991726164523128242",
+"docMgmtDocName": "B1950_Full Compliance Evaluation_02-26-2019",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2019-02-26T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-5991726164523128242",
+"docMgmtSourcetype": "Full Compliance Evaluation (02/26/2019)",
+"docMgmtSourcenumber": "B195047934"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5273106266315787956",
+"docMgmtDocName": "CRWRRF - EUENGINEGEN6 _COPY.msg",
+"docMgmtDocDescr": "Email from Michael Daniels notifying the AQD that EUENGINEGEN6 operated because the facility had a power outage.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-12-01T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-5273106266315787956",
+"docMgmtSourcetype": "Air Other Evaluation (11/30/2025)",
+"docMgmtSourcenumber": "E-GN0Q-VE03-VZTR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5258886349002703973",
+"docMgmtDocName": "B1950_Full Compliance Evaluation_12-20-2022",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2022-12-20T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-5258886349002703973",
+"docMgmtSourcetype": "Full Compliance Evaluation (12/20/2022)",
+"docMgmtSourcenumber": "B195065831"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5249787049837437613",
+"docMgmtDocName": "B1950_Air Other Evaluation",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-18T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-5249787049837437613",
+"docMgmtSourcetype": "Air Other Evaluation (11/13/2026)",
+"docMgmtSourcenumber": "E-DWBE-P8SY-P6FC"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5027801825705597690",
+"docMgmtDocName": "HQJ-N1HQ-QECPJ-v1-SubmissionDownload.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-09T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-5027801825705597690",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQS-YDCH-BWC30"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4830074508536878515",
+"docMgmtDocName": "B1950_On-Site Inspection_12-13-2017.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2017-12-13T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-4830074508536878515",
+"docMgmtSourcetype": "On-Site Inspection (12/13/2017)",
+"docMgmtSourcenumber": "B195042769"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4481434710909361131",
+"docMgmtDocName": "B1950_Air Violation Notice_112426.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-14T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-4481434710909361131",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-T44K-V5E50"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4138090611684741891",
+"docMgmtDocName": "B1950_On-Site Inspection_05-15-2015.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2015-05-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4138090611684741891",
+"docMgmtSourcetype": "On-Site Inspection (05/15/2015)",
+"docMgmtSourcenumber": "B195029520"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3601783028681669959",
+"docMgmtDocName": "B1950_On-Site Inspection_05-15-2013.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2013-05-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3601783028681669959",
+"docMgmtSourcetype": "On-Site Inspection (05/15/2013)",
+"docMgmtSourcenumber": "B195021253"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3161837780977921296",
+"docMgmtDocName": "195-15C.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2023-10-16T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3161837780977921296",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "195-15C v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2695067638226289398",
+"docMgmtDocName": "B1950_Air Other Evaluation",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-12-09T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-2695067638226289398",
+"docMgmtSourcetype": "Air Other Evaluation (11/30/2025)",
+"docMgmtSourcenumber": "E-GN0Q-VE03-VZTR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2617034430048335060",
+"docMgmtDocName": "Violation Notice Response_Clinton River WRRF (B1950)HQJ-N1HQ-QECPJ_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-01-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-2617034430048335060",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQJ-N1HQ-QECPJ"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2449359730428444604",
+"docMgmtDocName": "Clinton River WRRF - Pontiac WWTP Test Report Package 2018-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-05T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-2449359730428444604",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQD-8BD7-ENA1J"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2438174317034964934",
+"docMgmtDocName": "Violation Notice Response_Clinton River WRRF (B1950)HQT-T44K-V5E50_v2.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-15T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-2438174317034964934",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-T44K-V5E50"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2342758339473999689",
+"docMgmtDocName": "2026-01-16 WRC Response to AQD-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-09T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-2342758339473999689",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQS-YDCH-BWC30"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2019441232998194240",
+"docMgmtDocName": "B1950_Full Compliance Evaluation_07-24-2015",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2015-07-24T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-2019441232998194240",
+"docMgmtSourcetype": "Full Compliance Evaluation (07/24/2015)",
+"docMgmtSourcenumber": "B195029521"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1865628817915515312",
+"docMgmtDocName": "Clinton River WRRF - Pontiac WWTP Test Report Package 2018.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-01-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-1865628817915515312",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQJ-N1HQ-QECPJ"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1768938087438769128",
+"docMgmtDocName": "Violation Notice Response_Clinton River WRRF (B1950)HQD-8BD7-ENA1J_v2.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-05T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-1768938087438769128",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQD-8BD7-ENA1J"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1393370959532678684",
+"docMgmtDocName": "B1950_On-Site Inspection_05-14-2008.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2008-05-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1393370959532678684",
+"docMgmtSourcetype": "On-Site Inspection (05/14/2008)",
+"docMgmtSourcenumber": "B195002406"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-837558101593366314",
+"docMgmtDocName": "195-15C.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-01-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-837558101593366314",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQJ-N1HQ-QECPJ"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/297047420680160076",
+"docMgmtDocName": "CRWRRF_Records_2022-2025.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-04-21T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "297047420680160076",
+"docMgmtSourcetype": "On-Site Inspection (03/25/2025)",
+"docMgmtSourcenumber": "E-4V7Z-G3RR-RCCM"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/451532807247022498",
+"docMgmtDocName": "Cert_SPSIB18.3NGP-021.pdf",
+"docMgmtDocDescr": "EPA Certification for EUENGINEGEN12",
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-11T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "451532807247022498",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "0MTY-4YEZ-DE6"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/858832359669349109",
+"docMgmtDocName": "2026-01-16 WRC Response to AQD.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-01-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "858832359669349109",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQJ-N1HQ-QECPJ"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1204579129043701213",
+"docMgmtDocName": "B1950_Air Enforcement Notice.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-08-11T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1204579129043701213",
+"docMgmtSourcetype": "Enforcement Notice",
+"docMgmtSourcenumber": "EN-000240"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1247670585973158460",
+"docMgmtDocName": "195-15C-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-09T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "1247670585973158460",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQS-YDCH-BWC30"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1635843475715205992",
+"docMgmtDocName": "B1950_On-Site Inspection_02-19-2021.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2021-02-19T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "1635843475715205992",
+"docMgmtSourcetype": "On-Site Inspection (02/19/2021)",
+"docMgmtSourcenumber": "B195057006"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2257881738089184106",
+"docMgmtDocName": "195-15A.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2017-06-07T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2257881738089184106",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "195-15A v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2263352226273020999",
+"docMgmtDocName": "B1950_On-Site Inspection_11-30-2022.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2022-11-30T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "2263352226273020999",
+"docMgmtSourcetype": "On-Site Inspection (11/30/2022)",
+"docMgmtSourcenumber": "B195065595"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2323356987493962342",
+"docMgmtDocName": "Pontiac WWTP 6-28-2022 Raw Data-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-05T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "2323356987493962342",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQD-8BD7-ENA1J"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2767530467182835547",
+"docMgmtDocName": "B1950_Full Compliance Evaluation_01-10-2018",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2018-01-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "2767530467182835547",
+"docMgmtSourcetype": "Full Compliance Evaluation (01/10/2018)",
+"docMgmtSourcenumber": "B195043012"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2875252797036431980",
+"docMgmtDocName": "Clinton River WRRF - Pontiac WWTP Test Report Package 2018-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-14T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "2875252797036431980",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-T44K-V5E50"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3727118478066006040",
+"docMgmtDocName": "Pontiac WWTP 6-28-2022 Raw Data-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-09T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "3727118478066006040",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQS-YDCH-BWC30"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3868914986615706286",
+"docMgmtDocName": "195-15C-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-05T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "3868914986615706286",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQD-8BD7-ENA1J"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4484131715049697524",
+"docMgmtDocName": "2026-12-15 WRC Response to AQD.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-15T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "4484131715049697524",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-T44K-V5E50"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4589787277384128848",
+"docMgmtDocName": "195-15B.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2021-10-22T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4589787277384128848",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "195-15B v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5073082751854782480",
+"docMgmtDocName": "B1950_On-Site Inspection_04-09-2025.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-04-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5073082751854782480",
+"docMgmtSourcetype": "On-Site Inspection (03/25/2025)",
+"docMgmtSourcenumber": "E-4V7Z-G3RR-RCCM"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5149297172786101387",
+"docMgmtDocName": "Pontiac WWTP 6-28-2022 Raw Data-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-14T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5149297172786101387",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-T44K-V5E50"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5153689573420944320",
+"docMgmtDocName": "B1950_Violation Notice Response_02-14-2018",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2018-02-14T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5153689573420944320",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24653403"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5378766466501838608",
+"docMgmtDocName": "Violation Notice Response_Clinton River WRRF (B1950)HQS-YDCH-BWC30_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-09T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5378766466501838608",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQS-YDCH-BWC30"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5687438798938940946",
+"docMgmtDocName": "2026-01-16 WRC Response to AQD-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-05T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5687438798938940946",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQD-8BD7-ENA1J"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6263140374777585540",
+"docMgmtDocName": "B1950_On-Site Inspection_02-05-2019.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2019-02-05T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "6263140374777585540",
+"docMgmtSourcetype": "On-Site Inspection (02/05/2019)",
+"docMgmtSourcenumber": "B195047721"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7250370209577787163",
+"docMgmtDocName": "Clinton River WRRF - Pontiac WWTP Test Report Package 2018-v1.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-09T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "7250370209577787163",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQS-YDCH-BWC30"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7831136694210522844",
+"docMgmtDocName": "195-15.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2026-04-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7831136694210522844",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "195-15 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7962304948378599442",
+"docMgmtDocName": "B1950_Test Report Summary_09-27-2018",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Testing Documents",
+"docMgmtDocRvcdCreatedDate": "2018-09-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7962304948378599442",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "0MTY-4YEZ-DE6"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8188754949827674190",
+"docMgmtDocName": "Pontiac WWTP 6-28-2022 Raw Data.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-01-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "8188754949827674190",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQJ-N1HQ-QECPJ"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8626884132804821780",
+"docMgmtDocName": "2026-12-15 WRC Response to AQD.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-14T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "8626884132804821780",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-T44K-V5E50"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8896023428820636782",
+"docMgmtDocName": "B1950_Air On-Site Inspection",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-17T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8896023428820636782",
+"docMgmtSourcetype": "On-Site Inspection (07/17/2026)",
+"docMgmtSourcenumber": "E-ZAB2-9EQM-X82F"
+}
+]
+},
+"-7700498260205963943": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8943021557807073603",
+"docMgmtDocName": "N1369_On-Site Inspection_03-17-2009.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2009-03-17T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8943021557807073603",
+"docMgmtSourcetype": "On-Site Inspection (03/17/2009)",
+"docMgmtSourcenumber": "N136905665"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8109879810082897150",
+"docMgmtDocName": "RPT.COC.S93946.01(01)_DUST_COMPLAINT_FIBER_BY-PRODUCT.PDF",
+"docMgmtDocDescr": "MERIT LABORATORIES, INC. Analytical Laboratory Report",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-19T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-8109879810082897150",
+"docMgmtSourcetype": "Air Complaint Investigation (11/05/2026)",
+"docMgmtSourcenumber": "E-XDJZ-3K1Z-7RFX"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6553866362868906626",
+"docMgmtDocName": "Loading 1.jpeg",
+"docMgmtDocDescr": "Loading sawdust in semi-truck trailer as seen from neighboring property",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2026-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6553866362868906626",
+"docMgmtSourcetype": "Air Complaint Investigation (04/15/2026)",
+"docMgmtSourcenumber": "E-Q5W8-MW5X-BMME"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6393106886712698004",
+"docMgmtDocName": "VN No. 1 \u2013 First Violation Notice.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-23T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6393106886712698004",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-020137"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4043375860015416732",
+"docMgmtDocName": "Red Truck.jpeg",
+"docMgmtDocDescr": "Complainant sample location. Red truck windshield",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2026-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4043375860015416732",
+"docMgmtSourcetype": "Air Complaint Investigation (04/15/2026)",
+"docMgmtSourcenumber": "E-Q5W8-MW5X-BMME"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3585514696371134691",
+"docMgmtDocName": "Loader pile.jpeg",
+"docMgmtDocDescr": "Sawdust piles inside storage warehouse. Front end loader seen. Facility sample location 1",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2026-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3585514696371134691",
+"docMgmtSourcetype": "Air Complaint Investigation (04/15/2026)",
+"docMgmtSourcenumber": "E-Q5W8-MW5X-BMME"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3497762490013099226",
+"docMgmtDocName": "Outside sawdust.jpeg",
+"docMgmtDocDescr": "Outside of storage warehouse",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2026-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3497762490013099226",
+"docMgmtSourcetype": "Air Complaint Investigation (04/15/2026)",
+"docMgmtSourcenumber": "E-Q5W8-MW5X-BMME"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3405844940765505330",
+"docMgmtDocName": "N1369_Violation Notice",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-05-04T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3405844940765505330",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019079"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3080075594990848961",
+"docMgmtDocName": "Attestation.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-06-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3080075594990848961",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQN-QQFF-A5XB2"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3053362322329000114",
+"docMgmtDocName": "Loading 2.jpeg",
+"docMgmtDocDescr": "Loading sawdust in semi-truck trailer as seen from neighboring property",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2026-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3053362322329000114",
+"docMgmtSourcetype": "Air Complaint Investigation (04/15/2026)",
+"docMgmtSourcenumber": "E-Q5W8-MW5X-BMME"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2392874003348217179",
+"docMgmtDocName": "RPT.COC.S86390.01(01)_FIBER_BY-PRODUCT_DUST_COMPLAINT.PDF",
+"docMgmtDocDescr": "Merit Laboratories, Inc. Analytical Laboratory Report",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-05-04T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-2392874003348217179",
+"docMgmtSourcetype": "Air Complaint Investigation (04/15/2026)",
+"docMgmtSourcenumber": "E-Q5W8-MW5X-BMME"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2294989604460812815",
+"docMgmtDocName": "WP Load Logs .pdf",
+"docMgmtDocDescr": "Loading/unloading log",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-07-22T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-2294989604460812815",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019079"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-828999924623589439",
+"docMgmtDocName": "Outside Spill Piles.jpeg",
+"docMgmtDocDescr": "Outside of storage warehouse, sawdust pile on the ground in location where semi-truck trailer was filled previously.",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2026-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-828999924623589439",
+"docMgmtSourcetype": "Air Complaint Investigation (04/15/2026)",
+"docMgmtSourcenumber": "E-Q5W8-MW5X-BMME"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-710562970692758169",
+"docMgmtDocName": "Update Response Letter - Signed.pdf",
+"docMgmtDocDescr": "Updated RVN",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-07-22T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-710562970692758169",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019079"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-428152310318102127",
+"docMgmtDocName": "Inside Piles 1.jpeg",
+"docMgmtDocDescr": "Sawdust piles inside storage warehouse. Facility sample location 2",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2026-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-428152310318102127",
+"docMgmtSourcetype": "Air Complaint Investigation (04/15/2026)",
+"docMgmtSourcenumber": "E-Q5W8-MW5X-BMME"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/961052432801992645",
+"docMgmtDocName": "WhitePigeon NOV Response.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-06-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "961052432801992645",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQN-QQFF-A5XB2"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1314595426018644754",
+"docMgmtDocName": "Re_ Extension Request \u2013 Response to Violation Notice VN-020137_ Fiber By-Product Corp_ (SRN N1369).msg",
+"docMgmtDocDescr": "Facility Environmental Manager, Cameron Beaver, requested extension for RVN. Extension granted for January 8, 2027 for response.",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-12-17T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "1314595426018644754",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-020137"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2117344911086114692",
+"docMgmtDocName": "Inside Piles 2.jpeg",
+"docMgmtDocDescr": "Sawdust piles inside storage warehouse.",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2026-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2117344911086114692",
+"docMgmtSourcetype": "Air Complaint Investigation (04/15/2026)",
+"docMgmtSourcenumber": "E-Q5W8-MW5X-BMME"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3301488013781367024",
+"docMgmtDocName": "RV Cap.jpeg",
+"docMgmtDocDescr": "Complainant sample location. Black RV cap",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2026-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3301488013781367024",
+"docMgmtSourcetype": "Air Complaint Investigation (04/15/2026)",
+"docMgmtSourcenumber": "E-Q5W8-MW5X-BMME"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4577010729691630551",
+"docMgmtDocName": "Violation Notice Response_Fiber By-Product Corp. (N1369)HQN-QQFF-A5XB2_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-06-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4577010729691630551",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQN-QQFF-A5XB2"
+}
+]
+},
+"-2963438069905652615": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7831173064535560688",
+"docMgmtDocName": "Violation Notice Response_JORDAN DEVELOPMENT COMPANY, L.L.C.- MILTON BRADLEY (N7817)HQT-HG4X-Q8NK3_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-04T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-7831173064535560688",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-HG4X-Q8NK3"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5775199712974632028",
+"docMgmtDocName": "N7817_Air Other Evaluation_07-15-2022.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2022-07-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-5775199712974632028",
+"docMgmtSourcetype": "Air Other Evaluation (07/15/2022)",
+"docMgmtSourcenumber": "N781763665"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4279129948923635233",
+"docMgmtDocName": "Records Request N7817 Milton Bradley due 6_15_26.eml",
+"docMgmtDocDescr": "6/10/26 H2S Sample (post treatment)",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-06-11T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4279129948923635233",
+"docMgmtSourcetype": "On-Site Inspection (05/01/2025)",
+"docMgmtSourcenumber": "E-VEDV-2JYS-G4MT"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2228753726691712789",
+"docMgmtDocName": "N7817_Email Body Jordan Development Company LLC.docx",
+"docMgmtDocDescr": "N7817_ Email Body for VN",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-2228753726691712789",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019999"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2199160145660112377",
+"docMgmtDocName": "N7817_On-Site Inspection_06-18-2009.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2009-06-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-2199160145660112377",
+"docMgmtSourcetype": "On-Site Inspection (06/18/2009)",
+"docMgmtSourcenumber": "N781706582"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1831488077059016015",
+"docMgmtDocName": "N7817_Air Other Evaluation_05-12-2009.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2009-05-12T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1831488077059016015",
+"docMgmtSourcetype": "Air Other Evaluation (05/12/2009)",
+"docMgmtSourcenumber": "N781706174"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1615457794420268701",
+"docMgmtDocName": "N7817_Full Compliance Evaluation_07-15-2022",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2022-07-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1615457794420268701",
+"docMgmtSourcetype": "Full Compliance Evaluation (07/15/2022)",
+"docMgmtSourcenumber": "N781763666"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1300975669920158257",
+"docMgmtDocName": "Addendum Records also due 8_7_26; N7817 Milton Bradley.eml",
+"docMgmtDocDescr": "emissions and usage records; Response to AQD Records Request for FY26 FCE",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-07-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1300975669920158257",
+"docMgmtSourcetype": "On-Site Inspection (05/01/2025)",
+"docMgmtSourcenumber": "E-VEDV-2JYS-G4MT"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-903004857764900962",
+"docMgmtDocName": "N7817_ Violation Notice 11-16-26",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-10-19T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-903004857764900962",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019999"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-345978303128648662",
+"docMgmtDocName": "Cat 3516 Comp Performance Data.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-04T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-345978303128648662",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-HG4X-Q8NK3"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-101746174199472586",
+"docMgmtDocName": "N7817_Full Compliance Evaluation_02-24-2017",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2017-02-24T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-101746174199472586",
+"docMgmtSourcetype": "Full Compliance Evaluation (02/24/2017)",
+"docMgmtSourcenumber": "N781738803"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/473993252144430892",
+"docMgmtDocName": "MiEnviro Portal - Violation Notice - VN-019999.msg",
+"docMgmtDocDescr": "Emailed Kimberly Weber VN",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "473993252144430892",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019999"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1497494609451783741",
+"docMgmtDocName": "193-07.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2007-06-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1497494609451783741",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "193-07 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2893550584303879354",
+"docMgmtDocName": "N7817_On-Site Inspection_02-16-2017.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2017-02-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "2893550584303879354",
+"docMgmtSourcetype": "On-Site Inspection (02/16/2017)",
+"docMgmtSourcenumber": "N781738785"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4389231753128415604",
+"docMgmtDocName": "N7817_On-Site Inspection_06-18-2013.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2013-06-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4389231753128415604",
+"docMgmtSourcetype": "On-Site Inspection (06/18/2013)",
+"docMgmtSourcenumber": "N781721983"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4706573087958363897",
+"docMgmtDocName": "N7817_On-Site Inspection_06-02-2011.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2011-06-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4706573087958363897",
+"docMgmtSourcetype": "On-Site Inspection (06/02/2011)",
+"docMgmtSourcenumber": "N781714272"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5150151017784169404",
+"docMgmtDocName": "JDC_N7817 Violation Notice Response_12-4-26.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-04T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5150151017784169404",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-HG4X-Q8NK3"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7752097997699485323",
+"docMgmtDocName": "N7817_On-Site Inspection_04-28-2022.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2022-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7752097997699485323",
+"docMgmtSourcetype": "On-Site Inspection (04/28/2022)",
+"docMgmtSourcenumber": "N781762760"
+}
+]
+},
+"-2866667620910885291": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-9101609833536186800",
+"docMgmtDocName": "Cold Climate Kit and Air Dryer Quotes (1).pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-9101609833536186800",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-QHAT-J0QJG"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7116252017169339181",
+"docMgmtDocName": "Notice Response 2026.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-7116252017169339181",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-QHAT-J0QJG"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6019523627808659691",
+"docMgmtDocName": "4353 US-10_Email Body Morgan Composting.docx",
+"docMgmtDocDescr": "4353 US-10_Email Body for VN",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6019523627808659691",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019981"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3997679666932253330",
+"docMgmtDocName": "IMG_0048.JPG",
+"docMgmtDocDescr": "Photo of fugitive dust exiting the building.",
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2026-06-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3997679666932253330",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "RAYN-DQHJ-QRR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3858501389286631690",
+"docMgmtDocName": "20260713_082550.JPG",
+"docMgmtDocDescr": "Image in response to uncontrolled particulate emissions, demonstrating that the plant is attempting to control fugitive emissions and particulate.",
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2026-07-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3858501389286631690",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "RAYN-DQHJ-QRR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-114543242941499931",
+"docMgmtDocName": "AM Industrial Quote #129722 (1).pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-114543242941499931",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-QHAT-J0QJG"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/41844768254737802",
+"docMgmtDocName": "Violation Notice Response_Morgan Composting - Dairy Doo - Marion Organic Fertilizer Plant (P1711)HQT-QHAT-J0QJG_v2.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-21T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "41844768254737802",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-QHAT-J0QJG"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/318125582226571079",
+"docMgmtDocName": "4353 US-10 _Violation Notice 11-16-26",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-10-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "318125582226571079",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019981"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/837968552490181817",
+"docMgmtDocName": "RAYN-DQHJ-QRR - Follow up to Violation Notice for Marion Fertilizer Plant.msg",
+"docMgmtDocDescr": "Reminder and a request for a response to the Violation.",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-12-09T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "837968552490181817",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019981"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1041023252825853006",
+"docMgmtDocName": "Violation Notice Response_Morgan Composting - Dairy Doo - Marion Organic Fertilizer Plant (P1711)HQT-QHAT-J0QJG_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "1041023252825853006",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-QHAT-J0QJG"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3800242167831854272",
+"docMgmtDocName": "Morgan Composting - Dairy Doo - Letter.msg",
+"docMgmtDocDescr": "Response to Rule 278a Request Letter.",
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3800242167831854272",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "RAYN-DQHJ-QRR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6579087925271892958",
+"docMgmtDocName": "Re_ RAYN-DQHJ-QRR - Follow up to Violation Notice for Marion Fertilizer Plant.msg",
+"docMgmtDocDescr": "Follow up email - Response from Company",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-12-14T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "6579087925271892958",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019981"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6764100486883787747",
+"docMgmtDocName": "Dust Collection Project Installation Quote (1).pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-16T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "6764100486883787747",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-QHAT-J0QJG"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadfile/6848057994247462998",
+"docMgmtDocName": "20260713_191206.MOV",
+"docMgmtDocDescr": "Video showing fugitive emissions coming from process.",
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2026-07-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "6848057994247462998",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "RAYN-DQHJ-QRR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7249758791048142696",
+"docMgmtDocName": "Notice Response 2026.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-21T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "7249758791048142696",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-QHAT-J0QJG"
+}
+]
+},
+"-1403391219832170204": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-9172509851160232163",
+"docMgmtDocName": "U422100057_Violation Notice_12-08-2021",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2021-12-08T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-9172509851160232163",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24813167"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8052374514962897524",
+"docMgmtDocName": "P1607_Stipulated Penalty.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-10-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8052374514962897524",
+"docMgmtSourcetype": "STIP Demand",
+"docMgmtSourcenumber": null
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7678272722210188731",
+"docMgmtDocName": "U422100057_Air Other Evaluation_06-08-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-06-08T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7678272722210188731",
+"docMgmtSourcetype": "Air Other Evaluation (06/08/2023)",
+"docMgmtSourcenumber": "U42210005768183"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7326521167631319525",
+"docMgmtDocName": "egle summary 9-24-26.docx",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-10-05T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7326521167631319525",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQS-30Z2-TQXTE"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7027945317065797662",
+"docMgmtDocName": "P1607_Air Violation Notice_10052026.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-09-25T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7027945317065797662",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-019901"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6843002613743171366",
+"docMgmtDocName": "2025-05-20  Neuvokas Odor Mitigation Plan Update.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-21T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6843002613743171366",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "KMVA-WW23-TMW"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6826232159615506166",
+"docMgmtDocName": "U422100057_Neuvokas Updated Final Report from Byers (01.08.25).pdf",
+"docMgmtDocDescr": "Byers Scientific updated report",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-01-28T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6826232159615506166",
+"docMgmtSourcetype": "Administrative Consent Order",
+"docMgmtSourcenumber": "2024-11"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6654236688430776150",
+"docMgmtDocName": "P1607_Stipulated Fine.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-20T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6654236688430776150",
+"docMgmtSourcetype": "STIP Demand",
+"docMgmtSourcenumber": null
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6576058102488054668",
+"docMgmtDocName": "U422100057_Violation Notice_08-10-2021",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2021-08-10T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6576058102488054668",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24795275"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6283586924214426552",
+"docMgmtDocName": "U422100057_Violation Notice_10-08-2024",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-10-08T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6283586924214426552",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24913984"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6103402069717735554",
+"docMgmtDocName": "Violation Notice Response_Neuvokas Corporation (P1607)HQS-30Z2-TQXTE_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-10-05T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6103402069717735554",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQS-30Z2-TQXTE"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6085849142025776635",
+"docMgmtDocName": "U422100057_Violation Notice Response_07-14-2023",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-07-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6085849142025776635",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24866347"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5153504393027754035",
+"docMgmtDocName": "U422100057_Administrative Consent Order_07-18-2024",
+"docMgmtDocDescr": "Administrative Consent Order",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-07-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-5153504393027754035",
+"docMgmtSourcetype": "Administrative Consent Order",
+"docMgmtSourcenumber": "2024-11"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4399902448860597900",
+"docMgmtDocName": "P1607_Late payment letter.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-04-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4399902448860597900",
+"docMgmtSourcetype": "STIP Demand",
+"docMgmtSourcenumber": null
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4364013424018832325",
+"docMgmtDocName": "U422100057_2024-01-06 Neuvokas Odor Mitigation Plan.pdf",
+"docMgmtDocDescr": "Nuisance Minimization Plan for Odors - updated Jan 2025",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-01-28T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-4364013424018832325",
+"docMgmtSourcetype": "Administrative Consent Order",
+"docMgmtSourcenumber": "2024-11"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1000938264541426831",
+"docMgmtDocName": "U422100057_Air Other Evaluation_05-12-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-05-12T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1000938264541426831",
+"docMgmtSourcetype": "Air Other Evaluation (05/12/2023)",
+"docMgmtSourcenumber": "U42210005768180"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-139470768601115599",
+"docMgmtDocName": "U422100057_Enforcement Notice_07-25-2023",
+"docMgmtDocDescr": "Enforcement Notice",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-07-25T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-139470768601115599",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "KMVA-WW23-TMW"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1077457888009765676",
+"docMgmtDocName": "Neuvokas_Air Violation Notice 100125.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1077457888009765676",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-018171"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1624503597463824596",
+"docMgmtDocName": "U422100057_Violation Notice Response_01-04-2022",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2022-01-04T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "1624503597463824596",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24813167"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1701321986761295558",
+"docMgmtDocName": "U422100057_Stipulation_10-09-2024",
+"docMgmtDocDescr": "Stipulation",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-10-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1701321986761295558",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "KMVA-WW23-TMW"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1718408202315370157",
+"docMgmtDocName": "U422100057_Air Other Evaluation_05-22-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-05-22T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1718408202315370157",
+"docMgmtSourcetype": "Air Other Evaluation (05/22/2023)",
+"docMgmtSourcenumber": "U42210005768186"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2276429025087546870",
+"docMgmtDocName": "U422100057_Air Other Evaluation_06-06-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-06-06T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2276429025087546870",
+"docMgmtSourcetype": "Air Other Evaluation (06/06/2023)",
+"docMgmtSourcenumber": "U42210005768185"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2738715658582490710",
+"docMgmtDocName": "U422100057_Violation Notice_06-29-2023",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-06-29T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2738715658582490710",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24866347"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3954764051881681853",
+"docMgmtDocName": "U422100057_Violation Notice Response_11-08-2023",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-11-08T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "3954764051881681853",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24866347"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4689539931199096719",
+"docMgmtDocName": "U422100057_Violation Notice_10-20-2023",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-10-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4689539931199096719",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24878570"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4912831735368194294",
+"docMgmtDocName": "U422100057_Violation Notice Response_08-27-2021",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2021-08-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4912831735368194294",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24795275"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5544105032203842967",
+"docMgmtDocName": "U422100057_On-Site Inspection_01-11-2021.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2021-01-11T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5544105032203842967",
+"docMgmtSourcetype": "On-Site Inspection (01/11/2021)",
+"docMgmtSourcenumber": "U42210005756755"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7116174156252655807",
+"docMgmtDocName": "U422100057_Site Review_05-05-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-05-05T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7116174156252655807",
+"docMgmtSourcetype": "Site Review (05/05/2023)",
+"docMgmtSourcenumber": "U42210005767335"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7766470124106995222",
+"docMgmtDocName": "U422100057_Air Other Evaluation_03-28-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-03-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7766470124106995222",
+"docMgmtSourcetype": "Air Other Evaluation (03/28/2023)",
+"docMgmtSourcenumber": "U42210005767079"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7941151146266945723",
+"docMgmtDocName": "U422100057_Air Other Evaluation_04-26-2023.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2023-04-26T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7941151146266945723",
+"docMgmtSourcetype": "Air Other Evaluation (04/26/2023)",
+"docMgmtSourcenumber": "U42210005768181"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8271222565330589014",
+"docMgmtDocName": "U422100057_Action Plan following Byers Study 2024-12-16.pdf",
+"docMgmtDocDescr": "Compliance action plan",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-01-28T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "8271222565330589014",
+"docMgmtSourcetype": "Administrative Consent Order",
+"docMgmtSourcenumber": "2024-11"
+}
+]
+},
+"4049114184661047500": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-9176870906502087484",
+"docMgmtDocName": "IMG_0354.jpeg",
+"docMgmtDocDescr": "Picture of boiler",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-9176870906502087484",
+"docMgmtSourcetype": "On-Site Inspection (10/17/2025)",
+"docMgmtSourcenumber": "E-FZM1-9FJY-JW4W"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8607955058350808507",
+"docMgmtDocName": "Violation Notice Response_Ottawa Forest Products, Inc. (N0911)HQT-WDSM-M3EP6_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-17T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-8607955058350808507",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-WDSM-M3EP6"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7577765877918309380",
+"docMgmtDocName": "1000005178.jpg",
+"docMgmtDocDescr": "Boiler plate. showing output in BTU/hour and potential installation date.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-7577765877918309380",
+"docMgmtSourcetype": "On-Site Inspection (10/17/2025)",
+"docMgmtSourcenumber": "E-FZM1-9FJY-JW4W"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6897602721138118046",
+"docMgmtDocName": "N0911_Air Violation Notice_120125.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-25T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6897602721138118046",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-018442"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-521118268783110066",
+"docMgmtDocName": "FW Ottawa Forest Products - EGLE Air Quality Division - Records Request.msg",
+"docMgmtDocDescr": "1st VN response, as well as AQD staff and Ottawa Forest Products staff correspondence regarding the unpermitted boiler.",
+"docMgmtCategory": "Misc. Submittal Docs",
+"docMgmtDocRvcdCreatedDate": "2026-01-29T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-521118268783110066",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": null
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/218058562524970668",
+"docMgmtDocName": "N0911_Air On-Site Inspection.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-03T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "218058562524970668",
+"docMgmtSourcetype": "On-Site Inspection (10/17/2025)",
+"docMgmtSourcenumber": "E-FZM1-9FJY-JW4W"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/578777281176366820",
+"docMgmtDocName": "IMG_0355.jpeg",
+"docMgmtDocDescr": "Picture of boiler photohelic pressure gauge",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "578777281176366820",
+"docMgmtSourcetype": "On-Site Inspection (10/17/2025)",
+"docMgmtSourcenumber": "E-FZM1-9FJY-JW4W"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/854533717871292488",
+"docMgmtDocName": "N0911_Third Violation Notice 110926.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-10-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "854533717871292488",
+"docMgmtSourcetype": "Second Violation Notice",
+"docMgmtSourcenumber": "SVN-02070"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1286158055747298943",
+"docMgmtDocName": "IMG_0362.jpeg",
+"docMgmtDocDescr": "Picture of smaller cyclone",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "1286158055747298943",
+"docMgmtSourcetype": "On-Site Inspection (10/17/2025)",
+"docMgmtSourcenumber": "E-FZM1-9FJY-JW4W"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2258655997346453359",
+"docMgmtDocName": "IMG_0367.jpeg",
+"docMgmtDocDescr": "Picture of larger cyclone",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "2258655997346453359",
+"docMgmtSourcetype": "On-Site Inspection (10/17/2025)",
+"docMgmtSourcenumber": "E-FZM1-9FJY-JW4W"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2984355667068505842",
+"docMgmtDocName": "IMG_0363.jpeg",
+"docMgmtDocDescr": "Picture of smaller wood-fired boiler",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "2984355667068505842",
+"docMgmtSourcetype": "On-Site Inspection (10/17/2025)",
+"docMgmtSourcenumber": "E-FZM1-9FJY-JW4W"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4150525962322745441",
+"docMgmtDocName": "N0911_On-Site Inspection_07-09-2015.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2015-07-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4150525962322745441",
+"docMgmtSourcetype": "On-Site Inspection (07/09/2015)",
+"docMgmtSourcenumber": "N091130266"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4618885843529892215",
+"docMgmtDocName": "IMG_0368.jpeg",
+"docMgmtDocDescr": "Picture of enclosed trailer for sawdust fines",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-10T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "4618885843529892215",
+"docMgmtSourcetype": "On-Site Inspection (10/17/2025)",
+"docMgmtSourcenumber": "E-FZM1-9FJY-JW4W"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6668636285710934301",
+"docMgmtDocName": "N0911 Rule 278a Letter.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2025-12-01T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "6668636285710934301",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "S829-B86M-3KJ"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6887014688326387946",
+"docMgmtDocName": "N0911_Second Violation Notice 013026.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-01-28T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "6887014688326387946",
+"docMgmtSourcetype": "Second Violation Notice",
+"docMgmtSourcenumber": "SVN-01889"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7815416838202009560",
+"docMgmtDocName": "bolier permit.docx",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-17T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "7815416838202009560",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-WDSM-M3EP6"
+}
+]
+},
+"-4494765596695222659": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8924318719739944583",
+"docMgmtDocName": "N8081_Fallout Lab Analysis Results_08-27-2025.PDF",
+"docMgmtDocDescr": "Fallout Sample Analysis Results from samples during 8-18-2025 complaint investigation.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8924318719739944583",
+"docMgmtSourcetype": "Air Complaint Investigation (08/18/2025)",
+"docMgmtSourcenumber": "E-3D6T-JXFT-PCZK"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadfile/-8724422203945196973",
+"docMgmtDocName": "N8081 ReConserve Complaint Investigation Photos 3-13-25.zip",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-03-31T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8724422203945196973",
+"docMgmtSourcetype": "Air Complaint Investigation (03/13/2025)",
+"docMgmtSourcenumber": "E-1070-D2CH-6CQC"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8668547071394412385",
+"docMgmtDocName": "2024.2.20 FUG DUST PLAN_commentsRB2-6-24_revisionsRC2-13-24.docx",
+"docMgmtDocDescr": "Fugitive Dust Plan for ReConserve Facility",
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2024-02-20T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-8668547071394412385",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "5S44-V0XK-412"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8383108230419469982",
+"docMgmtDocName": "ReConserve of Michigan Inc Response to 11 12 2024 EGLE VN.pptx",
+"docMgmtDocDescr": "ReConserve response to 11-12-24 Violation Notice.",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-12-02T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-8383108230419469982",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24918357"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8197360428565839564",
+"docMgmtDocName": "24 12 02 RK TEMPLATE DAILY Revision to add filter box exhaust damper closed during operation.docx",
+"docMgmtDocDescr": "Word document showing changes to the daily employee inspection record. Changes are shown in blue writing.",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-12-02T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-8197360428565839564",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24918357"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7608782255947464378",
+"docMgmtDocName": "23-12-28 ReConserve of Michigan Inc Fugitive Emission Improvement Plan.pptx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-12-28T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-7608782255947464378",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24881343"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7574395917056565691",
+"docMgmtDocName": "N8081_Blue GMC Serria Close Up Hood Complaint_08-18-2025.jpg",
+"docMgmtDocDescr": "Photos taken from complaint investigation conducted 08-18-2025.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7574395917056565691",
+"docMgmtSourcetype": "Air Complaint Investigation (08/18/2025)",
+"docMgmtSourcenumber": "E-3D6T-JXFT-PCZK"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7054724722830061108",
+"docMgmtDocName": "Violation Notice Response_ReConserve of Michigan, Inc. (N8081)HQG-CWXK-TEQNS_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2025-10-16T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7054724722830061108",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQG-CWXK-TEQNS"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6615492777711902572",
+"docMgmtDocName": "184-08A.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2014-12-17T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6615492777711902572",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "184-08A v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6375542840872278441",
+"docMgmtDocName": "IMG_0184.jpg",
+"docMgmtDocDescr": "Complaint Investigation Photo",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6375542840872278441",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017410"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6271011242623387158",
+"docMgmtDocName": "N8081_Administrative Consent Order_07-02-2024",
+"docMgmtDocDescr": "Administrative Consent Order",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-07-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6271011242623387158",
+"docMgmtSourcetype": "Administrative Consent Order",
+"docMgmtSourcenumber": "2024-09"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6031608097456119865",
+"docMgmtDocName": "IMG_0186.jpg",
+"docMgmtDocDescr": "Complaint Investigation Photo",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6031608097456119865",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017410"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5889577497630215104",
+"docMgmtDocName": "N8081_Violation Notice_06-15-2016",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2016-06-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-5889577497630215104",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24585990"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5238589591849822002",
+"docMgmtDocName": "N8081 ReConserve of Michigan, Inc. VN Letter 5-20-25.docx",
+"docMgmtDocDescr": "N8081 Violation Notice",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-5238589591849822002",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017410"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5103395370398518552",
+"docMgmtDocName": "N8081_Violation Notice_12-01-2016",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2016-12-01T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-5103395370398518552",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24609581"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4948959523944359242",
+"docMgmtDocName": "N8081_Violation Notice_08-16-2024",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-08-16T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4948959523944359242",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24902775"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4710581946637000249",
+"docMgmtDocName": "N8081_Violation Notice_07-17-2019",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2019-07-17T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4710581946637000249",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24717130"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4441662672386709750",
+"docMgmtDocName": "N8081 ReConserve of Michigan, Inc VN Letter 09-19-2025.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4441662672386709750",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-018085"
+},
+{
+"docMgmtDocurl": null,
+"docMgmtDocName": "N8081 ReConserve Odor Complaint 11-6-25.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-18T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-4331205151644900014",
+"docMgmtSourcetype": "Air Complaint Investigation (11/06/2025)",
+"docMgmtSourcenumber": "E-5P7K-PBXY-T0NR"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4130669124367928445",
+"docMgmtDocName": "N8081_Full Compliance Evaluation_06-16-2016",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2016-06-16T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4130669124367928445",
+"docMgmtSourcetype": "Full Compliance Evaluation (06/15/2016)",
+"docMgmtSourcenumber": "N808134986"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3475600901401902782",
+"docMgmtDocName": "N8081_Violation Notice_12-05-2023",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-12-05T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-3475600901401902782",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24881343"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2484260172306467594",
+"docMgmtDocName": "N8081 ReConserve of Michigan, Inc. VN Letter 9-11-26.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-10-21T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-2484260172306467594",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-020007"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2152499373427277673",
+"docMgmtDocName": "IMG_0183.jpg",
+"docMgmtDocDescr": "Complaint Investigation Photo",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-2152499373427277673",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017410"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2104820959541916828",
+"docMgmtDocName": "56f9b33a-1136-4c0d-bb9e-78c3c4bd2874.jpg",
+"docMgmtDocDescr": "Photo of Grey Honda observed during the investigation.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-09-11T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-2104820959541916828",
+"docMgmtSourcetype": "Air Complaint Investigation (09/11/2026)",
+"docMgmtSourcenumber": "E-H31H-G8FX-CWMZ"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1991673212422940331",
+"docMgmtDocName": "N8081 ReConserve of Michigan, Inc. VN Letter 3-27-25.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-03-25T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1991673212422940331",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017187"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1983467150284052542",
+"docMgmtDocName": "Invoice-11293753 Reconserve of Michigan, Inc..pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-01-07T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-1983467150284052542",
+"docMgmtSourcetype": "STIP Demand",
+"docMgmtSourcenumber": null
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1964112838383856297",
+"docMgmtDocName": "N8081 ReConserve Complaint Investigation 9-17-25.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-25T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1964112838383856297",
+"docMgmtSourcetype": "Air Complaint Investigation (09/17/2025)",
+"docMgmtSourcenumber": "E-CP67-V2W7-J506"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1819299186665550761",
+"docMgmtDocName": "77e256f9-38ff-477d-8a21-f002b9b8d362.jpg",
+"docMgmtDocDescr": "Photo from ReConserve facility that shows staff repairing conveyor.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-09-11T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1819299186665550761",
+"docMgmtSourcetype": "Air Complaint Investigation (09/11/2026)",
+"docMgmtSourcenumber": "E-H31H-G8FX-CWMZ"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1695901911727954947",
+"docMgmtDocName": "N8081 ReConserve of Michigan, Inc. VN Letter 9-26-25.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-25T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1695901911727954947",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-018144"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1174974397947633546",
+"docMgmtDocName": "4ad2e052-04ec-4b65-8a01-6dccfcc4914c.jpg",
+"docMgmtDocDescr": "Photo of Grey Honda observed during the investigation.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-09-11T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1174974397947633546",
+"docMgmtSourcetype": "Air Complaint Investigation (09/11/2026)",
+"docMgmtSourcenumber": "E-H31H-G8FX-CWMZ"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-687620841495532339",
+"docMgmtDocName": "ReConserve of Michigan Inc Response to 11 09 2026 EGLE VN.pptx",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-25T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-687620841495532339",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-1P4Q-DW5E0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-548140849314352033",
+"docMgmtDocName": "Violation Notice Response_ReConserve of Michigan, Inc. (N8081)HQV-51RM-3WTCB_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-28T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-548140849314352033",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQV-51RM-3WTCB"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-81507453123441443",
+"docMgmtDocName": "ReConserve of Michigan Inc Response to 8 16 2024 EGLE VN.pptx",
+"docMgmtDocDescr": "ReConserve response to 8-16-24 Violation Notice.",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-09-06T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-81507453123441443",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24902775"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/401141959191011309",
+"docMgmtDocName": "N8081_On-Site Inspection_05-18-2016.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2016-05-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "401141959191011309",
+"docMgmtSourcetype": "On-Site Inspection (05/18/2016)",
+"docMgmtSourcenumber": "N808134598"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/681504381001378227",
+"docMgmtDocName": "N8081_Test Observation_07-28-2016.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2016-07-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "681504381001378227",
+"docMgmtSourcetype": "Test Observation (07/28/2016)",
+"docMgmtSourcenumber": "N808135767"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/750057170065681403",
+"docMgmtDocName": "N8081_Violation Notice_10-04-2023",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-10-04T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "750057170065681403",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24876656"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/762030094993927133",
+"docMgmtDocName": "184-08B.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2017-03-17T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "762030094993927133",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "184-08B v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/865245865436504648",
+"docMgmtDocName": "N8081_Stipulated Fine.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-07T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "865245865436504648",
+"docMgmtSourcetype": "STIP Demand",
+"docMgmtSourcenumber": null
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/938190169041648551",
+"docMgmtDocName": "Violation Notice Response_ReConserve of Michigan, Inc. (N8081)HQT-1P4Q-DW5E0_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-25T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "938190169041648551",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-1P4Q-DW5E0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/972681745319855698",
+"docMgmtDocName": "N8081_Violation Notice_05-12-2023",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-05-12T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "972681745319855698",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24862489"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1436141134382875931",
+"docMgmtDocName": "N8081 Inspection Report 11-26-24.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-03-31T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1436141134382875931",
+"docMgmtSourcetype": "On-Site Inspection (11/26/2024)",
+"docMgmtSourcenumber": "E-HWA0-V4T7-EYYY"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2025251442428468233",
+"docMgmtDocName": "N8081_Violation Notice Response_07-12-2016",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2016-07-12T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2025251442428468233",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24585990"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2181125997375846231",
+"docMgmtDocName": "N8081 ReConserve Complaint Investigation 10-29-25.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-11-14T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "2181125997375846231",
+"docMgmtSourcetype": "Air Complaint Investigation (10/29/2025)",
+"docMgmtSourcenumber": "E-GXTZ-WAF7-C8D7"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2354967130484085321",
+"docMgmtDocName": "N8081_Violation Notice_05-09-2022",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2022-05-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2354967130484085321",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24822090"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2506971893562496383",
+"docMgmtDocName": "N8081_Blue GMC Serria Winshield 2 Complaint_08-18-2025.jpg",
+"docMgmtDocDescr": "Photos taken from complaint investigation conducted 08-18-2025.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2506971893562496383",
+"docMgmtSourcetype": "Air Complaint Investigation (08/18/2025)",
+"docMgmtSourcenumber": "E-3D6T-JXFT-PCZK"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2546369362145821274",
+"docMgmtDocName": "N8081_Enforcement Notice_01-04-2024",
+"docMgmtDocDescr": "Enforcement Notice",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-01-04T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "2546369362145821274",
+"docMgmtSourcetype": "Administrative Consent Order",
+"docMgmtSourcenumber": "2024-09"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3050224049192080212",
+"docMgmtDocName": "N8081_Violation Notice Response_12-27-2016",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2016-12-27T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "3050224049192080212",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24609581"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3163840933140988577",
+"docMgmtDocName": "N8081_Blue GMC Serria Front Complaint_08-18-2025.jpg",
+"docMgmtDocDescr": "Photos taken from complaint investigation conducted 08-18-2025.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3163840933140988577",
+"docMgmtSourcetype": "Air Complaint Investigation (08/18/2025)",
+"docMgmtSourcenumber": "E-3D6T-JXFT-PCZK"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3207689325395463829",
+"docMgmtDocName": "N8081_Stipulation_12-06-2024",
+"docMgmtDocDescr": "Stipulation",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-12-06T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "3207689325395463829",
+"docMgmtSourcetype": "STIP Demand",
+"docMgmtSourcenumber": ""
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3831630605901070423",
+"docMgmtDocName": "N8081_Violation Notice Response_05-26-2022",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2022-05-26T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3831630605901070423",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24609581"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3905459620225110480",
+"docMgmtDocName": "2023-10-24 ReConserve response to VN.pptx",
+"docMgmtDocDescr": "Response to VNs on 10-4-23.",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2023-10-24T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3905459620225110480",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24876656"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4667360245570010899",
+"docMgmtDocName": "N8081_Stipulated Fines.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-04-07T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "4667360245570010899",
+"docMgmtSourcetype": "STIP Demand",
+"docMgmtSourcenumber": null
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4936731763163356338",
+"docMgmtDocName": "N8081_Violation Notice_11-26-2024",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-11-26T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "4936731763163356338",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24919349"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5105500453890805995",
+"docMgmtDocName": "2024.2.20 TEMPLATE DAILY Revision_commentsRB2-6-24_RC2-16-24.docx",
+"docMgmtDocDescr": "Daily record keeping required inspections document",
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2024-02-20T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5105500453890805995",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "5S44-V0XK-412"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5257671257827760455",
+"docMgmtDocName": "ReConserve of Michigan Inc Response to 11 26 2024 EGLE VN.pptx",
+"docMgmtDocDescr": "ReConserve VN Response for 11/26/24 VN",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-12-18T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5257671257827760455",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24919349"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5327683962821445029",
+"docMgmtDocName": "VN No. 1 \u2013 First Violation Notice.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-07-25T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5327683962821445029",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017792"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5424898246935035886",
+"docMgmtDocName": "2024.2.20 MALFUNCTION ABATEMENT PLANcomments_RB2-6-24_RC2-13-24 (002).docx",
+"docMgmtDocDescr": "Malfunction Abatement Plan for ReConserve Facility",
+"docMgmtCategory": "Air Site Documents",
+"docMgmtDocRvcdCreatedDate": "2024-02-20T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5424898246935035886",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "5S44-V0XK-412"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5769456416887923730",
+"docMgmtDocName": "N8081_Violation Notice_11-12-2024",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2024-11-12T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5769456416887923730",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24918357"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5781294848944434788",
+"docMgmtDocName": "N8081_Violation Notice_06-01-2016",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2016-06-01T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5781294848944434788",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24585990"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5870175506510037610",
+"docMgmtDocName": "N8081_Violation Notice_06-27-2022",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2022-06-27T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5870175506510037610",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24609581"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5890986026106743700",
+"docMgmtDocName": "N8081_Enforcement Notice.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "5890986026106743700",
+"docMgmtSourcetype": "Enforcement Notice",
+"docMgmtSourcenumber": "EN-000248"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6075934941215216901",
+"docMgmtDocName": "N8081_Violation Notice_08-04-2022",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2022-08-04T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "6075934941215216901",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24826991"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6092507806510849419",
+"docMgmtDocName": "IMG_0187.jpg",
+"docMgmtDocDescr": "Complaint Investigation Photo",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "6092507806510849419",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017410"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6110661181086792887",
+"docMgmtDocName": "N8081_On-Site Inspection_12-12-2019.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2019-12-12T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "6110661181086792887",
+"docMgmtSourcetype": "On-Site Inspection (12/12/2019)",
+"docMgmtSourcenumber": "N808151721"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6588276193949646054",
+"docMgmtDocName": "N8081 ReConserve Complaint Investigation 5-13-25.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "6588276193949646054",
+"docMgmtSourcetype": "Air Complaint Investigation (05/13/2025)",
+"docMgmtSourcenumber": "E-B8X2-JRKK-0ZSA"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7143881454254447045",
+"docMgmtDocName": "184-08.doc",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2008-09-05T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7143881454254447045",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "184-08 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7247021086013793003",
+"docMgmtDocName": "N8081 ReConserve of Michigan, Inc. VN Letter 9-24-26.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-18T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "7247021086013793003",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-020118"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7410658274929293319",
+"docMgmtDocName": "IMG_0185.jpg",
+"docMgmtDocDescr": "Complaint Investigation Photo",
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-05-13T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7410658274929293319",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017410"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7483019131969684677",
+"docMgmtDocName": "N8081_Test Report Summary_07-28-2016",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Testing Documents",
+"docMgmtDocRvcdCreatedDate": "2016-07-28T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7483019131969684677",
+"docMgmtSourcetype": "Site",
+"docMgmtSourcenumber": "5S44-V0XK-412"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7605896727541510332",
+"docMgmtDocName": "N8081 ReConserve of Michigan, Inc. VN Letter 3-27-25_COPY.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-03-25T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7605896727541510332",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017903"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7840225737735517600",
+"docMgmtDocName": "N8081_Stipulated Fine.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-01-07T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "7840225737735517600",
+"docMgmtSourcetype": "STIP Demand",
+"docMgmtSourcenumber": null
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8300229951749715637",
+"docMgmtDocName": "ReConserve of Michigan Inc EGLE Violation Notice 09-29-2025 Response.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2025-10-16T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8300229951749715637",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQG-CWXK-TEQNS"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8529995162333409981",
+"docMgmtDocName": "2026-12-28 Letter to J. Edgerton.docx",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-28T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "8529995162333409981",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQV-51RM-3WTCB"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8963050173703270563",
+"docMgmtDocName": "N8081_Blue GMC Serria Winshield Complaint_08-18-2025.jpg",
+"docMgmtDocDescr": "Photos taken from complaint investigation conducted 08-18-2025.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-09T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8963050173703270563",
+"docMgmtSourcetype": "Air Complaint Investigation (08/18/2025)",
+"docMgmtSourcenumber": "E-3D6T-JXFT-PCZK"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/9037041162387867878",
+"docMgmtDocName": "N8081_Violation Notice Response_08-15-2019",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2019-08-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "9037041162387867878",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "24609581"
+}
+]
+},
+"9148679584098059567": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8754161129894842975",
+"docMgmtDocName": "Car in Garage Alleged to have Debris.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8754161129894842975",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7545995712278317592",
+"docMgmtDocName": "193-15A.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2019-03-26T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7545995712278317592",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "193-15A v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6782292107203694471",
+"docMgmtDocName": "Location of glass sheets.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6782292107203694471",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6057425015948243154",
+"docMgmtDocName": "Westshore AQD NOV Response_26.11.20.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-20T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6057425015948243154",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-72W0-F550Q"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4461561008979849856",
+"docMgmtDocName": "Fallout Debris Glass Sheet Labeled 6-19-26 part 2.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4461561008979849856",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-2992470494784465461",
+"docMgmtDocName": "P0663_On-Site Inspection_06-12-2020.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2020-06-12T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-2992470494784465461",
+"docMgmtSourcetype": "On-Site Inspection (06/12/2020)",
+"docMgmtSourcenumber": "P066353915"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1694129616867572908",
+"docMgmtDocName": "Trucks on Complainant Property.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1694129616867572908",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1236364282839043730",
+"docMgmtDocName": "Fallout Debris Glass Sheet 6-19-26 Part 3.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1236364282839043730",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-981211131425445524",
+"docMgmtDocName": "Fallout Debris on Hood of Car at Complainant.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-981211131425445524",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-509055987648101189",
+"docMgmtDocName": "Fallout collected on Glass Sheet.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-509055987648101189",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/754807149978185253",
+"docMgmtDocName": "Fallout Debris Glass Sheet Labeled 6-23-26 part 2.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "754807149978185253",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1422328117890406254",
+"docMgmtDocName": "Westshore Records Request.pdf",
+"docMgmtDocDescr": "Inspection Request Records",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-06T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1422328117890406254",
+"docMgmtSourcetype": "On-Site Inspection (05/28/2026)",
+"docMgmtSourcenumber": "E-PPMX-A0C9-44AW"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1459862430508389435",
+"docMgmtDocName": "Fallout Debris Glass Sheet Labeled 6-23-26.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1459862430508389435",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4833753793812600171",
+"docMgmtDocName": "P0663_Violation Notice_11-09-2026.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-04T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "4833753793812600171",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-020065"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4939087385902040311",
+"docMgmtDocName": "Violation Notice Response_Republic Services (P0663)HQT-72W0-F550Q_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-11-20T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "4939087385902040311",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-72W0-F550Q"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/5273398262572080956",
+"docMgmtDocName": "193-15.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2016-01-19T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "5273398262572080956",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "193-15 v1.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6170619269294743642",
+"docMgmtDocName": "Debris on Hood of Vehicle at Complainant.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "6170619269294743642",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6335485591271162811",
+"docMgmtDocName": "Fallout Glass Sheet labeled 6-19-26.jpeg",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-20T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "6335485591271162811",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8113596924157031232",
+"docMgmtDocName": "P0663_On-Site Inspection_05-28-2026.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-06T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8113596924157031232",
+"docMgmtSourcetype": "On-Site Inspection (05/28/2026)",
+"docMgmtSourcenumber": "E-PPMX-A0C9-44AW"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/9207802012194397444",
+"docMgmtDocName": "RPT.COC.S89580.01(01)_REPUBLIC_SERVICES_FALLOUT_6-24-26.PDF",
+"docMgmtDocDescr": "Microscopic Analysis Results from Merit Laboratories Inc.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2026-10-08T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "9207802012194397444",
+"docMgmtSourcetype": "Air Complaint Investigation (06/24/2026)",
+"docMgmtSourcenumber": "E-MQF9-EYRM-SVSH"
+}
+]
+},
+"-101321958322936911": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6404392542234155616",
+"docMgmtDocName": "Violation Notice Response_Rust Doctors RestorationHQT-KPZP-CGX5M_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-07T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-6404392542234155616",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-KPZP-CGX5M"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5680286324235764587",
+"docMgmtDocName": "Rust Doctors Restoration_Air Violation Notice_11-20-26.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-20T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-5680286324235764587",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-020064"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/4696109101622714452",
+"docMgmtDocName": "Violation on October 29.docx",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-12-07T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "4696109101622714452",
+"docMgmtSourcetype": "Schedule - Violation Notice Response",
+"docMgmtSourcenumber": "HQT-KPZP-CGX5M"
+}
+]
+},
+"-7433894505873746134": {
+"queryResults": [
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-9053596681625774615",
+"docMgmtDocName": "IMG_0116[1].JPG",
+"docMgmtDocDescr": "Photo of site taken by AQD staff.",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2025-07-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-9053596681625774615",
+"docMgmtSourcetype": "On-Site Inspection (07/02/2025)",
+"docMgmtSourcenumber": "E-BVX6-Y2E9-SD2K"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8422053036009664638",
+"docMgmtDocName": "Air Permit to Install - Modification of Existing Permit_Willbee Transit Mix Company, Inc. (P1444)_PKG-0001183_HQN-CAN6-SPPT1_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-06-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8422053036009664638",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-CAN6-SPPT1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8150893532712356808",
+"docMgmtDocName": "P1444_Air Second Violation Notice_081425.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-08-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-8150893532712356808",
+"docMgmtSourcetype": "Second Violation Notice",
+"docMgmtSourcenumber": "SVN-01794"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-8063352683556411257",
+"docMgmtDocName": "P1444_Administrative Consent Order.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2026-11-13T00:00:00.0000000-05:00",
+"docMgmtDocMgmtId": "-8063352683556411257",
+"docMgmtSourcetype": "Administrative Consent Order",
+"docMgmtSourcenumber": "ACO-06204"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7975781316615918611",
+"docMgmtDocName": "P1444_Enforcement Summary Report.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Application Documents",
+"docMgmtDocRvcdCreatedDate": "2026-09-30T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7975781316615918611",
+"docMgmtSourcetype": "Application - Department Initiated Action (DIA) - Air Enforcement",
+"docMgmtSourcenumber": "HQR-YWVH-C7M72"
+},
+{
+"docMgmtDocurl": null,
+"docMgmtDocName": "IMG_0115[1].JPG",
+"docMgmtDocDescr": "Photo of rumble strips at exit to main road. Photo taken by AQD staff.",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2025-07-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7954645104026388726",
+"docMgmtSourcetype": "On-Site Inspection (07/02/2025)",
+"docMgmtSourcenumber": "E-BVX6-Y2E9-SD2K"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7774539906459239869",
+"docMgmtDocName": "Violation Notice Email.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-07-16T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7774539906459239869",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017739"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-7169280471518795849",
+"docMgmtDocName": "Willbee Transit Mix Co. Inc. VE Test Report (8-27).pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-09-01T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-7169280471518795849",
+"docMgmtSourcetype": "Schedule - Air Quality Test Report Submittal",
+"docMgmtSourcenumber": "HQQ-Y14H-038KG"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-6894661315589708689",
+"docMgmtDocName": "P1444_55-24 v2.0 Approval Letter.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-6894661315589708689",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "55-24 v2.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5371208002020829996",
+"docMgmtDocName": "Violation Notice 7-16-25.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-07-16T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-5371208002020829996",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017739"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-5184981818177333632",
+"docMgmtDocName": "P1444 Willbe Transit Mix Co Dunnings Letter 04-22-25.docx",
+"docMgmtDocDescr": "2024EI hard copy reminder letter that was mailed to the company.",
+"docMgmtCategory": "Air Schedule Documents",
+"docMgmtDocRvcdCreatedDate": "2025-04-22T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-5184981818177333632",
+"docMgmtSourcetype": "Emissions Form - Annual Emissions Report",
+"docMgmtSourcenumber": "P1444-2024"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4984494967948082212",
+"docMgmtDocName": "Evaluation Image 2 v1",
+"docMgmtDocDescr": "Crusher and generator.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2024-04-24T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4984494967948082212",
+"docMgmtSourcetype": "On-Site Inspection (04/23/2024)",
+"docMgmtSourcenumber": "P144471661"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-4263174123601776392",
+"docMgmtDocName": "Evaluation Image 1 v1",
+"docMgmtDocDescr": "Hammer demonstration for breaking concrete.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2024-04-24T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-4263174123601776392",
+"docMgmtSourcetype": "On-Site Inspection (04/23/2024)",
+"docMgmtSourcenumber": "P144471661"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3885215477018894092",
+"docMgmtDocName": "VN Emission Reporting Non-Submittal.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-06-03T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3885215477018894092",
+"docMgmtSourcetype": "Violation Notice",
+"docMgmtSourcenumber": "VN-017498"
+},
+{
+"docMgmtDocurl": null,
+"docMgmtDocName": "IMG_0114.JPG",
+"docMgmtDocDescr": "Photo of site taken by AQD staff from main road.",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2025-07-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3816377871690349736",
+"docMgmtSourcetype": "On-Site Inspection (07/02/2025)",
+"docMgmtSourcenumber": "E-BVX6-Y2E9-SD2K"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3681381536914915332",
+"docMgmtDocName": "Placeholder Attachment.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-06-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3681381536914915332",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-CAN6-SPPT1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3655403177751430616",
+"docMgmtDocName": "Placeholder Attachment.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-06-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3655403177751430616",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-CAN6-SPPT1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3302959094944535896",
+"docMgmtDocName": "Air Quality Test Report Submittal_Willbee Transit Mix Company, Inc. (P1444)HQQ-Y14H-038KG_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-09-01T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3302959094944535896",
+"docMgmtSourcetype": "Schedule - Air Quality Test Report Submittal",
+"docMgmtSourcenumber": "HQQ-Y14H-038KG"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3294831290452217227",
+"docMgmtDocName": "P1444_Final Opportunity Letter.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-26T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3294831290452217227",
+"docMgmtSourcetype": "Enforcement Notice",
+"docMgmtSourcenumber": "EN-000250"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-3241554156851936280",
+"docMgmtDocName": "Evaluation Image 3 v1",
+"docMgmtDocDescr": "Piles of concrete blocks with wet concrete slurry drying in front.",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2024-04-24T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-3241554156851936280",
+"docMgmtSourcetype": "On-Site Inspection (04/23/2024)",
+"docMgmtSourcenumber": "P144471661"
+},
+{
+"docMgmtDocurl": null,
+"docMgmtDocName": "IMG_0117[1].JPG",
+"docMgmtDocDescr": "Photo of EUPROCESS equipment taken by AQD staff.",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2025-07-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-2768287627485223160",
+"docMgmtSourcetype": "On-Site Inspection (07/02/2025)",
+"docMgmtSourcenumber": "E-BVX6-Y2E9-SD2K"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-1830142299572784642",
+"docMgmtDocName": "P1444_Enforcement Notice.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-09-10T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-1830142299572784642",
+"docMgmtSourcetype": "Enforcement Notice",
+"docMgmtSourcenumber": "EN-000250"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-910314047466867186",
+"docMgmtDocName": "55-24 v2.0.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-18T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-910314047466867186",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "55-24 v2.0"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-400276017973663960",
+"docMgmtDocName": "2nd Violation Notice Email.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Enforcement Documents",
+"docMgmtDocRvcdCreatedDate": "2025-08-14T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-400276017973663960",
+"docMgmtSourcetype": "Second Violation Notice",
+"docMgmtSourcenumber": "SVN-01794"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/-205038972557176159",
+"docMgmtDocName": "P1444_Proposed Administrative Consent Order.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Application Documents",
+"docMgmtDocRvcdCreatedDate": "2026-09-30T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "-205038972557176159",
+"docMgmtSourcetype": "Application - Department Initiated Action (DIA) - Air Enforcement",
+"docMgmtSourcenumber": "HQR-YWVH-C7M72"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/629023633845738047",
+"docMgmtDocName": "P1444_55-24 v2.0 Evaluation Document.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Application Documents",
+"docMgmtDocRvcdCreatedDate": "2026-08-04T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "629023633845738047",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-CAN6-SPPT1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1172373039913271305",
+"docMgmtDocName": "Placeholder Attachment.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-06-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1172373039913271305",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-CAN6-SPPT1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1174179771341839525",
+"docMgmtDocName": "P1444_On-Site Inspection_04-23-2024.pdf",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2024-04-23T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1174179771341839525",
+"docMgmtSourcetype": "On-Site Inspection (04/23/2024)",
+"docMgmtSourcenumber": "P144471661"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/1661623592787534457",
+"docMgmtDocName": "IMG_0121[1].JPG",
+"docMgmtDocDescr": "Photo of EUPROCESS equipment taken by AQD staf",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2025-07-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "1661623592787534457",
+"docMgmtSourcetype": "On-Site Inspection (07/02/2025)",
+"docMgmtSourcenumber": "E-BVX6-Y2E9-SD2K"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2281248046655468002",
+"docMgmtDocName": "Attachment 1_Redline PTI 55-24_draft.docx",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-06-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2281248046655468002",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-CAN6-SPPT1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/2891778891098634998",
+"docMgmtDocName": "Willbee VE Test Plan (7-17).pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-07-17T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "2891778891098634998",
+"docMgmtSourcetype": "Schedule - Air Quality Test Plan Submittal",
+"docMgmtSourcenumber": "KPP8-JWH8-1QJZ / HQQ-4560-3MPFM"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/3107614977423756760",
+"docMgmtDocName": "Air Quality Test Plan Submittal_Willbee Transit Mix Company, Inc. (P1444)KPP8-JWH8-1QJZ_v1.pdf",
+"docMgmtDocDescr": "Submission PDF",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-07-17T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "3107614977423756760",
+"docMgmtSourcetype": "Schedule - Air Quality Test Plan Submittal",
+"docMgmtSourcenumber": "KPP8-JWH8-1QJZ / HQQ-4560-3MPFM"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/6576895591463528801",
+"docMgmtDocName": "Wilbee PTI Minor Mod Cover Letter_26May2026.pdf",
+"docMgmtDocDescr": "nForm Document",
+"docMgmtCategory": "Form Submission Attachments",
+"docMgmtDocRvcdCreatedDate": "2026-06-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "6576895591463528801",
+"docMgmtSourcetype": "Permit Change - Air Permit to Install - Modification",
+"docMgmtSourcenumber": "HQN-CAN6-SPPT1"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/7129477870443287951",
+"docMgmtDocName": "P1444 Inspection Report",
+"docMgmtDocDescr": "Inspection conducted 7/2/25",
+"docMgmtCategory": "Air Evaluation Documents",
+"docMgmtDocRvcdCreatedDate": "2025-07-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7129477870443287951",
+"docMgmtSourcetype": "On-Site Inspection (07/02/2025)",
+"docMgmtSourcenumber": "E-BVX6-Y2E9-SD2K"
+},
+{
+"docMgmtDocurl": null,
+"docMgmtDocName": "IMG_0120[1].JPG",
+"docMgmtDocDescr": "Photo of EUPROCESS equipment taken by AQD staff.",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2025-07-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "7178612620623430763",
+"docMgmtSourcetype": "On-Site Inspection (07/02/2025)",
+"docMgmtSourcenumber": "E-BVX6-Y2E9-SD2K"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/8643488002224397847",
+"docMgmtDocName": "IMG_0119[2].JPG",
+"docMgmtDocDescr": "Photo of EUPROCESS equipment taken by AQD staff.",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2025-07-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8643488002224397847",
+"docMgmtSourcetype": "On-Site Inspection (07/02/2025)",
+"docMgmtSourcenumber": "E-BVX6-Y2E9-SD2K"
+},
+{
+"docMgmtDocurl": null,
+"docMgmtDocName": "IMG_0118[1].JPG",
+"docMgmtDocDescr": "Photo of EUPROCESS equipment showing labels. Photo taken by AQD staff.",
+"docMgmtCategory": "Inspection Report",
+"docMgmtDocRvcdCreatedDate": "2025-07-02T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "8920109407497287588",
+"docMgmtSourcetype": "On-Site Inspection (07/02/2025)",
+"docMgmtSourcenumber": "E-BVX6-Y2E9-SD2K"
+},
+{
+"docMgmtDocurl": "https://mienviro.michigan.gov/ncore/downloadpdf/9020289717193975737",
+"docMgmtDocName": "55-24.docx",
+"docMgmtDocDescr": null,
+"docMgmtCategory": "Air Permit to Install Documents",
+"docMgmtDocRvcdCreatedDate": "2024-05-15T00:00:00.0000000-04:00",
+"docMgmtDocMgmtId": "9020289717193975737",
+"docMgmtSourcetype": "Air Permit to Install",
+"docMgmtSourcenumber": "55-24 v1.0"
+}
+]
+}
+}
+}

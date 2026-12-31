@@ -30,8 +30,10 @@ today = today.strftime("%Y-%m-%d")
 # Reading in the old parser report:
 old_report = pd.read_csv('output/report-parser.csv')
 
-# Reading in the documents from the past 90 days
-docs = pd.read_csv('https://raw.githubusercontent.com/srjouppi/michigan-egle-database-auto-scraper/main/output/EGLE-AQD-document-dataset-90days.csv')
+# Reading in the violation notices collected from MiEnviro by
+# mienviro_collector.py (runs just before this script; replaced Shelby Jouppi's
+# document scraper in Dec 2026). Same columns the old file had.
+docs = pd.read_csv('output/mienviro-documents.csv')
 
 # Reading in the dataset of already parsed violation notices
 parsed_vn = pd.read_csv('output/EGLE-AQD-Violation-Notices-2018-Present.csv')
@@ -60,11 +62,21 @@ if len(new_vn) == 0:
     
 # # Parse the new PDFs
 
+# Count of image-only PDFs this run (was never initialised, so a scanned
+# notice crashed into the generic "error with this PDF" message).
+unparsable_pdfs = 0
+
+# PDFs come from the state's server: identify ourselves and pause between
+# downloads. ARCHIVE_PDFS=0 skips saving copies (used for the big backfill,
+# which would push the repo past GitHub Pages' size limit).
+PDF_HEADERS = {"User-Agent": "PlanetDetroit-AirViolationDashboard/1.0 (+https://planetdetroit.org; nonprofit newsroom)"}
+ARCHIVE_PDFS = os.environ.get("ARCHIVE_PDFS", "1") != "0"
+
 # Creating the new parsed violation dataframe
 new_parsed_vns = pd.DataFrame(columns=['doc_url','location','process_description','rule_permit_condition_violated','comments','full_text','pdf_parsing_error','empty_pdf_error','table_error','flag','comments_found'])
 
 # Looping through the Document URLs. MiEnviro URLs (Sept 2024 onward) carry no
-# filename, so the facility ID and date come from Shelby's document CSV instead.
+# filename, so the facility ID and date come from the collected document list.
 for doc_row in new_vn.drop_duplicates(subset='doc_url').itertuples():
     file = doc_row.doc_url
     # Making a list and a dictionary to create a dataframe later on
@@ -78,14 +90,16 @@ for doc_row in new_vn.drop_duplicates(subset='doc_url').itertuples():
     # Try to get the document into pdfplumber
     try:
         # Requesting the file from the URL
-        rq = requests.get(file)
+        rq = requests.get(file, headers=PDF_HEADERS, timeout=120)
+        sleep(1)
 
         # Save the PDF for posterity, named the way EGLE's old site named them
-        try:
-            with open(archive_filename(file, doc_row.srn, doc_row.date), 'wb') as archived:
-                archived.write(rq.content)
-        except Exception:
-            pass
+        if ARCHIVE_PDFS:
+            try:
+                with open(archive_filename(file, doc_row.srn, doc_row.date), 'wb') as archived:
+                    archived.write(rq.content)
+            except Exception:
+                pass
         
         # Opening it with PDF plumber
         pdf = pdfplumber.open(BytesIO(rq.content))

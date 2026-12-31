@@ -42,3 +42,27 @@ def test_pandas_is_held_below_version_3():
     # The scraper was written and verified on pandas 2; move to 3 deliberately,
     # with a full test run, not by surprise on a nightly install.
     assert re.search(r"pandas[^\s]*<3", _text()), "pin pandas below 3 in scrape.yml"
+
+
+def test_collector_runs_before_the_parser_and_the_check_after():
+    text = _text()
+    collect = text.index("python mienviro_collector.py\n")
+    parse = text.index("python EGLE-AQD-violation-parser-mapbuilder.py")
+    finish = text.index("python mienviro_collector.py --finish")
+    assert collect < parse < finish
+
+
+def test_a_failed_run_opens_an_issue():
+    # Silence is never the failure mode again: on failure the job opens (or
+    # comments on) a GitHub issue, which emails the repo's watchers.
+    text = _text()
+    assert "if: failure()" in text
+    assert "gh issue" in text
+    assert "issues: write" in text
+
+
+def test_backfill_months_reach_the_script_through_an_env_var():
+    # Workflow inputs are passed via env, never pasted into the shell command.
+    text = _text()
+    assert "${{ inputs.months }}" not in text.split("env:")[0]
+    assert 'MONTHS: ${{ inputs.months }}' in text

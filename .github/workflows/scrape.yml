@@ -1,11 +1,24 @@
 name: scrape
 on:
   workflow_dispatch:
+    inputs:
+      months:
+        description: "Backfill only: months to collect, e.g. 2025-01:2025-06 (leave empty for the normal nightly run)"
+        required: false
+        default: ""
+      archive_pdfs:
+        description: "Save a copy of each PDF in archive/ (set to 0 for big backfills)"
+        required: false
+        default: "1"
   schedule:
     - cron: '30 3 * * *'
+permissions:
+  contents: write   # commit the new data
+  issues: write     # open an issue when a run fails
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
     steps:
       - name: Set Timezone
         uses: szenius/set-timezone@v2.0
@@ -22,9 +35,30 @@ jobs:
       - name: Install all necessary packages
         run: pip install requests beautifulsoup4 "pandas>=2.2,<3" tqdm regex pdfplumber pytz pygsheets pytest
       - name: Run the tests
-        run: python -m pytest -q test_parser_helpers.py test_workflow.py
-      - name: Run the scraping script
+        run: python -m pytest -q
+      # Stops by itself, without contacting the state, if PAUSE_COLLECTION exists.
+      - name: Collect new violation notices from MiEnviro
+        env:
+          MONTHS: ${{ inputs.months }}
+        run: |-
+          if [ -n "$MONTHS" ]; then
+            python mienviro_collector.py --months "$MONTHS"
+          else
+            python mienviro_collector.py
+          fi
+      - name: Read the new notices and update the map
+        env:
+          ARCHIVE_PDFS: ${{ inputs.archive_pdfs || '1' }}
         run: python EGLE-AQD-violation-parser-mapbuilder.py
+      - name: Check completeness and write the status file
+        env:
+          MONTHS: ${{ inputs.months }}
+        run: |-
+          if [ -n "$MONTHS" ]; then
+            python mienviro_collector.py --finish --months "$MONTHS"
+          else
+            python mienviro_collector.py --finish
+          fi
       - name: Commit and push if content changed
         run: |-
           git config user.name "Automated"
@@ -37,3 +71,18 @@ jobs:
         env:
           pyg_sheets_auth: ${{ secrets.PYG_SHEETS_AUTH }}
         run: python sheets-updater.py
+      # One open issue at a time: later failures add a comment to it.
+      - name: Open an issue if the run failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |-
+          gh label create data-update-failed --color B60205 --force >/dev/null
+          open=$(gh issue list --label data-update-failed --state open --json number --jq '.[0].number')
+          note="The daily data update failed on $(date +%F). The dashboard keeps showing the last good data and will show a stale-data banner after 48 hours. Details: $RUN_URL — what to do: see MAINTENANCE.md."
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body "$note"
+          else
+            gh issue create --label data-update-failed --title "Daily data update failed ($(date +%F))" --body "$note"
+          fi
