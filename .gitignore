@@ -45,3 +45,7 @@ Temporary Items
 .apdisk
 
 # End of https://www.toptal.com/developers/gitignore/api/osx,jupyternotebooks
+
+# Python caches (the nightly job runs git add -A)
+__pycache__/
+.pytest_cache/
