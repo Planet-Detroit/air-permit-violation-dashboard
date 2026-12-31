@@ -168,6 +168,15 @@ def unposted_note(record):
             f"documents in MiEnviro.")
 
 
+def notice_name_key(name):
+    """A notice's file name reduced to what identifies it: no extension, no
+    "_COPY", case and punctuation ignored. EGLE sometimes files one notice
+    under two case numbers (N0034), or a copy under a second case (N8081)."""
+    stem = re.sub(r"\.(docx?|pdf|msg|eml)\s*$", "", (name or "").strip(), flags=re.IGNORECASE)
+    stem = re.sub(r"[_\s-]*copy\d*$", "", stem, flags=re.IGNORECASE)
+    return re.sub(r"[^a-z0-9]+", " ", stem.lower()).strip()
+
+
 def srn_from_site_name(name):
     match = SRN_IN_NAME.search(name or "")
     return match.group(1) if match else None
@@ -330,7 +339,7 @@ def recall_summary(records, dataset_urls, current_month):
     Sites with no EGLE ID are listed separately; they can't go on the map."""
     months = {}
     for r in records:
-        if r["status"] in ("no_egle_id", "other_facility", "waiting_for_notice"):
+        if r["status"] in ("no_egle_id", "other_facility", "waiting_for_notice", "duplicate"):
             continue
         m = months.setdefault(r["month"], {"month": r["month"], "expected": 0, "found": 0, "problems": [],
                                            "published_without_notice": []})
@@ -378,9 +387,11 @@ class CollectionResult:
     per_month: list = field(default_factory=list)   # what each month's search returned
 
 
-def collect(client, months, known_urls, known_records=None, today=None):
-    """known_records: {record number: the notice link we stored for it}."""
+def collect(client, months, known_urls, known_records=None, today=None, known_names=None):
+    """known_records: {record number: the notice link we stored for it}.
+    known_names: {(srn, notice_name_key)} of notices already collected."""
     known_records = known_records or {}
+    names_seen = set(known_names or ())
     today = pd.Timestamp(today or datetime.now(timezone("America/Detroit")).date()).tz_localize(None)
     earliest = (pd.Period(min(months), freq="M") - LOOKBACK_MONTHS).to_timestamp()
     sites = {}
@@ -456,10 +467,15 @@ def collect(client, months, known_urls, known_records=None, today=None):
                 entry["doc_url"] = known_records[record_number]
             elif url in known_urls:
                 entry["status"] = "already_had"
+            elif notice.get("docMgmtDocName") and \
+                    (site["srn"], notice_name_key(notice.get("docMgmtDocName"))) in names_seen:
+                entry["status"] = "duplicate"  # same notice filed under another case number
             else:
                 entry["status"] = "collected"
                 rows.append(_row(notice, site, earliest))
                 notice_sites[site["site_id"]] = site
+                if notice.get("docMgmtDocName"):
+                    names_seen.add((site["srn"], notice_name_key(notice.get("docMgmtDocName"))))
             seen.append(entry)
 
     row_columns = ["date", "year", "facility_name", "doc_type", "type_name", "doc_url", "srn", "type_simple",
@@ -579,7 +595,10 @@ def run(client, months, root="."):
     known_records = ({str(k): u for k, u in zip(existing.nsite_record, existing.doc_url) if pd.notna(k)}
                      if "nsite_record" in existing else {})
 
-    result = collect(client, months, known_urls, known_records)
+    known_names = ({(srn, notice_name_key(n)) for srn, n in zip(existing.srn, existing.nsite_doc_name)
+                    if isinstance(n, str)} if "nsite_doc_name" in existing else set())
+
+    result = collect(client, months, known_urls, known_records, known_names=known_names)
 
     directory_path = root / DIRECTORY_FILE
     directory = pd.read_csv(directory_path)

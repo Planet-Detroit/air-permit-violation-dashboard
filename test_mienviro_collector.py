@@ -590,3 +590,33 @@ def test_published_unposted_cases_count_as_found_and_are_listed():
     assert month["expected"] == 3 and month["found"] == 3     # waiting cases aren't counted yet
     assert month["published_without_notice"] == ["VN-1 (N1)"]
     assert any("now posted" in p for p in month["problems"])
+
+
+def test_the_same_notice_filed_under_two_case_numbers_is_kept_once():
+    # Real cases: N0034's second notice under VN-017437 and SVN-01743 (same
+    # file name); N8081's letter under VN-017187 and, as "_COPY", VN-017903.
+    docs = {"site": {"queryResults": [
+        doc("Second Violation Notice", doc_id="a", date="2025-05-28T00:00:00-04:00",
+            name="N0034_Air Second Violation Notice_05-28-25.pdf", record="VN-017437"),
+        doc("Second Violation Notice", doc_id="b", date="2025-05-28T00:00:00-04:00",
+            name="N0034_Air Second Violation Notice_05-28-25.pdf", record="SVN-01743")]}}
+    search = {"totalSiteCount": 1, "insertUpdateList": [{"siteId": "site", "siteName": "Molded Plastic (N0034)"}]}
+    result = mc.collect(FakeClient(search_response=search, documents=docs), ["2025-05"], known_urls=set())
+    assert len(result.rows) == 1
+    assert sorted(r["status"] for r in result.records) == ["collected", "duplicate"]
+
+
+def test_a_copy_of_a_notice_we_already_published_is_not_added():
+    docs = {"site": {"queryResults": [
+        doc("Violation Notice", doc_id="orig", date="2025-03-25T00:00:00-04:00",
+            name="N8081 ReConserve of Michigan, Inc. VN Letter 3-27-25.docx", record="VN-017187")]}}
+    search = {"totalSiteCount": 1, "insertUpdateList": [{"siteId": "site", "siteName": "ReConserve (N8081)"}]}
+    known_names = {("N8081", mc.notice_name_key("N8081 ReConserve of Michigan, Inc. VN Letter 3-27-25_COPY.docx"))}
+    result = mc.collect(FakeClient(search_response=search, documents=docs), ["2025-03"], known_urls=set(),
+                        known_names=known_names)
+    assert len(result.rows) == 0 and result.records[0]["status"] == "duplicate"
+
+
+def test_different_notices_on_the_same_day_are_both_kept():
+    assert mc.notice_name_key("VN No. 2-B1493-MSC-2025 Q1 Downtime.docx") != \
+        mc.notice_name_key("VN-B1493-MSC Bay City-CEMS Downtime-Q2 2025.docx")
