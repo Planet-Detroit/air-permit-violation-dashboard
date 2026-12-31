@@ -91,6 +91,7 @@ the same day:**
 | "Python version … not found", or install errors | GitHub updated its servers (this caused the Oct–Dec 2026 outage). | Ask Claude to update `.github/workflows/scrape.yml`. `test_workflow.py` checks this. |
 | The run is green but the page shows the banner | The job was switched off. GitHub turns off scheduled jobs after 60 days with no commits. | Actions tab → scrape → "Enable workflow". |
 | `recall_problem: true` | A record had no recognizable notice file, or a notice didn't make it through the parser. | The problems are listed in `output/status.json`. Look the record up in MiEnviro, or ask Claude to investigate. |
+| "EGLE has now posted the notice; replace the 'not posted' entry" in `status.json` | A notice we'd published as "sent, not posted" (EGLE's cover email but no notice file, shown with a careful note and a link to the facility's MiEnviro documents) has since been posted. | Ask Claude to swap that entry for the real notice. The collector never adds both. |
 | Notices at "sites without an EGLE ID" | A few MiEnviro sites have no facility ID (SRN) in their name, so they can't go on the map. | Listed in `output/collector-unmatched.json`. Usually a handful. |
 
 ## Files

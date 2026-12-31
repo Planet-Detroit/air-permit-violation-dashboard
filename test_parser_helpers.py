@@ -103,3 +103,12 @@ def test_each_sheet_part_is_small_enough_for_google():
     from pathlib import Path
     for part in sorted((Path(__file__).parent / "output" / "sheet").glob("part-*.csv")):
         assert part.stat().st_size < 400_000, part.name
+
+
+def test_parser_skips_the_pdf_for_unposted_notices():
+    # Entries for notices EGLE sent but never posted have no PDF to read;
+    # the parser uses the collector's note instead of downloading.
+    from pathlib import Path
+    parser = (Path(__file__).parent / "EGLE-AQD-violation-parser-mapbuilder.py").read_text()
+    loop = parser[parser.index("for doc_row in new_vn"):]
+    assert loop.index("posted_note") < loop.index("requests.get")

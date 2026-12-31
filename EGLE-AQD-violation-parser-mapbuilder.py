@@ -86,6 +86,13 @@ for doc_row in new_vn.drop_duplicates(subset='doc_url').itertuples():
     # Create a column for doc url and date parsed
     one_vn['doc_url'] = file
     one_vn['date_parsed'] = today
+
+    # A notice EGLE sent but never posted has no PDF; use the collector's note.
+    note = getattr(doc_row, 'posted_note', None)
+    if isinstance(note, str) and note:
+        one_vn.update(comments=note, full_text='', location=None)
+        new_parsed_vns = pd.concat([new_parsed_vns, pd.DataFrame([one_vn])], ignore_index=True)
+        continue
     
     # Try to get the document into pdfplumber
     try:

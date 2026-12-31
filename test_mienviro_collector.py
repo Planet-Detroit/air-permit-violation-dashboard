@@ -307,7 +307,7 @@ def test_recall_summary_flags_records_we_could_not_use_or_did_not_publish():
     october = summary[0]
     assert october["month"] == "2026-10"
     assert october["expected"] == 3 and october["found"] == 2   # no-ID sites can't be mapped; listed separately
-    assert october["problems"] == ["VN-3 (N0003): no notice file found"]
+    assert october["problems"] == ["VN-3 (N0003): no notice file or cover email found"]
     assert october["flag"] is True
 
     # A collected notice the parser failed to publish is a problem too.
@@ -488,3 +488,82 @@ def test_a_notice_named_for_another_facility_is_not_pinned_here():
     result = mc.collect(FakeClient(search_response=search, documents=docs), ["2024-06"], known_urls=set())
     assert list(result.rows.nsite_doc_id) == ["own"]
     assert {r["record"]: r["status"] for r in result.records}["24899756"] == "other_facility"
+
+
+# --- Cases where EGLE sent a notice but never posted it (Nina, Dec 31 2026) --
+
+def test_a_notice_saved_as_a_copy_is_still_the_notice():
+    # N8081 (VN-017903): the only file is the notice, saved as "_COPY".
+    record = [doc("Violation Notice", name="N8081 ReConserve of Michigan, Inc. VN Letter 3-27-25_COPY.docx")]
+    assert mc.pick_notice(record) is not None
+
+
+@pytest.mark.parametrize("record", [
+    [doc("Violation Notice", name="Violation Notice Email.docx")],                       # P0249, B3658
+    [doc("Second Violation Notice", name="2nd Violation Notice Email.docx")],             # N3955
+    [doc("Violation Notice", name="Violation Notice.docx")],                              # N1662, P1496
+    [doc("Violation Notice", name="N6281 - Omimex - Blue Lake E 18.msg",
+         descr="Emailed Violation Notice to Jon Ptashnik"),
+     doc("Violation Notice", name="N6281 - Omimex - Blue Lake E 18.eml", descr="response to VN-019173")],
+])
+def test_evidence_that_a_notice_was_sent(record):
+    assert mc.pick_notice(record) is None
+    assert mc.notice_sent_evidence(record) is not None
+
+
+@pytest.mark.parametrize("record", [
+    [doc("Violation Notice", name="B7348_Violation Notice Response_06-26-2024")],         # company's reply only
+    [doc("Violation Notice", name="Odor Surveilance Form - Innotect 11-25-2026.pdf", descr="Odor Surveillance Form"),
+     doc("Violation Notice", name="Tri-Packs for Scrubber.msg", descr="Email correspondence regarding tripack order")],
+])
+def test_replies_and_unrelated_papers_are_not_evidence(record):
+    assert mc.notice_sent_evidence(record) is None
+
+
+def unposted_case(date="2026-11-02T00:00:00-05:00"):
+    docs = {"site": {"queryResults": [doc("Violation Notice", doc_id="cover", date=date,
+                                          name="Violation Notice Email.docx", record="VN-018177")]}}
+    search = {"totalSiteCount": 1, "insertUpdateList": [{"siteId": "site", "siteName": "Daejin Advanced Materials (N3955)"}]}
+    return FakeClient(search_response=search, documents=docs)
+
+
+def test_a_sent_but_unposted_notice_is_published_with_a_careful_note():
+    result = mc.collect(unposted_case(), ["2026-11"], known_urls=set(), today=pd.Timestamp("2026-12-31"))
+    row = result.rows.iloc[0]
+    assert row.srn == "N3955" and row.date == pd.Timestamp("2026-11-02")
+    assert row.notice_type == "Violation Notice" and row.nsite_record == "VN-018177"
+    # No PDF exists: the link opens the facility's documents in MiEnviro.
+    assert row.doc_url.startswith("https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/site/Documents")
+    assert "has not posted the notice itself" in row.posted_note and "VN-018177" in row.posted_note
+    assert {r["record"]: r["status"] for r in result.records}["VN-018177"] == "sent_not_posted"
+
+
+def test_a_recent_unposted_notice_waits_two_weeks_for_egle_to_post_it():
+    # EGLE often posts the notice days after the cover email.
+    result = mc.collect(unposted_case("2026-12-24T00:00:00-05:00"), ["2026-12"], known_urls=set(),
+                        today=pd.Timestamp("2026-12-31"))
+    assert len(result.rows) == 0
+    assert {r["record"]: r["status"] for r in result.records}["VN-018177"] == "waiting_for_notice"
+
+
+def test_a_notice_posted_after_we_published_the_placeholder_is_flagged():
+    placeholder = "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/site/Documents#VN-018177"
+    docs = {"site": {"queryResults": [doc("Violation Notice", doc_id="cover", name="Violation Notice Email.docx",
+                                          record="VN-018177"),
+                                      doc("Violation Notice", doc_id="notice", name="N3955_Air Violation Notice_100725",
+                                          record="VN-018177")]}}
+    client = unposted_case(); client.docs = docs
+    result = mc.collect(client, ["2026-11"], known_urls=set(), known_records={"VN-018177": placeholder})
+    entry = {r["record"]: r for r in result.records}["VN-018177"]
+    assert entry["status"] == "notice_posted_later" and len(result.rows) == 0
+
+
+def test_published_unposted_cases_count_as_found_and_are_listed():
+    records = [{"record": "VN-1", "month": "2026-10", "status": "sent_not_posted", "doc_url": "p1", "srn": "N1"},
+               {"record": "VN-2", "month": "2026-10", "status": "collected", "doc_url": "u2", "srn": "N2"},
+               {"record": "VN-3", "month": "2026-10", "status": "waiting_for_notice", "doc_url": None, "srn": "N3"},
+               {"record": "VN-4", "month": "2026-10", "status": "notice_posted_later", "doc_url": "p4", "srn": "N4"}]
+    month = mc.recall_summary(records, {"p1", "u2", "p4"}, current_month="2026-12")[0]
+    assert month["expected"] == 3 and month["found"] == 3     # waiting cases aren't counted yet
+    assert month["published_without_notice"] == ["VN-1 (N1)"]
+    assert any("now posted" in p for p in month["problems"])

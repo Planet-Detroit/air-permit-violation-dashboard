@@ -66,6 +66,7 @@ MAX_SITES_PER_MONTH = 600  # real months run 10-200; an ignored date filter retu
 MAX_CLUSTER_DEPTH = 6
 CLUSTER_MARGIN = 0.002  # degrees (~200 m) added around a cluster's area; a zero-size area is rejected
 LOOKBACK_MONTHS = 3  # notice files are often created weeks before the issue date
+UNPOSTED_GRACE_DAYS = 14  # EGLE often posts the notice days after its cover email
 
 # Michigan, generously (south, north, west, east)
 MICHIGAN_BBOX = (41.5, 48.4, -90.5, -82.1)
@@ -81,7 +82,7 @@ NUMBERED_RECORD = re.compile(r"^[A-Z]+-\d+$")           # VN-019999, SVN-02021 (
 
 DOCUMENT_COLUMNS = ["date", "year", "facility_name", "doc_type", "type_name", "doc_url", "srn", "epa_class",
                     "city", "zip", "county", "type_simple", "address_full", "nsite_doc_id", "nsite_category",
-                    "nsite_site_id", "nsite_record", "nsite_doc_name", "notice_type"]
+                    "nsite_site_id", "nsite_record", "nsite_doc_name", "notice_type", "posted_note"]
 
 
 class CollectorError(RuntimeError):
@@ -101,7 +102,7 @@ def is_violation_notice(doc):
 # names ("...First Violation Notice in response to [an inspection]", N5345).
 NOT_THE_NOTICE = re.compile(
     r"(?<!in )\brespons|respond|(?<![a-z])r(?:vn|nv)(?![a-z])|(?<![a-z])nov(?![a-z])|^re[_:]\s|e-?mails?\b|letter to|extension|follow[ -]?up"
-    r"|reminder|abatement plan|picture|_copy|\bcopy\b",
+    r"|reminder|abatement plan|picture",  # not "copy": N8081's notice is saved as "..._COPY.docx"
     re.IGNORECASE)
 # EGLE's cover emails are often saved as a file named just "Violation
 # Notice.docx" (N1662, P1496, E8117); real notices carry an ID, date or number.
@@ -130,6 +131,38 @@ def pick_notice(record_docs):
     if not candidates:
         return None
     return max(candidates, key=lambda d: (d.get("docMgmtDocRvcdCreatedDate") or "", d.get("docMgmtDocMgmtId") or ""))
+
+
+# EGLE's cover email for a notice: "Violation Notice Email.docx", a file named
+# just "Violation Notice.docx", or an email whose description says the notice
+# was emailed ("Emailed Violation Notice to ..."). Replies don't count.
+SENT_EMAIL_NAME = re.compile(r"violation notice email|^\s*violation notice(\.docx?)?\s*$", re.IGNORECASE)
+EMAILED_DESCR = re.compile(r"emailed\s+(the\s+)?(violation notice|vn)\b", re.IGNORECASE)
+
+
+def notice_sent_evidence(record_docs):
+    """For a record with no notice file: EGLE's own cover email showing the
+    notice was sent, or None. (Nina, Dec 31 2026: such cases are public, shown
+    with a careful note; records holding only replies or unrelated papers are not.)"""
+    evidence = [d for d in record_docs
+                if SENT_EMAIL_NAME.search(d.get("docMgmtDocName") or "")
+                or (re.search(r"\.(msg|eml)\s*$", d.get("docMgmtDocName") or "", re.IGNORECASE)
+                    and EMAILED_DESCR.search(d.get("docMgmtDocDescr") or ""))]
+    if not evidence:
+        return None
+    return min(evidence, key=lambda d: d.get("docMgmtDocRvcdCreatedDate") or "")
+
+
+def facility_documents_url(site_id, record):
+    """MiEnviro's page listing a facility's documents (the #record keeps each
+    entry's link unique). Used where EGLE posted no notice PDF."""
+    return f"{NSITE}/nsite/DEFAULT/map/results/detail/{site_id}/Documents#{record}"
+
+
+def unposted_note(record):
+    return (f"EGLE's records show this violation notice was sent (case {record}), but EGLE has not posted "
+            f"the notice itself in MiEnviro, so what it cited isn't available. The link opens the facility's "
+            f"documents in MiEnviro.")
 
 
 def srn_from_site_name(name):
@@ -283,15 +316,20 @@ def recall_summary(records, dataset_urls, current_month):
     Sites with no EGLE ID are listed separately; they can't go on the map."""
     months = {}
     for r in records:
-        if r["status"] in ("no_egle_id", "other_facility"):
+        if r["status"] in ("no_egle_id", "other_facility", "waiting_for_notice"):
             continue
-        m = months.setdefault(r["month"], {"month": r["month"], "expected": 0, "found": 0, "problems": []})
+        m = months.setdefault(r["month"], {"month": r["month"], "expected": 0, "found": 0, "problems": [],
+                                           "published_without_notice": []})
         m["expected"] += 1
         label = f"{r['record']} ({r['srn']})"
         if r["status"] == "no_notice_file":
-            m["problems"].append(f"{label}: no notice file found")
+            m["problems"].append(f"{label}: no notice file or cover email found")
         elif r.get("doc_url") in dataset_urls:
             m["found"] += 1
+            if r["status"] == "sent_not_posted":
+                m["published_without_notice"].append(label)
+            if r["status"] == "notice_posted_later":
+                m["problems"].append(f"{label}: EGLE has now posted the notice; replace the 'not posted' entry {r['doc_url']}")
         else:
             m["problems"].append(f"{label}: collected but not in the published data")
     summary = sorted(months.values(), key=lambda m: m["month"])
@@ -313,7 +351,7 @@ def _row(doc, site, earliest):
             "doc_type": "VN", "type_name": notice_type, "doc_url": url, "srn": site["srn"],
             "type_simple": "VN", "nsite_doc_id": doc_id, "nsite_category": doc.get("docMgmtCategory"),
             "nsite_site_id": site["site_id"], "nsite_record": doc.get("docMgmtSourcenumber"),
-            "nsite_doc_name": doc.get("docMgmtDocName"),
+            "nsite_doc_name": doc.get("docMgmtDocName"), "posted_note": None,
             "notice_type": notice_type}
 
 
@@ -326,9 +364,10 @@ class CollectionResult:
     per_month: list = field(default_factory=list)   # what each month's search returned
 
 
-def collect(client, months, known_urls, known_records=None):
+def collect(client, months, known_urls, known_records=None, today=None):
     """known_records: {record number: the notice link we stored for it}."""
     known_records = known_records or {}
+    today = pd.Timestamp(today or datetime.now(timezone("America/Detroit")).date()).tz_localize(None)
     earliest = (pd.Period(min(months), freq="M") - LOOKBACK_MONTHS).to_timestamp()
     sites = {}
     per_month = []
@@ -359,7 +398,8 @@ def collect(client, months, known_urls, known_records=None):
                     numbered_days.add(day)
                 elif day in numbered_days:
                     continue  # same notice filed twice (numbered record + legacy/loose copy)
-            dated = notice or max(record_docs, key=lambda d: d.get("docMgmtDocRvcdCreatedDate") or "")
+            evidence = notice_sent_evidence(record_docs) if notice is None else None
+            dated = notice or evidence or max(record_docs, key=lambda d: d.get("docMgmtDocRvcdCreatedDate") or "")
             date = pd.to_datetime((dated.get("docMgmtDocRvcdCreatedDate") or "")[:10], errors="coerce")
             if pd.isna(date) or date < earliest:
                 continue  # an older case; outside this run's window
@@ -372,8 +412,29 @@ def collect(client, months, known_urls, known_records=None):
                 if notice:
                     unmatched.append({"site_name": site["site_name"], "site_id": site["site_id"],
                                       "date": date.strftime("%Y-%m-%d"), "doc_url": url})
+            elif notice is None and evidence is not None:
+                placeholder = facility_documents_url(site["site_id"], record_number)
+                entry["doc_url"] = known_records.get(record_number, placeholder)
+                if record_number in known_records or placeholder in known_urls:
+                    entry["status"] = "already_had"
+                elif (today - date).days < UNPOSTED_GRACE_DAYS:
+                    entry["status"] = "waiting_for_notice"
+                    entry["doc_url"] = None
+                else:
+                    entry["status"] = "sent_not_posted"
+                    row = _row(evidence, site, earliest)
+                    row.update(doc_url=placeholder, nsite_doc_id=None, nsite_doc_name=evidence.get("docMgmtDocName"),
+                               posted_note=unposted_note(record_number))
+                    rows.append(row)
+                    notice_sites[site["site_id"]] = site
             elif notice is None:
                 entry["status"] = "no_notice_file"
+            elif "/map/results/detail/" in str(known_records.get(record_number, "")):
+                # We published a "sent, not posted" entry; EGLE has since posted
+                # the notice. Flag it so a person replaces the entry (never two
+                # entries for one notice).
+                entry["status"] = "notice_posted_later"
+                entry["doc_url"] = known_records[record_number]
             elif named_for and named_for.group(1) != site["srn"]:
                 entry["status"] = "other_facility"  # misfiled; never pin it on this facility
             elif record_number in known_records:
@@ -388,7 +449,8 @@ def collect(client, months, known_urls, known_records=None):
             seen.append(entry)
 
     row_columns = ["date", "year", "facility_name", "doc_type", "type_name", "doc_url", "srn", "type_simple",
-                   "nsite_doc_id", "nsite_category", "nsite_site_id", "nsite_record", "nsite_doc_name", "notice_type"]
+                   "nsite_doc_id", "nsite_category", "nsite_site_id", "nsite_record", "nsite_doc_name", "notice_type",
+                   "posted_note"]
     frame = pd.DataFrame(rows, columns=row_columns)
     if len(frame):
         frame = frame.drop_duplicates(subset="doc_url").sort_values(["date", "srn"]).reset_index(drop=True)
