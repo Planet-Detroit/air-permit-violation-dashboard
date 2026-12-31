@@ -73,3 +73,11 @@ def fit_for_google_sheets(df):
             out[column] = out[column].map(
                 lambda v: v[:room] + SHORTENED_NOTE if isinstance(v, str) and len(v) > room else v)
     return out
+
+
+def sheet_copy(df):
+    """What the public Google Sheet shows: every notice and column except the
+    long full PDF text, with any over-long cell shortened. The Sheet pulls
+    this file (output/sheet-data.csv) itself with IMPORTDATA, which can't
+    take the 11 MB full CSV."""
+    return fit_for_google_sheets(df.drop(columns=["full_text"], errors="ignore"))

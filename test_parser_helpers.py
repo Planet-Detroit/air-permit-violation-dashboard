@@ -44,3 +44,22 @@ def test_long_text_is_shortened_for_the_google_sheet_only():
     assert len(out.full_text[0]) <= 50000 and out.full_text[0].endswith("(shortened; full text in the CSV)")
     assert out.full_text[1] == "short" and pd.isna(out.full_text[2])
     assert len(df.full_text[0]) == 60000  # the original is untouched
+
+
+def test_sheet_copy_drops_full_text_and_keeps_every_row():
+    # The Planet Detroit Google Sheet pulls output/sheet-data.csv with
+    # IMPORTDATA, which can't take the 11 MB full CSV. The copy keeps every
+    # notice and column except the long full text (each row links its PDF).
+    from parser_helpers import sheet_copy
+    df = pd.DataFrame({"srn": ["A", "B"], "doc_url": ["u1", "u2"], "full_text": ["x" * 60000, "y"],
+                       "comment_list": ["z" * 60000, "ok"]})
+    out = sheet_copy(df)
+    assert list(out.columns) == ["srn", "doc_url", "comment_list"] and len(out) == 2
+    assert out.comment_list.str.len().max() <= 50000
+
+
+def test_workflow_publishes_the_sheet_csv_without_a_service_account():
+    from pathlib import Path
+    workflow = (Path(__file__).parent / ".github" / "workflows" / "scrape.yml").read_text()
+    assert "PYG_SHEETS_AUTH" not in workflow and "pygsheets" not in workflow
+    assert workflow.index("python sheets-updater.py") < workflow.index("git add -A")

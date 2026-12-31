@@ -33,7 +33,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install all necessary packages
-        run: pip install requests beautifulsoup4 "pandas>=2.2,<3" tqdm regex pdfplumber pytz pygsheets pytest
+        run: pip install requests beautifulsoup4 "pandas>=2.2,<3" tqdm regex pdfplumber pytz pytest
       - name: Run the tests
         run: python -m pytest -q
       # Stops by itself, without contacting the state, if PAUSE_COLLECTION exists.
@@ -59,6 +59,9 @@ jobs:
           else
             python mienviro_collector.py --finish
           fi
+      # The public Google Sheet pulls this file itself (IMPORTDATA); no key needed.
+      - name: Write the copy the Google Sheet reads
+        run: python sheets-updater.py
       - name: Commit and push if content changed
         run: |-
           git config user.name "Automated"
@@ -67,10 +70,6 @@ jobs:
           timestamp=$(date -u)
           git commit -m "Latest data: ${timestamp}" || exit 0
           git push
-      - name: Run the google sheets updater script
-        env:
-          pyg_sheets_auth: ${{ secrets.PYG_SHEETS_AUTH }}
-        run: python sheets-updater.py
       # One open issue at a time: later failures add a comment to it.
       - name: Open an issue if the run failed
         if: failure()
