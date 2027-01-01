@@ -16,6 +16,7 @@ import json
 import sys
 import os
 from parser_helpers import archive_filename, ensure_year_columns, srn_for_urls, year_columns
+from map_maintenance import recount
 
 
 # # What day is it?
@@ -702,7 +703,10 @@ for facility in new_vns_clean.drop_duplicates(subset='srn').srn:
         new_violation_article = text + new_violation_article
 
         # Adding 1 violation to the year
-        map_df.loc[map_df.srn == facility,f'{year}'] = new_violation_count + map_df.loc[map_df.srn == facility][f'{year}']
+        # One per notice. (This used to add the running total, 1 then 2 then 3,
+        # overcounting facilities with several notices in one run; recount()
+        # below also rebuilds every count from the notices themselves.)
+        map_df.loc[map_df.srn == facility,f'{year}'] = 1 + map_df.loc[map_df.srn == facility][f'{year}']
 
         if year not in years_updated:
             years_updated.append(year)
@@ -747,6 +751,10 @@ old_map_report = pd.read_csv('output/report-map-update.csv')
 updated_map_report = pd.concat([old_map_report,map_update_report],ignore_index=True)
 updated_map_report.date_updated = pd.to_datetime(updated_map_report.date_updated)
 updated_map_report.sort_values('date_updated',ascending=False).to_csv('output/report-map-update.csv',index=False)
+
+# Make every facility's total, per-year counts and latest date match the
+# published notices exactly (map_maintenance.py).
+map_df, source_vn_table = recount(map_df, source_vn_table, vn_export)
 
 # Exporting updated map data
 map_df.to_csv('output/violation-map-data.csv',index=False)

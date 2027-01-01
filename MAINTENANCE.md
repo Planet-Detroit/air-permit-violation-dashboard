@@ -107,6 +107,20 @@ the same day:**
 - `docs/EGLE-AQD-source-directory-geocoded.csv`: facility directory (from 2022; new facilities are added automatically from MiEnviro)
 - `archive/`: copies of notice PDFs from the nightly runs (the 2024–26 backfill did not save copies, to keep the site under GitHub Pages' size limit)
 
+## Removing a notice that shouldn't be published
+
+If something that isn't a violation notice gets published (a cover email, a
+company's reply), remove it by its PDF link:
+
+    python map_maintenance.py remove --reason "why it isn't a notice" LINK [LINK ...]
+
+This takes it out of the dataset, the facility's popup, the counts and the
+map file. It logs each removal, with the reason and date, in
+`output/removed-notices.csv`, the public record of what was taken out. Then
+run `python sheets-updater.py` and commit. The nightly parser also rebuilds
+every facility's counts from the published notices (`recount()`), so counts
+can't drift from the list.
+
 ## Backfilling a date range
 
 Actions tab → scrape → "Run workflow". Enter months (for example
