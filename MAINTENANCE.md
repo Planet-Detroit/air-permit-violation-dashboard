@@ -13,8 +13,10 @@ Every night, a GitHub Action (the "scrape" job) runs four steps:
 1. **Collect.** `mienviro_collector.py` asks EGLE's MiEnviro portal which air
    facilities got a compliance notice last month and this month, reads each
    facility's document list, and keeps the violation notices it doesn't
-   already have. About 30 to 60 requests, one second apart, identified as
-   Planet Detroit.
+   already have. Each month runs two searches: one with no site-type filter,
+   because MiEnviro's filter misses Title V major sources, and one for air
+   facilities without an EGLE ID. About 100 to 250 requests a night, one
+   second apart, identified as Planet Detroit.
 2. **Read.** `EGLE-AQD-violation-parser-mapbuilder.py` downloads each new
    notice PDF, pulls out what EGLE cited, and updates the map files.
 3. **Check.** `mienviro_collector.py --finish` confirms that every

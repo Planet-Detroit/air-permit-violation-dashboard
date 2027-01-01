@@ -18,7 +18,8 @@ missed night catches up):
      one document per record: the notice itself (no description, not an
      email). Look back three months, because a notice file is often created
      weeks before it is issued. Skip records and links already collected.
-Roughly 10 to 40 requests a night, one second apart, identified as Planet Detroit.
+Roughly 100 to 250 requests a night (two searches per month, see find_sites),
+one second apart, identified as Planet Detroit.
 
 Output: output/mienviro-documents.csv, the list the parser reads (same columns
 as Shelby's document file, plus notice_type and nsite_site_id).

@@ -1,5 +1,13 @@
 [
  {
+  "record": "24904687",
+  "month": "2024-09",
+  "srn": "P0727",
+  "site_name": "Tribar Technologies Inc (Plant 5) (P0727)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2545135966879559787",
+  "status": "already_had"
+ },
+ {
   "record": "VN-018173",
   "month": "2025-09",
   "srn": "N2631",
@@ -13,6 +21,38 @@
   "srn": "N2631",
   "site_name": "Barron Industries, Inc. (N2631)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1649696662541874545",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019752",
+  "month": "2026-09",
+  "srn": "B7348",
+  "site_name": "R L M Industries Inc (B7348)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3139393808241811196",
+  "status": "already_had"
+ },
+ {
+  "record": "24493805",
+  "month": "2024-06",
+  "srn": "B7348",
+  "site_name": "R L M Industries Inc (B7348)",
+  "doc_url": null,
+  "status": "no_notice_file"
+ },
+ {
+  "record": "24905141",
+  "month": "2024-09",
+  "srn": "B7348",
+  "site_name": "R L M Industries Inc (B7348)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4070938783591790469",
+  "status": "already_had"
+ },
+ {
+  "record": "24905695",
+  "month": "2024-09",
+  "srn": "N2362",
+  "site_name": "Pyramid Peak Coatings, LCC (N2362)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2034986251786847021",
   "status": "already_had"
  },
  {
@@ -32,35 +72,11 @@
   "status": "already_had"
  },
  {
-  "record": "24906732",
-  "month": "2024-09",
-  "srn": "P1166",
-  "site_name": "Bruce Waldron Excavating (P1166)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5214923080727401730",
-  "status": "already_had"
- },
- {
-  "record": "VN-018227",
-  "month": "2025-10",
-  "srn": "P1125",
-  "site_name": "Chevron Castor RNG LLC (P1125)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-9043490948115514112",
-  "status": "already_had"
- },
- {
-  "record": "VN-019867",
-  "month": "2026-09",
-  "srn": "P1125",
-  "site_name": "Chevron Castor RNG LLC (P1125)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3926821162306924154",
-  "status": "already_had"
- },
- {
-  "record": "24913411",
-  "month": "2024-09",
-  "srn": "P1125",
-  "site_name": "Chevron Castor RNG LLC (P1125)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3768662245278463633",
+  "record": "24912583",
+  "month": "2024-10",
+  "srn": "N6727",
+  "site_name": "Westrock-Multi Packaging Solutions (N6727)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1616253735996175794",
   "status": "already_had"
  },
  {
@@ -112,35 +128,19 @@
   "status": "already_had"
  },
  {
-  "record": "24912562",
-  "month": "2024-09",
-  "srn": "P0893",
-  "site_name": "EPSI (P0893)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6967541983817621268",
-  "status": "already_had"
+  "record": "20151281",
+  "month": "2024-10",
+  "srn": "B8570",
+  "site_name": "The Andersons Renewables LLC (B8570)",
+  "doc_url": null,
+  "status": "no_notice_file"
  },
  {
-  "record": "24902789",
-  "month": "2024-08",
-  "srn": "P0862",
-  "site_name": "Harvest Oak Manufacturing (P0862)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7973491774242524443",
-  "status": "already_had"
- },
- {
-  "record": "24906747",
+  "record": "24906732",
   "month": "2024-09",
-  "srn": "P0862",
-  "site_name": "Harvest Oak Manufacturing (P0862)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4983596350263725102",
-  "status": "already_had"
- },
- {
-  "record": "24906037",
-  "month": "2024-09",
-  "srn": "B5588",
-  "site_name": "Hound Resources - Wexford 10 Facility (B5588)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7581008692263325120",
+  "srn": "P1166",
+  "site_name": "Bruce Waldron Excavating (P1166)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5214923080727401730",
   "status": "already_had"
  },
  {
@@ -152,12 +152,92 @@
   "status": "already_had"
  },
  {
-  "record": "24905186",
+  "record": "24905869",
   "month": "2024-09",
-  "srn": "P1491",
-  "site_name": "Norplas Industries, Inc. (P1491)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/869156897477415939",
+  "srn": "P1371",
+  "site_name": "UNIVERSAL CASKET COMPANY (P1371)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3718137222155757315",
   "status": "already_had"
+ },
+ {
+  "record": "24906037",
+  "month": "2024-09",
+  "srn": "B5588",
+  "site_name": "Hound Resources - Wexford 10 Facility (B5588)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7581008692263325120",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017269",
+  "month": "2025-04",
+  "srn": "N6813",
+  "site_name": "Wheelock & Sons Welding Shop (N6813)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-219412613107139171",
+  "status": "already_had"
+ },
+ {
+  "record": "SVN-01740",
+  "month": "2025-05",
+  "srn": "N6813",
+  "site_name": "Wheelock & Sons Welding Shop (N6813)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3041689053239226629",
+  "status": "already_had"
+ },
+ {
+  "record": "24915758",
+  "month": "2024-10",
+  "srn": "N6813",
+  "site_name": "Wheelock & Sons Welding Shop (N6813)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8732127350323010260",
+  "status": "already_had"
+ },
+ {
+  "record": "24906034",
+  "month": "2024-09",
+  "srn": "N6813",
+  "site_name": "Wheelock & Sons Welding Shop (N6813)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7047678338765492737",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017089",
+  "month": "2025-03",
+  "srn": "N6767",
+  "site_name": "Covert Generating Station (N6767)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1204279497589586934",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017111",
+  "month": "2025-03",
+  "srn": "N6767",
+  "site_name": "Covert Generating Station (N6767)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7665335285305081145",
+  "status": "collected"
+ },
+ {
+  "record": "24902003",
+  "month": "2024-08",
+  "srn": "N6767",
+  "site_name": "Covert Generating Station (N6767)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2823875990632245813",
+  "status": "collected"
+ },
+ {
+  "record": "24906947",
+  "month": "2024-09",
+  "srn": "N6767",
+  "site_name": "Covert Generating Station (N6767)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1654973279215895962",
+  "status": "collected"
+ },
+ {
+  "record": "24912415",
+  "month": "2024-09",
+  "srn": "N0895",
+  "site_name": "Lacks Industries Inc (N0895)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3990471562335968390",
+  "status": "collected"
  },
  {
   "record": "24905238",
@@ -165,38 +245,6 @@
   "srn": "N2033",
   "site_name": "PPG Industries, Inc. (N2033)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-850860990275247489",
-  "status": "already_had"
- },
- {
-  "record": "24905695",
-  "month": "2024-09",
-  "srn": "N2362",
-  "site_name": "Pyramid Peak Coatings, LCC (N2362)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2034986251786847021",
-  "status": "already_had"
- },
- {
-  "record": "VN-019752",
-  "month": "2026-09",
-  "srn": "B7348",
-  "site_name": "R L M Industries Inc (B7348)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3139393808241811196",
-  "status": "already_had"
- },
- {
-  "record": "24493805",
-  "month": "2024-06",
-  "srn": "B7348",
-  "site_name": "R L M Industries Inc (B7348)",
-  "doc_url": null,
-  "status": "no_notice_file"
- },
- {
-  "record": "24905141",
-  "month": "2024-09",
-  "srn": "B7348",
-  "site_name": "R L M Industries Inc (B7348)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4070938783591790469",
   "status": "already_had"
  },
  {
@@ -240,92 +288,76 @@
   "status": "already_had"
  },
  {
-  "record": "24904687",
-  "month": "2024-09",
-  "srn": "P0727",
-  "site_name": "Tribar Technologies Inc (Plant 5) (P0727)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2545135966879559787",
-  "status": "already_had"
- },
- {
-  "record": "24905869",
-  "month": "2024-09",
-  "srn": "P1371",
-  "site_name": "UNIVERSAL CASKET COMPANY (P1371)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3718137222155757315",
-  "status": "already_had"
- },
- {
-  "record": "24912583",
-  "month": "2024-10",
-  "srn": "N6727",
-  "site_name": "Westrock-Multi Packaging Solutions (N6727)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1616253735996175794",
-  "status": "already_had"
- },
- {
-  "record": "VN-017269",
-  "month": "2025-04",
-  "srn": "N6813",
-  "site_name": "Wheelock & Sons Welding Shop (N6813)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-219412613107139171",
-  "status": "already_had"
- },
- {
-  "record": "SVN-01740",
-  "month": "2025-05",
-  "srn": "N6813",
-  "site_name": "Wheelock & Sons Welding Shop (N6813)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3041689053239226629",
-  "status": "already_had"
- },
- {
-  "record": "24915758",
-  "month": "2024-10",
-  "srn": "N6813",
-  "site_name": "Wheelock & Sons Welding Shop (N6813)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8732127350323010260",
-  "status": "already_had"
- },
- {
-  "record": "24906034",
-  "month": "2024-09",
-  "srn": "N6813",
-  "site_name": "Wheelock & Sons Welding Shop (N6813)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7047678338765492737",
-  "status": "already_had"
- },
- {
-  "record": "VN-016998",
-  "month": "2025-02",
-  "srn": "P1000",
-  "site_name": "Quality Roasting, LLC (P1000)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3053213716293786163",
-  "status": "already_had"
- },
- {
-  "record": "24918164",
-  "month": "2024-10",
-  "srn": "P1000",
-  "site_name": "Quality Roasting, LLC (P1000)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3521256570821196369",
-  "status": "already_had"
- },
- {
-  "record": "VN-018262",
+  "record": "VN-018227",
   "month": "2025-10",
-  "srn": "N1586",
-  "site_name": "Tuscola Energy - Nixon Farms (N1586)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5130716563869840279",
+  "srn": "P1125",
+  "site_name": "Chevron Castor RNG LLC (P1125)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-9043490948115514112",
   "status": "already_had"
  },
  {
-  "record": "24912889",
-  "month": "2024-10",
-  "srn": "N1586",
-  "site_name": "Tuscola Energy - Nixon Farms (N1586)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1917925766292738994",
+  "record": "VN-019867",
+  "month": "2026-09",
+  "srn": "P1125",
+  "site_name": "Chevron Castor RNG LLC (P1125)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3926821162306924154",
   "status": "already_had"
+ },
+ {
+  "record": "24913411",
+  "month": "2024-09",
+  "srn": "P1125",
+  "site_name": "Chevron Castor RNG LLC (P1125)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3768662245278463633",
+  "status": "already_had"
+ },
+ {
+  "record": "24912562",
+  "month": "2024-09",
+  "srn": "P0893",
+  "site_name": "EPSI (P0893)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6967541983817621268",
+  "status": "already_had"
+ },
+ {
+  "record": "24902789",
+  "month": "2024-08",
+  "srn": "P0862",
+  "site_name": "Harvest Oak Manufacturing (P0862)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7973491774242524443",
+  "status": "already_had"
+ },
+ {
+  "record": "24906747",
+  "month": "2024-09",
+  "srn": "P0862",
+  "site_name": "Harvest Oak Manufacturing (P0862)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4983596350263725102",
+  "status": "already_had"
+ },
+ {
+  "record": "24905186",
+  "month": "2024-09",
+  "srn": "P1491",
+  "site_name": "Norplas Industries, Inc. (P1491)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/869156897477415939",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019436",
+  "month": "2026-07",
+  "srn": "N2688",
+  "site_name": "Arbor Hills Landfill, Inc. (N2688)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7969590931980962586",
+  "status": "collected"
+ },
+ {
+  "record": "24884638",
+  "month": "2024-06",
+  "srn": "N2688",
+  "site_name": "Arbor Hills Landfill, Inc. (N2688)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3510694725968767966",
+  "status": "collected"
  },
  {
   "record": "VN-017570",
@@ -341,46 +373,6 @@
   "srn": "N6016",
   "site_name": "ASCENSION GENESYS HOSPITAL (N6016)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/506234295495419641",
-  "status": "already_had"
- },
- {
-  "record": "24913055",
-  "month": "2024-10",
-  "srn": "P0781",
-  "site_name": "Bacco Construction Company -  Plant PUC-10250 (P0781)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/312415139214196763",
-  "status": "already_had"
- },
- {
-  "record": "VN-017899",
-  "month": "2025-08",
-  "srn": "P1360",
-  "site_name": "Bell Site Development (P1360)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/9166011708369602900",
-  "status": "already_had"
- },
- {
-  "record": "24915493",
-  "month": "2024-10",
-  "srn": "P1360",
-  "site_name": "Bell Site Development (P1360)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6197238055031664875",
-  "status": "already_had"
- },
- {
-  "record": "24917394",
-  "month": "2024-10",
-  "srn": "P1360",
-  "site_name": "Bell Site Development (P1360)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6165475860906144804",
-  "status": "already_had"
- },
- {
-  "record": "24916140",
-  "month": "2024-10",
-  "srn": "P0994",
-  "site_name": "Bluewater Gas Storage, LLC - Omo Road (P0994)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3766673419892416084",
   "status": "already_had"
  },
  {
@@ -405,78 +397,6 @@
   "srn": "N2115",
   "site_name": "Creative Foam Corporation (N2115)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3549560732277555073",
-  "status": "already_had"
- },
- {
-  "record": "24915230",
-  "month": "2024-10",
-  "srn": "P1256",
-  "site_name": "De Saegher Energy LLC (P1256)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3349396428253460727",
-  "status": "already_had"
- },
- {
-  "record": "VN-018831",
-  "month": "2026-05",
-  "srn": "N5145",
-  "site_name": "Industrial Metal Coatings Inc. (N5145)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6094104744951172538",
-  "status": "already_had"
- },
- {
-  "record": "SVN-01779",
-  "month": "2025-07",
-  "srn": "N5145",
-  "site_name": "Industrial Metal Coatings Inc. (N5145)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1015351251941502116",
-  "status": "already_had"
- },
- {
-  "record": "VN-017399",
-  "month": "2025-05",
-  "srn": "N5145",
-  "site_name": "Industrial Metal Coatings Inc. (N5145)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2558272089237097724",
-  "status": "already_had"
- },
- {
-  "record": "VN-018974",
-  "month": "2026-04",
-  "srn": "N5145",
-  "site_name": "Industrial Metal Coatings Inc. (N5145)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4566731690034972235",
-  "status": "already_had"
- },
- {
-  "record": "VN-017720",
-  "month": "2025-07",
-  "srn": "N5145",
-  "site_name": "Industrial Metal Coatings Inc. (N5145)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6736882994915689680",
-  "status": "already_had"
- },
- {
-  "record": "VN-017490",
-  "month": "2025-06",
-  "srn": "N5145",
-  "site_name": "Industrial Metal Coatings Inc. (N5145)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7101601359509790386",
-  "status": "already_had"
- },
- {
-  "record": "24913234",
-  "month": "2024-10",
-  "srn": "N5145",
-  "site_name": "Industrial Metal Coatings Inc. (N5145)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-883116240500439844",
-  "status": "already_had"
- },
- {
-  "record": "24899625",
-  "month": "2024-07",
-  "srn": "N5145",
-  "site_name": "Industrial Metal Coatings Inc. (N5145)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3887501429202954821",
   "status": "already_had"
  },
  {
@@ -600,6 +520,206 @@
   "status": "already_had"
  },
  {
+  "record": "24913531",
+  "month": "2024-10",
+  "srn": "A8627",
+  "site_name": "NP Detroit Commerce Center, LLC (A8627)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6656103430511432508",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017899",
+  "month": "2025-08",
+  "srn": "P1360",
+  "site_name": "Bell Site Development (P1360)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/9166011708369602900",
+  "status": "already_had"
+ },
+ {
+  "record": "24915493",
+  "month": "2024-10",
+  "srn": "P1360",
+  "site_name": "Bell Site Development (P1360)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6197238055031664875",
+  "status": "already_had"
+ },
+ {
+  "record": "24917394",
+  "month": "2024-10",
+  "srn": "P1360",
+  "site_name": "Bell Site Development (P1360)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6165475860906144804",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018504",
+  "month": "2025-12",
+  "srn": "B2103",
+  "site_name": "GLWA Water Resource Recovery Facility (B2103)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-894203880290225175",
+  "status": "collected"
+ },
+ {
+  "record": "24914942",
+  "month": "2024-10",
+  "srn": "B2103",
+  "site_name": "GLWA Water Resource Recovery Facility (B2103)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8989334128941441430",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018831",
+  "month": "2026-05",
+  "srn": "N5145",
+  "site_name": "Industrial Metal Coatings Inc. (N5145)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6094104744951172538",
+  "status": "already_had"
+ },
+ {
+  "record": "SVN-01779",
+  "month": "2025-07",
+  "srn": "N5145",
+  "site_name": "Industrial Metal Coatings Inc. (N5145)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1015351251941502116",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017399",
+  "month": "2025-05",
+  "srn": "N5145",
+  "site_name": "Industrial Metal Coatings Inc. (N5145)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2558272089237097724",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018974",
+  "month": "2026-04",
+  "srn": "N5145",
+  "site_name": "Industrial Metal Coatings Inc. (N5145)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4566731690034972235",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017720",
+  "month": "2025-07",
+  "srn": "N5145",
+  "site_name": "Industrial Metal Coatings Inc. (N5145)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6736882994915689680",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017490",
+  "month": "2025-06",
+  "srn": "N5145",
+  "site_name": "Industrial Metal Coatings Inc. (N5145)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7101601359509790386",
+  "status": "already_had"
+ },
+ {
+  "record": "24913234",
+  "month": "2024-10",
+  "srn": "N5145",
+  "site_name": "Industrial Metal Coatings Inc. (N5145)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-883116240500439844",
+  "status": "already_had"
+ },
+ {
+  "record": "24899625",
+  "month": "2024-07",
+  "srn": "N5145",
+  "site_name": "Industrial Metal Coatings Inc. (N5145)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3887501429202954821",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019864",
+  "month": "2026-09",
+  "srn": "E5094",
+  "site_name": "Hutchinson Antivibration Systems, Inc. (E5094)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4844230763840694295",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017431",
+  "month": "2025-05",
+  "srn": "E5094",
+  "site_name": "Hutchinson Antivibration Systems, Inc. (E5094)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/430000482611241265",
+  "status": "collected"
+ },
+ {
+  "record": "24913830",
+  "month": "2024-10",
+  "srn": "E5094",
+  "site_name": "Hutchinson Antivibration Systems, Inc. (E5094)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4992138709378963624",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019904",
+  "month": "2026-09",
+  "srn": "B2644",
+  "site_name": "Hemlock Semiconductor Operations LLC (B2644)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2057628389647595916",
+  "status": "collected"
+ },
+ {
+  "record": "24916120",
+  "month": "2024-10",
+  "srn": "B2644",
+  "site_name": "Hemlock Semiconductor Operations LLC (B2644)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2132574615433012733",
+  "status": "collected"
+ },
+ {
+  "record": "VN-016998",
+  "month": "2025-02",
+  "srn": "P1000",
+  "site_name": "Quality Roasting, LLC (P1000)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3053213716293786163",
+  "status": "already_had"
+ },
+ {
+  "record": "24918164",
+  "month": "2024-10",
+  "srn": "P1000",
+  "site_name": "Quality Roasting, LLC (P1000)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3521256570821196369",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018262",
+  "month": "2025-10",
+  "srn": "N1586",
+  "site_name": "Tuscola Energy - Nixon Farms (N1586)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5130716563869840279",
+  "status": "already_had"
+ },
+ {
+  "record": "24912889",
+  "month": "2024-10",
+  "srn": "N1586",
+  "site_name": "Tuscola Energy - Nixon Farms (N1586)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1917925766292738994",
+  "status": "already_had"
+ },
+ {
+  "record": "24916140",
+  "month": "2024-10",
+  "srn": "P0994",
+  "site_name": "Bluewater Gas Storage, LLC - Omo Road (P0994)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3766673419892416084",
+  "status": "already_had"
+ },
+ {
+  "record": "24913055",
+  "month": "2024-10",
+  "srn": "P0781",
+  "site_name": "Bacco Construction Company -  Plant PUC-10250 (P0781)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/312415139214196763",
+  "status": "already_had"
+ },
+ {
   "record": "VN-019901",
   "month": "2026-09",
   "srn": "P1607",
@@ -624,12 +744,44 @@
   "status": "already_had"
  },
  {
-  "record": "24913531",
+  "record": "24915230",
   "month": "2024-10",
-  "srn": "A8627",
-  "site_name": "NP Detroit Commerce Center, LLC (A8627)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6656103430511432508",
+  "srn": "P1256",
+  "site_name": "De Saegher Energy LLC (P1256)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3349396428253460727",
   "status": "already_had"
+ },
+ {
+  "record": "VN-017244",
+  "month": "2025-08",
+  "srn": "N5997",
+  "site_name": "Granger Wood Street Landfill (N5997)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-324059360976804374",
+  "status": "collected"
+ },
+ {
+  "record": "24916458",
+  "month": "2024-11",
+  "srn": "N5997",
+  "site_name": "Granger Wood Street Landfill (N5997)",
+  "doc_url": null,
+  "status": "no_notice_file"
+ },
+ {
+  "record": "24916378",
+  "month": "2025-04",
+  "srn": "N5997",
+  "site_name": "Granger Wood Street Landfill (N5997)",
+  "doc_url": null,
+  "status": "no_notice_file"
+ },
+ {
+  "record": "24917476",
+  "month": "2024-11",
+  "srn": "N5997",
+  "site_name": "Granger Wood Street Landfill (N5997)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2962543609824778973",
+  "status": "collected"
  },
  {
   "record": "24914778",
@@ -656,20 +808,76 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018659",
-  "month": "2026-01",
-  "srn": "P0982",
-  "site_name": "Central Conveyor (P0982)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1532075607359972502",
-  "status": "already_had"
+  "record": "VN-019100",
+  "month": "2026-07",
+  "srn": "A8640",
+  "site_name": "Cleveland-Cliffs Steel Corporation Dearborn Works (A8640)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4629168724583136375",
+  "status": "collected"
  },
  {
-  "record": "24918696",
+  "record": "24898794",
+  "month": "2024-06",
+  "srn": "B4243",
+  "site_name": "Edw. C. Levy Company - Plant 6 (B4243)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3699298731753919687",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018737",
+  "month": "2026-02",
+  "srn": "P0408",
+  "site_name": "EES Coke Battery, LLC (P0408)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5014760587399757801",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019021",
+  "month": "2026-06",
+  "srn": "P0408",
+  "site_name": "EES Coke Battery, LLC (P0408)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1267930160109037055",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020100",
+  "month": "2026-11",
+  "srn": "P0408",
+  "site_name": "EES Coke Battery, LLC (P0408)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-289717116684656059",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017510",
+  "month": "2025-06",
+  "srn": "P0408",
+  "site_name": "EES Coke Battery, LLC (P0408)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1440104342232053282",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019428",
+  "month": "2026-07",
+  "srn": "P0408",
+  "site_name": "EES Coke Battery, LLC (P0408)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3956175964895489103",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018888",
+  "month": "2026-03",
+  "srn": "P0408",
+  "site_name": "EES Coke Battery, LLC (P0408)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5376004548363705590",
+  "status": "collected"
+ },
+ {
+  "record": "24917981",
   "month": "2024-11",
-  "srn": "P0982",
-  "site_name": "Central Conveyor (P0982)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1137182383733455047",
-  "status": "already_had"
+  "srn": "P0408",
+  "site_name": "EES Coke Battery, LLC (P0408)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8132171999498305424",
+  "status": "collected"
  },
  {
   "record": "24917955",
@@ -685,22 +893,6 @@
   "srn": "P1508",
   "site_name": "Grand Rapids Iron & Metal (P1508)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3678339707198275210",
-  "status": "already_had"
- },
- {
-  "record": "SVN-01672",
-  "month": "2025-01",
-  "srn": "N7902",
-  "site_name": "Grand Traverse Fruit LLC (N7902)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8111650694524567737",
-  "status": "already_had"
- },
- {
-  "record": "24919353",
-  "month": "2024-11",
-  "srn": "N7902",
-  "site_name": "Grand Traverse Fruit LLC (N7902)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2963862810265972459",
   "status": "already_had"
  },
  {
@@ -760,6 +952,14 @@
   "status": "already_had"
  },
  {
+  "record": "24919144",
+  "month": "2024-11",
+  "srn": "N7350",
+  "site_name": "Michigan Technological University (N7350)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7761168820757089888",
+  "status": "collected"
+ },
+ {
   "record": "VN-017968",
   "month": "2025-09",
   "srn": "A2809",
@@ -781,30 +981,6 @@
   "srn": "A2809",
   "site_name": "Mold Masters Company (A2809)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/689360700421641149",
-  "status": "already_had"
- },
- {
-  "record": "24918445",
-  "month": "2024-11",
-  "srn": null,
-  "site_name": "Northern Mat",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6662261667168869768",
-  "status": "no_egle_id"
- },
- {
-  "record": "24898633",
-  "month": "2024-06",
-  "srn": null,
-  "site_name": "Northern Mat",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3454029737083837237",
-  "status": "no_egle_id"
- },
- {
-  "record": "24917790",
-  "month": "2024-11",
-  "srn": "N7275",
-  "site_name": "PIRANHA HOSE PRODUCTS (N7275)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2251991384845634420",
   "status": "already_had"
  },
  {
@@ -893,7 +1069,7 @@
   "srn": "N8081",
   "site_name": "ReConserve of Michigan, Inc. (N8081)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7605896727541510332",
-  "status": "collected"
+  "status": "duplicate"
  },
  {
   "record": "24918357",
@@ -920,14 +1096,6 @@
   "status": "already_had"
  },
  {
-  "record": "24918388",
-  "month": "2024-11",
-  "srn": "N2829",
-  "site_name": "Sheridan Publishing Grand Rapids (N2829)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4918370311613006884",
-  "status": "already_had"
- },
- {
   "record": "24919085",
   "month": "2024-11",
   "srn": "P1529",
@@ -936,19 +1104,75 @@
   "status": "other_facility"
  },
  {
+  "record": "VN-018659",
+  "month": "2026-01",
+  "srn": "P0982",
+  "site_name": "Central Conveyor (P0982)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1532075607359972502",
+  "status": "already_had"
+ },
+ {
+  "record": "24918696",
+  "month": "2024-11",
+  "srn": "P0982",
+  "site_name": "Central Conveyor (P0982)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1137182383733455047",
+  "status": "already_had"
+ },
+ {
+  "record": "SVN-01672",
+  "month": "2025-01",
+  "srn": "N7902",
+  "site_name": "Grand Traverse Fruit LLC (N7902)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8111650694524567737",
+  "status": "already_had"
+ },
+ {
+  "record": "24919353",
+  "month": "2024-11",
+  "srn": "N7902",
+  "site_name": "Grand Traverse Fruit LLC (N7902)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2963862810265972459",
+  "status": "already_had"
+ },
+ {
+  "record": "24918445",
+  "month": "2024-11",
+  "srn": null,
+  "site_name": "Northern Mat",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6662261667168869768",
+  "status": "no_egle_id"
+ },
+ {
+  "record": "24898633",
+  "month": "2024-06",
+  "srn": null,
+  "site_name": "Northern Mat",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3454029737083837237",
+  "status": "no_egle_id"
+ },
+ {
+  "record": "24917790",
+  "month": "2024-11",
+  "srn": "N7275",
+  "site_name": "PIRANHA HOSE PRODUCTS (N7275)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2251991384845634420",
+  "status": "already_had"
+ },
+ {
+  "record": "24918388",
+  "month": "2024-11",
+  "srn": "N2829",
+  "site_name": "Sheridan Publishing Grand Rapids (N2829)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4918370311613006884",
+  "status": "already_had"
+ },
+ {
   "record": "24918401",
   "month": "2024-11",
   "srn": "P1208",
   "site_name": "State Heat Treating Company (P1208)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6396862441269416439",
-  "status": "already_had"
- },
- {
-  "record": "VN-016914",
-  "month": "2025-01",
-  "srn": "P1422",
-  "site_name": "Choice Laboratories (P1422)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4445493552269415963",
   "status": "already_had"
  },
  {
@@ -968,6 +1192,78 @@
   "status": "already_had"
  },
  {
+  "record": "24920146",
+  "month": "2024-12",
+  "srn": "B8735",
+  "site_name": "QuestSpecialty LLC - Myrtle (B8735)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7229836144133114955",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019346",
+  "month": "2026-06",
+  "srn": "M4449",
+  "site_name": "Woodland Meadows RDF (M4449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7116236877644949529",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018669",
+  "month": "2026-04",
+  "srn": "M4449",
+  "site_name": "Woodland Meadows RDF (M4449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7132164178321920863",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018561",
+  "month": "2025-12",
+  "srn": "M4449",
+  "site_name": "Woodland Meadows RDF (M4449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3198545642160788991",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018927",
+  "month": "2026-04",
+  "srn": "M4449",
+  "site_name": "Woodland Meadows RDF (M4449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3234070106581041434",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018979",
+  "month": "2026-04",
+  "srn": "M4449",
+  "site_name": "Woodland Meadows RDF (M4449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4059455498434317247",
+  "status": "collected"
+ },
+ {
+  "record": "24901204",
+  "month": "2024-07",
+  "srn": "M4449",
+  "site_name": "Woodland Meadows RDF (M4449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3443342729898002620",
+  "status": "collected"
+ },
+ {
+  "record": "24919799",
+  "month": "2024-12",
+  "srn": "M4449",
+  "site_name": "Woodland Meadows RDF (M4449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2357059514268538784",
+  "status": "collected"
+ },
+ {
+  "record": "24902027",
+  "month": "2024-08",
+  "srn": "M4449",
+  "site_name": "Woodland Meadows RDF (M4449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/810623039843871509",
+  "status": "collected"
+ },
+ {
   "record": "SVN-02008",
   "month": "2026-08",
   "srn": "P0293",
@@ -984,11 +1280,19 @@
   "status": "already_had"
  },
  {
-  "record": "24920146",
+  "record": "VN-016866",
   "month": "2024-12",
-  "srn": "B8735",
-  "site_name": "QuestSpecialty LLC - Myrtle (B8735)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7229836144133114955",
+  "srn": "B7357",
+  "site_name": "Temperform LLC (B7357)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4083127613832805924",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-016914",
+  "month": "2025-01",
+  "srn": "P1422",
+  "site_name": "Choice Laboratories (P1422)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4445493552269415963",
   "status": "already_had"
  },
  {
@@ -1016,11 +1320,427 @@
   "status": "already_had"
  },
  {
-  "record": "VN-016866",
-  "month": "2024-12",
-  "srn": "B7357",
-  "site_name": "Temperform LLC (B7357)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4083127613832805924",
+  "record": "VN-018281",
+  "month": "2025-10",
+  "srn": "N5814",
+  "site_name": "Asama Coldwater Manufacturing, Inc. (N5814)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7861259745835476970",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018311",
+  "month": "2025-10",
+  "srn": "P1342",
+  "site_name": "Robbin Harsh Excavating, Inc. (P1342)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5866296128424276688",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-016890",
+  "month": "2025-01",
+  "srn": "B1479",
+  "site_name": "Certainteed Ceilings Corporation (B1479)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4680809846547804531",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018442",
+  "month": "2025-11",
+  "srn": "N0911",
+  "site_name": "Ottawa Forest Products, Inc. (N0911)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6897602721138118046",
+  "status": "already_had"
+ },
+ {
+  "record": "SVN-02070",
+  "month": "2026-10",
+  "srn": "N0911",
+  "site_name": "Ottawa Forest Products, Inc. (N0911)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/854533717871292488",
+  "status": "already_had"
+ },
+ {
+  "record": "SVN-01889",
+  "month": "2026-01",
+  "srn": "N0911",
+  "site_name": "Ottawa Forest Products, Inc. (N0911)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6887014688326387946",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-016917",
+  "month": "2025-01",
+  "srn": "P1534",
+  "site_name": "Uplift'N LLC (P1534)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4606210983320194934",
+  "status": "already_had"
+ },
+ {
+  "record": "SVN-01848",
+  "month": "2025-10",
+  "srn": "N3955",
+  "site_name": "Daejin Advanced Materials (N3955)",
+  "doc_url": "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/-2742419571019603262/Documents#SVN-01848",
+  "status": "sent_not_posted"
+ },
+ {
+  "record": "VN-018177",
+  "month": "2025-10",
+  "srn": "N3955",
+  "site_name": "Daejin Advanced Materials (N3955)",
+  "doc_url": "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/-2742419571019603262/Documents#VN-018177",
+  "status": "sent_not_posted"
+ },
+ {
+  "record": "VN-018516",
+  "month": "2025-12",
+  "srn": "A3934",
+  "site_name": "Great Lakes Castings LLC (A3934)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4303138893361143743",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018038",
+  "month": "2025-09",
+  "srn": "B1477",
+  "site_name": "Amrize Cement Inc.  (B1477)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8429929107001475287",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-02020",
+  "month": "2026-08",
+  "srn": "B1477",
+  "site_name": "Amrize Cement Inc.  (B1477)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7371704348067295851",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019432",
+  "month": "2026-07",
+  "srn": "B1477",
+  "site_name": "Amrize Cement Inc.  (B1477)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-205769466220396589",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-01853",
+  "month": "2025-11",
+  "srn": "B1477",
+  "site_name": "Amrize Cement Inc.  (B1477)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3183111403210862441",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018505",
+  "month": "2025-12",
+  "srn": "B1477",
+  "site_name": "Amrize Cement Inc.  (B1477)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5024474875297774597",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018906",
+  "month": "2026-03",
+  "srn": "B1477",
+  "site_name": "Amrize Cement Inc.  (B1477)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5407138049543051187",
+  "status": "collected"
+ },
+ {
+  "record": "24899553",
+  "month": "2024-07",
+  "srn": "B1477",
+  "site_name": "Amrize Cement Inc.  (B1477)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2358858463938517489",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018318",
+  "month": "2025-10",
+  "srn": "P1616",
+  "site_name": "Paws\u2019d In Time Animal Cremation Services (P1616)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4742975932887932397",
+  "status": "already_had"
+ },
+ {
+  "record": "SVN-01879",
+  "month": "2026-01",
+  "srn": "P1616",
+  "site_name": "Paws\u2019d In Time Animal Cremation Services (P1616)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-811903713150716477",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018314",
+  "month": "2025-10",
+  "srn": "B2876",
+  "site_name": "Michigan Sugar Company, Croswell Factory (B2876)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5697422440205266765",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017484",
+  "month": "2025-07",
+  "srn": "B2876",
+  "site_name": "Michigan Sugar Company, Croswell Factory (B2876)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6705225107157156296",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017337",
+  "month": "2025-04",
+  "srn": "B2876",
+  "site_name": "Michigan Sugar Company, Croswell Factory (B2876)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1517309770599446170",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020145",
+  "month": "2026-11",
+  "srn": "B2876",
+  "site_name": "Michigan Sugar Company, Croswell Factory (B2876)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/516490086816124705",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020260",
+  "month": "2026-12",
+  "srn": "B2876",
+  "site_name": "Michigan Sugar Company, Croswell Factory (B2876)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4491159906159104170",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018471",
+  "month": "2025-12",
+  "srn": "B2876",
+  "site_name": "Michigan Sugar Company, Croswell Factory (B2876)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7120645506329996588",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017628",
+  "month": "2025-06",
+  "srn": "N3449",
+  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/781984175807630168",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018235",
+  "month": "2025-10",
+  "srn": "N3449",
+  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/9121862285914151740",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019153",
+  "month": "2026-05",
+  "srn": "N3449",
+  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1050410645757593763",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-020310",
+  "month": "2026-12",
+  "srn": "N3449",
+  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1160986687771705686",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019594",
+  "month": "2026-08",
+  "srn": "N3449",
+  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4314877353962450858",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017958",
+  "month": "2025-08",
+  "srn": "N3449",
+  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7101088547610056374",
+  "status": "already_had"
+ },
+ {
+  "record": "SVN-01802",
+  "month": "2025-08",
+  "srn": "B2362",
+  "site_name": "Carmeuse Lime & Stone Drummond Island (B2362)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6818595313357897999",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018216",
+  "month": "2025-10",
+  "srn": "B2362",
+  "site_name": "Carmeuse Lime & Stone Drummond Island (B2362)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2561152360059132012",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017807",
+  "month": "2025-07",
+  "srn": "N1722",
+  "site_name": "Biewer Sawmill Inc. (N1722)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1948426272979001029",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017996",
+  "month": "2025-09",
+  "srn": "N6035",
+  "site_name": "Delta Solid Waste Management Authority (N6035)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3879569475467673516",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018125",
+  "month": "2025-09",
+  "srn": "N6035",
+  "site_name": "Delta Solid Waste Management Authority (N6035)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8560971688071885027",
+  "status": "collected"
+ },
+ {
+  "record": "24899114",
+  "month": "2024-06",
+  "srn": "N6035",
+  "site_name": "Delta Solid Waste Management Authority (N6035)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5699747604258738232",
+  "status": "collected"
+ },
+ {
+  "record": "24902115",
+  "month": "2024-08",
+  "srn": "N6035",
+  "site_name": "Delta Solid Waste Management Authority (N6035)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8100311643698097400",
+  "status": "collected"
+ },
+ {
+  "record": "24901646",
+  "month": "2024-07",
+  "srn": "P1158",
+  "site_name": "Chevron SunRyz RNG LLC (P1158)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7342878138924017393",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018016",
+  "month": "2025-09",
+  "srn": "P1462",
+  "site_name": "D&K Ventures (P1462)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8470474614186708912",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-016947",
+  "month": "2025-02",
+  "srn": "B7061",
+  "site_name": "Gerdau MacSteel Monroe Mill (B7061)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8149778180841054511",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-01851",
+  "month": "2025-11",
+  "srn": "B7061",
+  "site_name": "Gerdau MacSteel Monroe Mill (B7061)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5525727562226646634",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018042",
+  "month": "2025-09",
+  "srn": "B7061",
+  "site_name": "Gerdau MacSteel Monroe Mill (B7061)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4699187768888745134",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017763",
+  "month": "2025-07",
+  "srn": "B7061",
+  "site_name": "Gerdau MacSteel Monroe Mill (B7061)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3906838536945452265",
+  "status": "collected"
+ },
+ {
+  "record": "24767704",
+  "month": "2024-09",
+  "srn": "B7061",
+  "site_name": "Gerdau MacSteel Monroe Mill (B7061)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5924229472420023297",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018172",
+  "month": "2025-09",
+  "srn": "N5677",
+  "site_name": "Lear Corporation dBa Eagle Ottawa (N5677)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2491470329352801514",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-016904",
+  "month": "2025-01",
+  "srn": "P1081",
+  "site_name": "Louis Padnos Iron & Metal (P1081)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1120051138006935705",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018567",
+  "month": "2026-01",
+  "srn": "P1081",
+  "site_name": "Louis Padnos Iron & Metal (P1081)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5685665995030497201",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-016898",
+  "month": "2025-01",
+  "srn": "N7554",
+  "site_name": "PHOENIX CREMATION SERVICES (N7554)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6571617858256478552",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019137",
+  "month": "2026-06",
+  "srn": "N6658",
+  "site_name": "ROSEVILLE CRUSHED LLC (N6658)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7649063273253538764",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017576",
+  "month": "2025-06",
+  "srn": "N6658",
+  "site_name": "ROSEVILLE CRUSHED LLC (N6658)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3562659862108453360",
+  "status": "already_had"
+ },
+ {
+  "record": "24375477",
+  "month": "2024-07",
+  "srn": "N6658",
+  "site_name": "ROSEVILLE CRUSHED LLC (N6658)",
+  "doc_url": null,
+  "status": "no_notice_file"
+ },
+ {
+  "record": "24899033",
+  "month": "2024-06",
+  "srn": "N6658",
+  "site_name": "ROSEVILLE CRUSHED LLC (N6658)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7731048029239488776",
   "status": "already_had"
  },
  {
@@ -1080,38 +1800,6 @@
   "status": "already_had"
  },
  {
-  "record": "SVN-01802",
-  "month": "2025-08",
-  "srn": "B2362",
-  "site_name": "Carmeuse Lime & Stone Drummond Island (B2362)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6818595313357897999",
-  "status": "already_had"
- },
- {
-  "record": "VN-018216",
-  "month": "2025-10",
-  "srn": "B2362",
-  "site_name": "Carmeuse Lime & Stone Drummond Island (B2362)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2561152360059132012",
-  "status": "already_had"
- },
- {
-  "record": "VN-016890",
-  "month": "2025-01",
-  "srn": "B1479",
-  "site_name": "Certainteed Ceilings Corporation (B1479)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4680809846547804531",
-  "status": "already_had"
- },
- {
-  "record": "24901646",
-  "month": "2024-07",
-  "srn": "P1158",
-  "site_name": "Chevron SunRyz RNG LLC (P1158)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7342878138924017393",
-  "status": "already_had"
- },
- {
   "record": "VN-017387",
   "month": "2025-05",
   "srn": "B1950",
@@ -1150,30 +1838,6 @@
   "site_name": "Cutting Edge Abrasive (N6647)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/9195960255998409386",
   "status": "already_had"
- },
- {
-  "record": "VN-018016",
-  "month": "2025-09",
-  "srn": "P1462",
-  "site_name": "D&K Ventures (P1462)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8470474614186708912",
-  "status": "already_had"
- },
- {
-  "record": "SVN-01848",
-  "month": "2025-10",
-  "srn": "N3955",
-  "site_name": "Daejin Advanced Materials (N3955)",
-  "doc_url": "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/-2742419571019603262/Documents#SVN-01848",
-  "status": "sent_not_posted"
- },
- {
-  "record": "VN-018177",
-  "month": "2025-10",
-  "srn": "N3955",
-  "site_name": "Daejin Advanced Materials (N3955)",
-  "doc_url": "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/-2742419571019603262/Documents#VN-018177",
-  "status": "sent_not_posted"
  },
  {
   "record": "VN-019781",
@@ -1344,14 +2008,6 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018172",
-  "month": "2025-09",
-  "srn": "N5677",
-  "site_name": "Lear Corporation dBa Eagle Ottawa (N5677)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2491470329352801514",
-  "status": "already_had"
- },
- {
   "record": "VN-019663",
   "month": "2026-08",
   "srn": "P0087",
@@ -1392,22 +2048,6 @@
   "status": "already_had"
  },
  {
-  "record": "VN-016904",
-  "month": "2025-01",
-  "srn": "P1081",
-  "site_name": "Louis Padnos Iron & Metal (P1081)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1120051138006935705",
-  "status": "already_had"
- },
- {
-  "record": "VN-018567",
-  "month": "2026-01",
-  "srn": "P1081",
-  "site_name": "Louis Padnos Iron & Metal (P1081)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5685665995030497201",
-  "status": "already_had"
- },
- {
   "record": "VN-018386",
   "month": "2025-11",
   "srn": "A7734",
@@ -1437,54 +2077,6 @@
   "srn": "N5455",
   "site_name": "Motus Integrated Technologies - Maplewood Facility (N5455)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/190159416109613518",
-  "status": "already_had"
- },
- {
-  "record": "VN-017628",
-  "month": "2025-06",
-  "srn": "N3449",
-  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/781984175807630168",
-  "status": "already_had"
- },
- {
-  "record": "VN-018235",
-  "month": "2025-10",
-  "srn": "N3449",
-  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/9121862285914151740",
-  "status": "already_had"
- },
- {
-  "record": "VN-019153",
-  "month": "2026-05",
-  "srn": "N3449",
-  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1050410645757593763",
-  "status": "already_had"
- },
- {
-  "record": "VN-020310",
-  "month": "2026-12",
-  "srn": "N3449",
-  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1160986687771705686",
-  "status": "already_had"
- },
- {
-  "record": "VN-019594",
-  "month": "2026-08",
-  "srn": "N3449",
-  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4314877353962450858",
-  "status": "already_had"
- },
- {
-  "record": "VN-017958",
-  "month": "2025-08",
-  "srn": "N3449",
-  "site_name": "MPD Ottawa Cutstock, LLC (N3449)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7101088547610056374",
   "status": "already_had"
  },
  {
@@ -1528,30 +2120,6 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018442",
-  "month": "2025-11",
-  "srn": "N0911",
-  "site_name": "Ottawa Forest Products, Inc. (N0911)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6897602721138118046",
-  "status": "already_had"
- },
- {
-  "record": "SVN-02070",
-  "month": "2026-10",
-  "srn": "N0911",
-  "site_name": "Ottawa Forest Products, Inc. (N0911)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/854533717871292488",
-  "status": "already_had"
- },
- {
-  "record": "SVN-01889",
-  "month": "2026-01",
-  "srn": "N0911",
-  "site_name": "Ottawa Forest Products, Inc. (N0911)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6887014688326387946",
-  "status": "already_had"
- },
- {
   "record": "VN-018289",
   "month": "2025-10",
   "srn": "P1621",
@@ -1568,35 +2136,11 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018318",
-  "month": "2025-10",
-  "srn": "P1616",
-  "site_name": "Paws\u2019d In Time Animal Cremation Services (P1616)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4742975932887932397",
-  "status": "already_had"
- },
- {
-  "record": "SVN-01879",
-  "month": "2026-01",
-  "srn": "P1616",
-  "site_name": "Paws\u2019d In Time Animal Cremation Services (P1616)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-811903713150716477",
-  "status": "already_had"
- },
- {
   "record": "VN-018389",
   "month": "2025-11",
   "srn": "N7306",
   "site_name": "Petoskey Plastics Incorporated (N7306)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3673118185776974786",
-  "status": "already_had"
- },
- {
-  "record": "VN-016898",
-  "month": "2025-01",
-  "srn": "N7554",
-  "site_name": "PHOENIX CREMATION SERVICES (N7554)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6571617858256478552",
   "status": "already_had"
  },
  {
@@ -1624,46 +2168,6 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018311",
-  "month": "2025-10",
-  "srn": "P1342",
-  "site_name": "Robbin Harsh Excavating, Inc. (P1342)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5866296128424276688",
-  "status": "already_had"
- },
- {
-  "record": "VN-019137",
-  "month": "2026-06",
-  "srn": "N6658",
-  "site_name": "ROSEVILLE CRUSHED LLC (N6658)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7649063273253538764",
-  "status": "already_had"
- },
- {
-  "record": "VN-017576",
-  "month": "2025-06",
-  "srn": "N6658",
-  "site_name": "ROSEVILLE CRUSHED LLC (N6658)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3562659862108453360",
-  "status": "already_had"
- },
- {
-  "record": "24375477",
-  "month": "2024-07",
-  "srn": "N6658",
-  "site_name": "ROSEVILLE CRUSHED LLC (N6658)",
-  "doc_url": null,
-  "status": "no_notice_file"
- },
- {
-  "record": "24899033",
-  "month": "2024-06",
-  "srn": "N6658",
-  "site_name": "ROSEVILLE CRUSHED LLC (N6658)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7731048029239488776",
-  "status": "already_had"
- },
- {
   "record": "VN-018201",
   "month": "2025-10",
   "srn": "P1379",
@@ -1680,19 +2184,19 @@
   "status": "already_had"
  },
  {
-  "record": "VN-016917",
-  "month": "2025-01",
-  "srn": "P1534",
-  "site_name": "Uplift'N LLC (P1534)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4606210983320194934",
-  "status": "already_had"
- },
- {
   "record": "VN-018267",
   "month": "2025-10",
   "srn": "P0443",
   "site_name": "Yeager Paving Materials, LLC (P0443)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7364421934464456289",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017067",
+  "month": "2025-02",
+  "srn": "B6455",
+  "site_name": "Primat Curtis (B6455)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7462003502824918313",
   "status": "already_had"
  },
  {
@@ -1720,28 +2224,36 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017067",
+  "record": "VN-017037",
   "month": "2025-02",
-  "srn": "B6455",
-  "site_name": "Primat Curtis (B6455)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7462003502824918313",
-  "status": "already_had"
+  "srn": "B7205",
+  "site_name": "Knauf Insulation, Inc. (B7205)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6543755030596975777",
+  "status": "collected"
  },
  {
-  "record": "VN-017144",
-  "month": "2025-03",
-  "srn": "B5644",
-  "site_name": "Americhem of Michigan, Inc. (B5644)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2895686756891797799",
-  "status": "already_had"
+  "record": "VN-020043",
+  "month": "2026-10",
+  "srn": "B7205",
+  "site_name": "Knauf Insulation, Inc. (B7205)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7390743426359651640",
+  "status": "collected"
  },
  {
-  "record": "VN-017106",
+  "record": "VN-017093",
   "month": "2025-03",
-  "srn": "M4798",
-  "site_name": "Pro V Enterprises (M4798)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8409432531022150005",
-  "status": "already_had"
+  "srn": "B7205",
+  "site_name": "Knauf Insulation, Inc. (B7205)",
+  "doc_url": null,
+  "status": "no_notice_file"
+ },
+ {
+  "record": "24898765",
+  "month": "2024-06",
+  "srn": "B7205",
+  "site_name": "Knauf Insulation, Inc. (B7205)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7353981074166208061",
+  "status": "collected"
  },
  {
   "record": "SVN-01962",
@@ -1757,6 +2269,30 @@
   "srn": "N0917",
   "site_name": "SprayTek Inc (N0917)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6209448442861666736",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017118",
+  "month": "2025-03",
+  "srn": "N1504",
+  "site_name": "Arbor Hills Energy, LLC (N1504)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2318703040130851971",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017240",
+  "month": "2025-08",
+  "srn": "N1504",
+  "site_name": "Arbor Hills Energy, LLC (N1504)",
+  "doc_url": null,
+  "status": "no_notice_file"
+ },
+ {
+  "record": "VN-017106",
+  "month": "2025-03",
+  "srn": "M4798",
+  "site_name": "Pro V Enterprises (M4798)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8409432531022150005",
   "status": "already_had"
  },
  {
@@ -1776,6 +2312,142 @@
   "status": "already_had"
  },
  {
+  "record": "VN-017143",
+  "month": "2025-03",
+  "srn": "N3862",
+  "site_name": "Wexford County Landfill (N3862)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1792203002554297877",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017144",
+  "month": "2025-03",
+  "srn": "B5644",
+  "site_name": "Americhem of Michigan, Inc. (B5644)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2895686756891797799",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019089",
+  "month": "2026-08",
+  "srn": "M4734",
+  "site_name": "Ford Motor Co Auto Transmission New Product Center (M4734)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8448436419511797193",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017320",
+  "month": "2025-04",
+  "srn": "M4734",
+  "site_name": "Ford Motor Co Auto Transmission New Product Center (M4734)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5872198720256519798",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020098",
+  "month": "2026-11",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8918228708154939667",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017306",
+  "month": "2025-04",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8593820691395355377",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-01679",
+  "month": "2025-01",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8053977403160307384",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-01817",
+  "month": "2025-09",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3742137615763662563",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-01738",
+  "month": "2025-05",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1448480653678296896",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018013",
+  "month": "2025-09",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1171169840700479928",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018911",
+  "month": "2026-03",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1197362926713790477",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017125",
+  "month": "2025-03",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2465885925129921394",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018519",
+  "month": "2025-12",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7231326006349926536",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017705",
+  "month": "2025-07",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8512072100712562558",
+  "status": "collected"
+ },
+ {
+  "record": "24899280",
+  "month": "2024-06",
+  "srn": "B1493",
+  "site_name": "Michigan Sugar Company - Bay City (B1493)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5657744535523952051",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017233",
+  "month": "2025-04",
+  "srn": "N5345",
+  "site_name": "R & P Restoration & Paint (N5345)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/987888013189101588",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017216",
+  "month": "2025-04",
+  "srn": "N7683",
+  "site_name": "FPT SCHLAFER LLC (N7683)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1913180867537042389",
+  "status": "already_had"
+ },
+ {
   "record": "VN-017248",
   "month": "2025-04",
   "srn": "N5706",
@@ -1792,12 +2464,84 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017216",
+  "record": "VN-017709",
+  "month": "2025-07",
+  "srn": "B2816",
+  "site_name": "DTE Electric Company - Monroe Power Plant (B2816)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6011941145561719848",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018041",
+  "month": "2025-09",
+  "srn": "B2816",
+  "site_name": "DTE Electric Company - Monroe Power Plant (B2816)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5782025164968517160",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017316",
   "month": "2025-04",
-  "srn": "N7683",
-  "site_name": "FPT SCHLAFER LLC (N7683)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1913180867537042389",
-  "status": "already_had"
+  "srn": "B2816",
+  "site_name": "DTE Electric Company - Monroe Power Plant (B2816)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4857778792191028079",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018905",
+  "month": "2026-03",
+  "srn": "B2816",
+  "site_name": "DTE Electric Company - Monroe Power Plant (B2816)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2009966578543293072",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018014",
+  "month": "2025-09",
+  "srn": "B2816",
+  "site_name": "DTE Electric Company - Monroe Power Plant (B2816)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5254655908004203735",
+  "status": "collected"
+ },
+ {
+  "record": "24900633",
+  "month": "2024-07",
+  "srn": "B2816",
+  "site_name": "DTE Electric Company - Monroe Power Plant (B2816)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-605343520461163051",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017229",
+  "month": "2025-04",
+  "srn": "K2131",
+  "site_name": "Western Michigan University (K2131)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4823395922788862301",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017259",
+  "month": "2025-04",
+  "srn": "N6996",
+  "site_name": "POET Biorefining - Caro, LLC (N6996)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2225289341643986424",
+  "status": "collected"
+ },
+ {
+  "record": "VN-016900",
+  "month": "2025-01",
+  "srn": "N6996",
+  "site_name": "POET Biorefining - Caro, LLC (N6996)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3307882741160412398",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019905",
+  "month": "2026-09",
+  "srn": "N6996",
+  "site_name": "POET Biorefining - Caro, LLC (N6996)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8639125857330272098",
+  "status": "collected"
  },
  {
   "record": "VN-017344",
@@ -1806,6 +2550,22 @@
   "site_name": "KIRCHHOFF Van-Rob Tecumseh (N1662)",
   "doc_url": "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/-814074157528993614/Documents#VN-017344",
   "status": "sent_not_posted"
+ },
+ {
+  "record": "VN-017273",
+  "month": "2025-04",
+  "srn": "A6220",
+  "site_name": "Intertape Polymer Group (A6220)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6868919591813600525",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019702",
+  "month": "2026-08",
+  "srn": "A6220",
+  "site_name": "Intertape Polymer Group (A6220)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1295742134595161446",
+  "status": "collected"
  },
  {
   "record": "SVN-02073",
@@ -1832,36 +2592,12 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017233",
+  "record": "VN-017325",
   "month": "2025-04",
-  "srn": "N5345",
-  "site_name": "R & P Restoration & Paint (N5345)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/987888013189101588",
-  "status": "already_had"
- },
- {
-  "record": "VN-017461",
-  "month": "2025-05",
-  "srn": "B1989",
-  "site_name": "Advanced Micronutrient Products, Inc. (B1989)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7426520453135374545",
-  "status": "already_had"
- },
- {
-  "record": "VN-017436",
-  "month": "2025-05",
-  "srn": "A1614",
-  "site_name": "Barnes Aerospace (A1614)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7845277409959939385",
-  "status": "already_had"
- },
- {
-  "record": "VN-017421",
-  "month": "2025-05",
-  "srn": "N5545",
-  "site_name": "Croswell Light and Power Department (N5545)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4976699481509217761",
-  "status": "already_had"
+  "srn": "N2586",
+  "site_name": "Holland BPW, 48th Street Peaking Station (N2586)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3480872630068761517",
+  "status": "collected"
  },
  {
   "record": "VN-017383",
@@ -1872,11 +2608,51 @@
   "status": "already_had"
  },
  {
+  "record": "VN-017406",
+  "month": "2025-05",
+  "srn": "P0844",
+  "site_name": "MSV Construction, Inc. (P0844)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7031639023291820654",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017417",
+  "month": "2025-05",
+  "srn": "A2416",
+  "site_name": "UFP Technologies (A2416)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1803284910314404686",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017458",
+  "month": "2025-05",
+  "srn": "P1328",
+  "site_name": "Uniband USA LLC (P1328)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5929729316190435953",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017422",
+  "month": "2025-05",
+  "srn": "B6636",
+  "site_name": "Consumers Energy - Ray Compressor Station (B6636)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4581918823774309721",
+  "status": "collected"
+ },
+ {
   "record": "VN-017450",
   "month": "2025-05",
   "srn": "P0457",
   "site_name": "Hicks Plastics Company LLC (P0457)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7115043428174341723",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017461",
+  "month": "2025-05",
+  "srn": "B1989",
+  "site_name": "Advanced Micronutrient Products, Inc. (B1989)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7426520453135374545",
   "status": "already_had"
  },
  {
@@ -1904,11 +2680,131 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017406",
+  "record": "VN-017436",
   "month": "2025-05",
-  "srn": "P0844",
-  "site_name": "MSV Construction, Inc. (P0844)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7031639023291820654",
+  "srn": "A1614",
+  "site_name": "Barnes Aerospace (A1614)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7845277409959939385",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017437",
+  "month": "2025-05",
+  "srn": "N0034",
+  "site_name": "Molded Plastic Industries, Inc. (N0034)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5931354621457380596",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-01795",
+  "month": "2025-08",
+  "srn": "N0034",
+  "site_name": "Molded Plastic Industries, Inc. (N0034)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5128021404806148407",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017922",
+  "month": "2025-09",
+  "srn": "N0034",
+  "site_name": "Molded Plastic Industries, Inc. (N0034)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8282958958066458006",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019565",
+  "month": "2026-09",
+  "srn": "N0034",
+  "site_name": "Molded Plastic Industries, Inc. (N0034)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/723309406587016183",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-016976",
+  "month": "2025-01",
+  "srn": "N0034",
+  "site_name": "Molded Plastic Industries, Inc. (N0034)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1623138851230677990",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-01743",
+  "month": "2025-05",
+  "srn": "N0034",
+  "site_name": "Molded Plastic Industries, Inc. (N0034)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4168960842767281412",
+  "status": "duplicate"
+ },
+ {
+  "record": "24443927",
+  "month": "2024-08",
+  "srn": "N0034",
+  "site_name": "Molded Plastic Industries, Inc. (N0034)",
+  "doc_url": null,
+  "status": "no_notice_file"
+ },
+ {
+  "record": "24900389",
+  "month": "2024-07",
+  "srn": "N0034",
+  "site_name": "Molded Plastic Industries, Inc. (N0034)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3662907991178316429",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-02052",
+  "month": "2026-10",
+  "srn": "N2430",
+  "site_name": "Great Lakes Composite, LLC (N2430)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8215715263405396271",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017492",
+  "month": "2025-06",
+  "srn": "N2430",
+  "site_name": "Great Lakes Composite, LLC (N2430)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6692500693452637711",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017423",
+  "month": "2025-06",
+  "srn": "N2430",
+  "site_name": "Great Lakes Composite, LLC (N2430)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3318010365835926162",
+  "status": "duplicate"
+ },
+ {
+  "record": "VN-018242",
+  "month": "2025-10",
+  "srn": "N2430",
+  "site_name": "Great Lakes Composite, LLC (N2430)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3164739103548369997",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019381",
+  "month": "2026-08",
+  "srn": "N2430",
+  "site_name": "Great Lakes Composite, LLC (N2430)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1041599101501056740",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-01796",
+  "month": "2025-08",
+  "srn": "N2430",
+  "site_name": "Great Lakes Composite, LLC (N2430)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4229601686398568224",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017421",
+  "month": "2025-05",
+  "srn": "N5545",
+  "site_name": "Croswell Light and Power Department (N5545)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4976699481509217761",
   "status": "already_had"
  },
  {
@@ -1920,35 +2816,19 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017417",
-  "month": "2025-05",
-  "srn": "A2416",
-  "site_name": "UFP Technologies (A2416)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1803284910314404686",
-  "status": "already_had"
- },
- {
-  "record": "VN-017458",
-  "month": "2025-05",
-  "srn": "P1328",
-  "site_name": "Uniband USA LLC (P1328)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5929729316190435953",
-  "status": "already_had"
- },
- {
-  "record": "VN-017520",
+  "record": "VN-017539",
   "month": "2025-06",
-  "srn": "N6707",
-  "site_name": "Asahi Kasei Plastics North America, inc. (N6707)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7151270608708754233",
+  "srn": "N7416",
+  "site_name": "Green Polymeric Materials, Inc (N7416)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4259633119972821857",
   "status": "already_had"
  },
  {
-  "record": "VN-017424",
-  "month": "2025-05",
-  "srn": "P1074",
-  "site_name": "Base Sand & Gravel LLC (P1074)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/61157939231352962",
+  "record": "VN-017516",
+  "month": "2025-06",
+  "srn": "N6791",
+  "site_name": "Grand Rapids Chair Company (N6791)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4527315260786734060",
   "status": "already_had"
  },
  {
@@ -1965,38 +2845,6 @@
   "srn": "N2283",
   "site_name": "BDGN - dba American Autocoat (N2283)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6804257128960524276",
-  "status": "already_had"
- },
- {
-  "record": "VN-017477",
-  "month": "2025-06",
-  "srn": "N5716",
-  "site_name": "Excel Pattern and Tool (N5716)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3105143598409704680",
-  "status": "already_had"
- },
- {
-  "record": "SVN-01797",
-  "month": "2025-08",
-  "srn": "N5716",
-  "site_name": "Excel Pattern and Tool (N5716)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4870908900433072329",
-  "status": "already_had"
- },
- {
-  "record": "VN-017516",
-  "month": "2025-06",
-  "srn": "N6791",
-  "site_name": "Grand Rapids Chair Company (N6791)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4527315260786734060",
-  "status": "already_had"
- },
- {
-  "record": "VN-017539",
-  "month": "2025-06",
-  "srn": "N7416",
-  "site_name": "Green Polymeric Materials, Inc (N7416)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4259633119972821857",
   "status": "already_had"
  },
  {
@@ -2024,27 +2872,11 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017762",
-  "month": "2025-07",
-  "srn": "N6646",
-  "site_name": "Owosso Graphic Arts, Inc (N6646)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4628032959102977256",
-  "status": "already_had"
- },
- {
-  "record": "VN-017478",
+  "record": "VN-017520",
   "month": "2025-06",
-  "srn": "N6646",
-  "site_name": "Owosso Graphic Arts, Inc (N6646)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8175257136553345084",
-  "status": "already_had"
- },
- {
-  "record": "VN-017209",
-  "month": "2025-06",
-  "srn": "N1726",
-  "site_name": "Peter-Lacke USA (N1726)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4851447487346280693",
+  "srn": "N6707",
+  "site_name": "Asahi Kasei Plastics North America, inc. (N6707)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7151270608708754233",
   "status": "already_had"
  },
  {
@@ -2056,20 +2888,20 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017449",
-  "month": "2025-05",
-  "srn": "P1039",
-  "site_name": "Slobodnik Gravel & Excavating, LLC (P1039)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8136481918117980225",
-  "status": "already_had"
+  "record": "VN-018783",
+  "month": "2026-03",
+  "srn": "N1966",
+  "site_name": "Michigan Automotive Compressor Inc. (N1966)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8680130790844771486",
+  "status": "collected"
  },
  {
-  "record": "VN-017546",
+  "record": "VN-017561",
   "month": "2025-06",
-  "srn": "P1439",
-  "site_name": "Smith Construction (P1439)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-988518743282114886",
-  "status": "already_had"
+  "srn": "N1966",
+  "site_name": "Michigan Automotive Compressor Inc. (N1966)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3452793075619545924",
+  "status": "collected"
  },
  {
   "record": "SVN-01794",
@@ -2096,11 +2928,115 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017487",
+  "record": "VN-017477",
+  "month": "2025-06",
+  "srn": "N5716",
+  "site_name": "Excel Pattern and Tool (N5716)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3105143598409704680",
+  "status": "already_had"
+ },
+ {
+  "record": "SVN-01797",
+  "month": "2025-08",
+  "srn": "N5716",
+  "site_name": "Excel Pattern and Tool (N5716)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4870908900433072329",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017762",
   "month": "2025-07",
-  "srn": "N7359",
-  "site_name": "Aevitas Specialty Services Corp (N7359)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4799012401383397542",
+  "srn": "N6646",
+  "site_name": "Owosso Graphic Arts, Inc (N6646)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4628032959102977256",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017478",
+  "month": "2025-06",
+  "srn": "N6646",
+  "site_name": "Owosso Graphic Arts, Inc (N6646)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8175257136553345084",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017424",
+  "month": "2025-05",
+  "srn": "P1074",
+  "site_name": "Base Sand & Gravel LLC (P1074)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/61157939231352962",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017449",
+  "month": "2025-05",
+  "srn": "P1039",
+  "site_name": "Slobodnik Gravel & Excavating, LLC (P1039)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8136481918117980225",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017546",
+  "month": "2025-06",
+  "srn": "P1439",
+  "site_name": "Smith Construction (P1439)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-988518743282114886",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017209",
+  "month": "2025-06",
+  "srn": "N1726",
+  "site_name": "Peter-Lacke USA (N1726)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4851447487346280693",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017677",
+  "month": "2025-07",
+  "srn": "B6480",
+  "site_name": "DTE Gas Company  - Columbus Compressor Station (B6480)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3265753260271016834",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019614",
+  "month": "2026-08",
+  "srn": "B6480",
+  "site_name": "DTE Gas Company  - Columbus Compressor Station (B6480)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2763168048683772902",
+  "status": "collected"
+ },
+ {
+  "record": "24901483",
+  "month": "2024-07",
+  "srn": "B6480",
+  "site_name": "DTE Gas Company  - Columbus Compressor Station (B6480)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6936976253538850304",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017780",
+  "month": "2025-07",
+  "srn": "P1407",
+  "site_name": "Roseville Crushed, LLC (P1407)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6685126209085781947",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018073",
+  "month": "2025-09",
+  "srn": "P1407",
+  "site_name": "Roseville Crushed, LLC (P1407)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6760281835730722488",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017533",
+  "month": "2025-07",
+  "srn": "N2664",
+  "site_name": "Pioneer Cabinetry, Inc. (N2664)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8261948060350215102",
   "status": "already_had"
  },
  {
@@ -2120,22 +3056,6 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017766",
-  "month": "2025-07",
-  "srn": null,
-  "site_name": "CS-0CW7-81XD-1BC6",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1563136709936572262",
-  "status": "no_egle_id"
- },
- {
-  "record": "VN-017771",
-  "month": "2025-07",
-  "srn": "N1925",
-  "site_name": "Homestead Tool, Inc.  (N1925)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-167747425201841352",
-  "status": "already_had"
- },
- {
   "record": "VN-019419",
   "month": "2026-07",
   "srn": "P1522",
@@ -2152,84 +3072,12 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017769",
+  "record": "VN-017671",
   "month": "2025-07",
-  "srn": "P1318",
-  "site_name": "Layline Oil & Gas LLC (P1318)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3624154685387861219",
-  "status": "already_had"
- },
- {
-  "record": "24899762",
-  "month": "2024-06",
-  "srn": "P1318",
-  "site_name": "Layline Oil & Gas LLC (P1318)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1332431452309311130",
-  "status": "already_had"
- },
- {
-  "record": "24899756",
-  "month": "2024-06",
-  "srn": "P1318",
-  "site_name": "Layline Oil & Gas LLC (P1318)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3345179200945353422",
-  "status": "other_facility"
- },
- {
-  "record": "VN-017788",
-  "month": "2025-07",
-  "srn": "N1350",
-  "site_name": "Map Mechanical (N1350)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1754059733928686155",
-  "status": "already_had"
- },
- {
-  "record": "VN-017615",
-  "month": "2025-07",
-  "srn": null,
-  "site_name": "Murphy's Bits, Inc.",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3213248766707482989",
-  "status": "no_egle_id"
- },
- {
-  "record": "VN-017533",
-  "month": "2025-07",
-  "srn": "N2664",
-  "site_name": "Pioneer Cabinetry, Inc. (N2664)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8261948060350215102",
-  "status": "already_had"
- },
- {
-  "record": "VN-017780",
-  "month": "2025-07",
-  "srn": "P1407",
-  "site_name": "Roseville Crushed, LLC (P1407)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6685126209085781947",
-  "status": "already_had"
- },
- {
-  "record": "VN-018073",
-  "month": "2025-09",
-  "srn": "P1407",
-  "site_name": "Roseville Crushed, LLC (P1407)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6760281835730722488",
-  "status": "already_had"
- },
- {
-  "record": "VN-017613",
-  "month": "2025-06",
-  "srn": "B1633",
-  "site_name": "Sensient Flavors, Inc. (B1633)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-441234370316180054",
-  "status": "already_had"
- },
- {
-  "record": "VN-017665",
-  "month": "2025-07",
-  "srn": "P1450",
-  "site_name": "Stanek Rack Company (P1450)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7520707281960165799",
-  "status": "already_had"
+  "srn": "N7374",
+  "site_name": "Lacks Enterprises Inc. (N7374)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8776797762601321744",
+  "status": "collected"
  },
  {
   "record": "VN-018713",
@@ -2272,43 +3120,163 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017825",
-  "month": "2025-08",
-  "srn": "B4350",
-  "site_name": "Astech Inc. (B4350)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2932331402282901034",
+  "record": "VN-017613",
+  "month": "2025-06",
+  "srn": "B1633",
+  "site_name": "Sensient Flavors, Inc. (B1633)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-441234370316180054",
   "status": "already_had"
  },
  {
-  "record": "VN-017797",
-  "month": "2025-08",
-  "srn": "B4134",
-  "site_name": "Cadillac Asphalt, LLC, Troy (B4134)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7285452721971104759",
+  "record": "VN-017668",
+  "month": "2025-07",
+  "srn": "B4885",
+  "site_name": "Tilden Mining Company  LC (B4885)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4616846319796593094",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017771",
+  "month": "2025-07",
+  "srn": "N1925",
+  "site_name": "Homestead Tool, Inc.  (N1925)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-167747425201841352",
   "status": "already_had"
  },
  {
-  "record": "VN-017854",
-  "month": "2025-08",
+  "record": "VN-017788",
+  "month": "2025-07",
+  "srn": "N1350",
+  "site_name": "Map Mechanical (N1350)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1754059733928686155",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019103",
+  "month": "2026-05",
+  "srn": "B1559",
+  "site_name": "St Marys Cement U.S. LLC, Charlevoix Plant (B1559)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-9120638381068421122",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019383",
+  "month": "2026-06",
+  "srn": "B1559",
+  "site_name": "St Marys Cement U.S. LLC, Charlevoix Plant (B1559)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7646527262425708015",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018329",
+  "month": "2025-10",
+  "srn": "B1559",
+  "site_name": "St Marys Cement U.S. LLC, Charlevoix Plant (B1559)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2823431407619781898",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020099",
+  "month": "2026-11",
+  "srn": "B1559",
+  "site_name": "St Marys Cement U.S. LLC, Charlevoix Plant (B1559)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2445128062406734467",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017768",
+  "month": "2025-07",
+  "srn": "B1559",
+  "site_name": "St Marys Cement U.S. LLC, Charlevoix Plant (B1559)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3670331255330477539",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018903",
+  "month": "2026-03",
+  "srn": "B1559",
+  "site_name": "St Marys Cement U.S. LLC, Charlevoix Plant (B1559)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4480122317573884455",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018623",
+  "month": "2026-01",
+  "srn": "B1559",
+  "site_name": "St Marys Cement U.S. LLC, Charlevoix Plant (B1559)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7329160751288783767",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017689",
+  "month": "2025-07",
+  "srn": "N2388",
+  "site_name": "Grayling Generating Station Ltd Partner (N2388)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-384155980708081756",
+  "status": "collected"
+ },
+ {
+  "record": "24793943",
+  "month": "2024-11",
+  "srn": "N2388",
+  "site_name": "Grayling Generating Station Ltd Partner (N2388)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-9175017029073151162",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017769",
+  "month": "2025-07",
+  "srn": "P1318",
+  "site_name": "Layline Oil & Gas LLC (P1318)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3624154685387861219",
+  "status": "already_had"
+ },
+ {
+  "record": "24899762",
+  "month": "2024-06",
+  "srn": "P1318",
+  "site_name": "Layline Oil & Gas LLC (P1318)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1332431452309311130",
+  "status": "already_had"
+ },
+ {
+  "record": "24899756",
+  "month": "2024-06",
+  "srn": "P1318",
+  "site_name": "Layline Oil & Gas LLC (P1318)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3345179200945353422",
+  "status": "other_facility"
+ },
+ {
+  "record": "VN-017487",
+  "month": "2025-07",
+  "srn": "N7359",
+  "site_name": "Aevitas Specialty Services Corp (N7359)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4799012401383397542",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017766",
+  "month": "2025-07",
   "srn": null,
-  "site_name": "Epoufette Bayview Inn",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4585908729925799056",
+  "site_name": "CS-0CW7-81XD-1BC6",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1563136709936572262",
   "status": "no_egle_id"
  },
  {
-  "record": "VN-017819",
-  "month": "2025-08",
-  "srn": "N7801",
-  "site_name": "Great Lakes Mineral (N7801)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6128960244902492323",
-  "status": "already_had"
+  "record": "VN-017615",
+  "month": "2025-07",
+  "srn": null,
+  "site_name": "Murphy's Bits, Inc.",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3213248766707482989",
+  "status": "no_egle_id"
  },
  {
-  "record": "VN-017830",
-  "month": "2025-08",
-  "srn": "N6933",
-  "site_name": "Holland Alloys Inc (N6933)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8290865048636684138",
+  "record": "VN-017665",
+  "month": "2025-07",
+  "srn": "P1450",
+  "site_name": "Stanek Rack Company (P1450)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7520707281960165799",
   "status": "already_had"
  },
  {
@@ -2320,27 +3288,19 @@
   "status": "already_had"
  },
  {
-  "record": "VN-019912",
-  "month": "2026-09",
-  "srn": "P1199",
-  "site_name": "Magna Electric Vehicle Structures- Michigan (P1199)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5779044041048521445",
-  "status": "already_had"
- },
- {
-  "record": "VN-017917",
+  "record": "VN-017865",
   "month": "2025-08",
-  "srn": "P1199",
-  "site_name": "Magna Electric Vehicle Structures- Michigan (P1199)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5747020407635397015",
-  "status": "already_had"
+  "srn": "B1548",
+  "site_name": "Post Foods (B1548)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1394925822580120338",
+  "status": "collected"
  },
  {
-  "record": "VN-017726",
-  "month": "2025-07",
-  "srn": "P1577",
-  "site_name": "Padnos Recycling- Dowagiac (P1577)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8663467302005412201",
+  "record": "VN-017830",
+  "month": "2025-08",
+  "srn": "N6933",
+  "site_name": "Holland Alloys Inc (N6933)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8290865048636684138",
   "status": "already_had"
  },
  {
@@ -2349,6 +3309,22 @@
   "srn": "N8192",
   "site_name": "Request Foods, Inc. (N8192)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7455602864326837949",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017885",
+  "month": "2025-08",
+  "srn": "P0249",
+  "site_name": "WALTERS-DIMMICK PETROLEUM INC (P0249)",
+  "doc_url": "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/7347107038373669977/Documents#VN-017885",
+  "status": "sent_not_posted"
+ },
+ {
+  "record": "VN-017726",
+  "month": "2025-07",
+  "srn": "P1577",
+  "site_name": "Padnos Recycling- Dowagiac (P1577)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8663467302005412201",
   "status": "already_had"
  },
  {
@@ -2368,12 +3344,100 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017885",
+  "record": "VN-017797",
   "month": "2025-08",
-  "srn": "P0249",
-  "site_name": "WALTERS-DIMMICK PETROLEUM INC (P0249)",
-  "doc_url": "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/7347107038373669977/Documents#VN-017885",
-  "status": "sent_not_posted"
+  "srn": "B4134",
+  "site_name": "Cadillac Asphalt, LLC, Troy (B4134)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7285452721971104759",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017825",
+  "month": "2025-08",
+  "srn": "B4350",
+  "site_name": "Astech Inc. (B4350)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2932331402282901034",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019912",
+  "month": "2026-09",
+  "srn": "P1199",
+  "site_name": "Magna Electric Vehicle Structures- Michigan (P1199)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5779044041048521445",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017917",
+  "month": "2025-08",
+  "srn": "P1199",
+  "site_name": "Magna Electric Vehicle Structures- Michigan (P1199)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5747020407635397015",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017819",
+  "month": "2025-08",
+  "srn": "N7801",
+  "site_name": "Great Lakes Mineral (N7801)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6128960244902492323",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017854",
+  "month": "2025-08",
+  "srn": null,
+  "site_name": "Epoufette Bayview Inn",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4585908729925799056",
+  "status": "no_egle_id"
+ },
+ {
+  "record": "VN-017829",
+  "month": "2025-09",
+  "srn": "P1431",
+  "site_name": "Johnson & Sons Excavating, Inc. (P1431)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6594098446430930556",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018175",
+  "month": "2025-09",
+  "srn": "P0383",
+  "site_name": "Gerald R. Ford International Airport Authority (P0383)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/569960982060008137",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018083",
+  "month": "2025-09",
+  "srn": "B6138",
+  "site_name": "Plastic Plate, Inc. (B6138)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8592139238153711864",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-020059",
+  "month": "2026-09",
+  "srn": "B2881",
+  "site_name": "US Energy Distribution LLC - Novi Terminal (B2881)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1312553287133226162",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018153",
+  "month": "2025-09",
+  "srn": "B2881",
+  "site_name": "US Energy Distribution LLC - Novi Terminal (B2881)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7715356948443513533",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017847",
+  "month": "2025-09",
+  "srn": "P0198",
+  "site_name": "Michigan Paving and Materials (P0198)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2975168439932393626",
+  "status": "already_had"
  },
  {
   "record": "VN-018135",
@@ -2392,62 +3456,6 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017992",
-  "month": "2025-09",
-  "srn": "P1383",
-  "site_name": "Bulk Guys LLC (P1383)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7135673498047049838",
-  "status": "already_had"
- },
- {
-  "record": "SVN-02021",
-  "month": "2026-08",
-  "srn": "P1383",
-  "site_name": "Bulk Guys LLC (P1383)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1741759351460076617",
-  "status": "already_had"
- },
- {
-  "record": "VN-018103",
-  "month": "2025-09",
-  "srn": "N0989",
-  "site_name": "Cadillac Asphalt - Shelby Plant (N0989)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2605586031831715466",
-  "status": "already_had"
- },
- {
-  "record": "VN-017943",
-  "month": "2025-08",
-  "srn": "B7099",
-  "site_name": "Connor AGA Sports Flooring, LLC (B7099)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4084439214473030321",
-  "status": "already_had"
- },
- {
-  "record": "VN-018175",
-  "month": "2025-09",
-  "srn": "P0383",
-  "site_name": "Gerald R. Ford International Airport Authority (P0383)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/569960982060008137",
-  "status": "already_had"
- },
- {
-  "record": "VN-017829",
-  "month": "2025-09",
-  "srn": "P1431",
-  "site_name": "Johnson & Sons Excavating, Inc. (P1431)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6594098446430930556",
-  "status": "already_had"
- },
- {
-  "record": "VN-017847",
-  "month": "2025-09",
-  "srn": "P0198",
-  "site_name": "Michigan Paving and Materials (P0198)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2975168439932393626",
-  "status": "already_had"
- },
- {
   "record": "VN-018115",
   "month": "2025-09",
   "srn": "A5948",
@@ -2456,27 +3464,11 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018004",
-  "month": "2025-09",
-  "srn": "N2702",
-  "site_name": "ORAFOL Americas Inc. (N2702)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5897379234103290357",
-  "status": "already_had"
- },
- {
-  "record": "VN-019857",
-  "month": "2026-09",
-  "srn": "N2702",
-  "site_name": "ORAFOL Americas Inc. (N2702)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7477382769895537186",
-  "status": "already_had"
- },
- {
-  "record": "VN-018083",
-  "month": "2025-09",
-  "srn": "B6138",
-  "site_name": "Plastic Plate, Inc. (B6138)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8592139238153711864",
+  "record": "VN-017942",
+  "month": "2025-08",
+  "srn": "B4303",
+  "site_name": "Solstice Advanced Materials US, Inc. (B4303)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/9177900455441912826",
   "status": "already_had"
  },
  {
@@ -2496,12 +3488,76 @@
   "status": "already_had"
  },
  {
-  "record": "VN-017942",
+  "record": "VN-018027",
+  "month": "2025-09",
+  "srn": "B3692",
+  "site_name": "Packaging Corporation of America - Filer City Mill (B3692)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2834406911120587220",
+  "status": "collected"
+ },
+ {
+  "record": "VN-017943",
   "month": "2025-08",
-  "srn": "B4303",
-  "site_name": "Solstice Advanced Materials US, Inc. (B4303)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/9177900455441912826",
+  "srn": "B7099",
+  "site_name": "Connor AGA Sports Flooring, LLC (B7099)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4084439214473030321",
   "status": "already_had"
+ },
+ {
+  "record": "VN-017992",
+  "month": "2025-09",
+  "srn": "P1383",
+  "site_name": "Bulk Guys LLC (P1383)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7135673498047049838",
+  "status": "already_had"
+ },
+ {
+  "record": "SVN-02021",
+  "month": "2026-08",
+  "srn": "P1383",
+  "site_name": "Bulk Guys LLC (P1383)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1741759351460076617",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018117",
+  "month": "2025-09",
+  "srn": "A0884",
+  "site_name": "Billerud Escanaba LLC (A0884)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/9110006684505601442",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018103",
+  "month": "2025-09",
+  "srn": "N0989",
+  "site_name": "Cadillac Asphalt - Shelby Plant (N0989)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2605586031831715466",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018004",
+  "month": "2025-09",
+  "srn": "N2702",
+  "site_name": "ORAFOL Americas Inc. (N2702)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5897379234103290357",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019857",
+  "month": "2026-09",
+  "srn": "N2702",
+  "site_name": "ORAFOL Americas Inc. (N2702)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7477382769895537186",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018110",
+  "month": "2025-09",
+  "srn": "N2689",
+  "site_name": "Vienna Junction Landfill (N2689)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7786660019663967241",
+  "status": "collected"
  },
  {
   "record": "VN-019353",
@@ -2520,20 +3576,252 @@
   "status": "already_had"
  },
  {
-  "record": "VN-020059",
+  "record": "VN-018128",
+  "month": "2025-12",
+  "srn": "A1641",
+  "site_name": "General Motors Lansing Grand River Assembly (A1641)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8981111792568616150",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018126",
+  "month": "2025-09",
+  "srn": "B6527",
+  "site_name": "Midland Cogeneration Venture (B6527)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6870473631163805162",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018028",
+  "month": "2025-09",
+  "srn": "A0023",
+  "site_name": "Otsego Paper Inc. (A0023)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2316425269706945623",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019836",
   "month": "2026-09",
-  "srn": "B2881",
-  "site_name": "US Energy Distribution LLC - Novi Terminal (B2881)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1312553287133226162",
+  "srn": "A0023",
+  "site_name": "Otsego Paper Inc. (A0023)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2929688644810426203",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018636",
+  "month": "2026-01",
+  "srn": "A9831",
+  "site_name": "Marathon Petroleum Company LP (A9831)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4523714348163139127",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018369",
+  "month": "2025-11",
+  "srn": "A9831",
+  "site_name": "Marathon Petroleum Company LP (A9831)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4977298324168733744",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019839",
+  "month": "2026-09",
+  "srn": "P1497",
+  "site_name": "Brook & Scenic RNG, LLC (P1497)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/828042817958911744",
   "status": "already_had"
  },
  {
-  "record": "VN-018153",
-  "month": "2025-09",
-  "srn": "B2881",
-  "site_name": "US Energy Distribution LLC - Novi Terminal (B2881)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7715356948443513533",
+  "record": "VN-020065",
+  "month": "2026-11",
+  "srn": "P0663",
+  "site_name": "Republic Services (P0663)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4833753793812600171",
   "status": "already_had"
+ },
+ {
+  "record": "VN-018655",
+  "month": "2026-01",
+  "srn": "B6291",
+  "site_name": "US MFG, Inc. (B6291)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2184733536915505184",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019408",
+  "month": "2026-07",
+  "srn": "B7093",
+  "site_name": "Asher Oil Aztec Plant (B7093)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8039986091462355188",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-02043",
+  "month": "2026-09",
+  "srn": "B7093",
+  "site_name": "Asher Oil Aztec Plant (B7093)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/951391282168101294",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020170",
+  "month": "2026-12",
+  "srn": "B7093",
+  "site_name": "Asher Oil Aztec Plant (B7093)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3931555823788975790",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020198",
+  "month": "2026-12",
+  "srn": "B9136",
+  "site_name": "Lambda Energy Resources LLC - Bear Lake 22 (B9136)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/167022798075750127",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019921",
+  "month": "2026-09",
+  "srn": "N2137",
+  "site_name": "I.I. Stanley Company, Inc. (N2137)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6404148668525912454",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-020291",
+  "month": "2026-12",
+  "srn": "P1499",
+  "site_name": "DTE Marshall (P1499)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5252897903384174627",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019784",
+  "month": "2026-09",
+  "srn": "P0192",
+  "site_name": "River Valley Equine Clinic (P0192)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/470649988691289326",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-020029",
+  "month": "2026-10",
+  "srn": "P1695",
+  "site_name": "Miller Energy Company II, LLC - McMahon 1 Tank Battery (P1695)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3999925498744158743",
+  "status": "other_facility"
+ },
+ {
+  "record": "VN-020076",
+  "month": "2026-11",
+  "srn": "B2873",
+  "site_name": "Michigan Sugar Company  -  Sebewaing Factory (B2873)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4995794867313299757",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019197",
+  "month": "2026-05",
+  "srn": "B2873",
+  "site_name": "Michigan Sugar Company  -  Sebewaing Factory (B2873)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3442984313093065895",
+  "status": "collected"
+ },
+ {
+  "record": "SVN-01983",
+  "month": "2026-06",
+  "srn": "B2875",
+  "site_name": "Michigan Sugar Company-Caro Factory (B2875)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7091761744160433774",
+  "status": "collected"
+ },
+ {
+  "record": "VN-016882",
+  "month": "2025-01",
+  "srn": "B2875",
+  "site_name": "Michigan Sugar Company-Caro Factory (B2875)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6445359496979680821",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018912",
+  "month": "2026-03",
+  "srn": "B2875",
+  "site_name": "Michigan Sugar Company-Caro Factory (B2875)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1047419232953644455",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019026",
+  "month": "2026-04",
+  "srn": "B2875",
+  "site_name": "Michigan Sugar Company-Caro Factory (B2875)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-267939141847318653",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018501",
+  "month": "2025-12",
+  "srn": "B2875",
+  "site_name": "Michigan Sugar Company-Caro Factory (B2875)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5884303864835948291",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019440",
+  "month": "2026-08",
+  "srn": "B5462",
+  "site_name": "Tuscola Energy - Richfield Gas Plant (B5462)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1209404578560691723",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-020125",
+  "month": "2026-11",
+  "srn": "K2729",
+  "site_name": "Beaumont Hospital Farmington Hills (K2729)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8691337036817417939",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019941",
+  "month": "2026-10",
+  "srn": "P1671",
+  "site_name": "Bluebird Fiber Grand Rapids Data Center (P1671)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/660438353727940714",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-020137",
+  "month": "2026-11",
+  "srn": "N1369",
+  "site_name": "Fiber By-Product Corp. (N1369)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6393106886712698004",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019079",
+  "month": "2026-05",
+  "srn": "N1369",
+  "site_name": "Fiber By-Product Corp. (N1369)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3405844940765505330",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018917",
+  "month": "2026-04",
+  "srn": "A5858",
+  "site_name": "Mead Johnson & Company, LLC (A5858)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7968957142934554651",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020288",
+  "month": "2026-12",
+  "srn": "A5858",
+  "site_name": "Mead Johnson & Company, LLC (A5858)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6458175639557807089",
+  "status": "collected"
  },
  {
   "record": "VN-018666",
@@ -2576,27 +3864,11 @@
   "status": "already_had"
  },
  {
-  "record": "VN-020125",
-  "month": "2026-11",
-  "srn": "K2729",
-  "site_name": "Beaumont Hospital Farmington Hills (K2729)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8691337036817417939",
-  "status": "already_had"
- },
- {
   "record": "VN-019837",
   "month": "2026-09",
   "srn": "P1346",
   "site_name": "Black Gold Holdings LLC (P1346)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1520594032247066966",
-  "status": "already_had"
- },
- {
-  "record": "VN-019941",
-  "month": "2026-10",
-  "srn": "P1671",
-  "site_name": "Bluebird Fiber Grand Rapids Data Center (P1671)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/660438353727940714",
   "status": "already_had"
  },
  {
@@ -2637,14 +3909,6 @@
   "srn": "P1036",
   "site_name": "BPV Environmental LLC (P1036)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8163615055231760944",
-  "status": "already_had"
- },
- {
-  "record": "VN-019839",
-  "month": "2026-09",
-  "srn": "P1497",
-  "site_name": "Brook & Scenic RNG, LLC (P1497)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/828042817958911744",
   "status": "already_had"
  },
  {
@@ -2696,35 +3960,11 @@
   "status": "already_had"
  },
  {
-  "record": "VN-020291",
-  "month": "2026-12",
-  "srn": "P1499",
-  "site_name": "DTE Marshall (P1499)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5252897903384174627",
-  "status": "already_had"
- },
- {
   "record": "VN-018576",
   "month": "2025-12",
   "srn": "B6010",
   "site_name": "Electroplating Industries, Inc. (B6010)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6221277070594619085",
-  "status": "already_had"
- },
- {
-  "record": "VN-020137",
-  "month": "2026-11",
-  "srn": "N1369",
-  "site_name": "Fiber By-Product Corp. (N1369)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6393106886712698004",
-  "status": "already_had"
- },
- {
-  "record": "VN-019079",
-  "month": "2026-05",
-  "srn": "N1369",
-  "site_name": "Fiber By-Product Corp. (N1369)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3405844940765505330",
   "status": "already_had"
  },
  {
@@ -2741,14 +3981,6 @@
   "srn": "B3291",
   "site_name": "Gibraltar National -Quickrete (B3291)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6603766853116131588",
-  "status": "already_had"
- },
- {
-  "record": "VN-019921",
-  "month": "2026-09",
-  "srn": "N2137",
-  "site_name": "I.I. Stanley Company, Inc. (N2137)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6404148668525912454",
   "status": "already_had"
  },
  {
@@ -2784,14 +4016,6 @@
   "status": "already_had"
  },
  {
-  "record": "VN-020198",
-  "month": "2026-12",
-  "srn": "B9136",
-  "site_name": "Lambda Energy Resources LLC - Bear Lake 22 (B9136)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/167022798075750127",
-  "status": "already_had"
- },
- {
   "record": "SVN-01990",
   "month": "2026-07",
   "srn": "M3511",
@@ -2824,14 +4048,6 @@
   "status": "already_had"
  },
  {
-  "record": "VN-020029",
-  "month": "2026-10",
-  "srn": "P1695",
-  "site_name": "Miller Energy Company II, LLC - McMahon 1 Tank Battery (P1695)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3999925498744158743",
-  "status": "other_facility"
- },
- {
   "record": "VN-019981",
   "month": "2026-10",
   "srn": "P1711",
@@ -2845,22 +4061,6 @@
   "srn": "P1627",
   "site_name": "Oak + Ash Pet Memorial Services (P1627)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4704931438146843269",
-  "status": "already_had"
- },
- {
-  "record": "VN-020065",
-  "month": "2026-11",
-  "srn": "P0663",
-  "site_name": "Republic Services (P0663)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4833753793812600171",
-  "status": "already_had"
- },
- {
-  "record": "VN-019784",
-  "month": "2026-09",
-  "srn": "P0192",
-  "site_name": "River Valley Equine Clinic (P0192)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/470649988691289326",
   "status": "already_had"
  },
  {
@@ -2896,12 +4096,20 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018655",
-  "month": "2026-01",
-  "srn": "B6291",
-  "site_name": "US MFG, Inc. (B6291)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2184733536915505184",
+  "record": "VN-018693",
+  "month": "2026-02",
+  "srn": "A2318",
+  "site_name": "Grand Rapids Label (A2318)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2222709592721522449",
   "status": "already_had"
+ },
+ {
+  "record": "VN-018684",
+  "month": "2026-02",
+  "srn": "N7679",
+  "site_name": "Rack Processing Michigan LCC (N7679)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8445269485425789943",
+  "status": "collected"
  },
  {
   "record": "SVN-01887",
@@ -2928,22 +4136,6 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018693",
-  "month": "2026-02",
-  "srn": "A2318",
-  "site_name": "Grand Rapids Label (A2318)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2222709592721522449",
-  "status": "already_had"
- },
- {
-  "record": "VN-018716",
-  "month": "2026-02",
-  "srn": null,
-  "site_name": "Hilbrands Landscape Management Inc",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2747636000123426424",
-  "status": "no_egle_id"
- },
- {
   "record": "VN-018750",
   "month": "2026-02",
   "srn": "B4282",
@@ -2960,12 +4152,12 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018814",
-  "month": "2026-03",
-  "srn": "N5067",
-  "site_name": "AMERICAN MSC INC (N5067)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5582435136646244885",
-  "status": "already_had"
+  "record": "VN-018716",
+  "month": "2026-02",
+  "srn": null,
+  "site_name": "Hilbrands Landscape Management Inc",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2747636000123426424",
+  "status": "no_egle_id"
  },
  {
   "record": "SVN-01978",
@@ -2984,12 +4176,60 @@
   "status": "already_had"
  },
  {
+  "record": "VN-019538",
+  "month": "2026-07",
+  "srn": "B2796",
+  "site_name": "DTE St. Clair / Belle River Power Plant (B2796)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7780230221711584665",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018860",
+  "month": "2026-03",
+  "srn": "B2796",
+  "site_name": "DTE St. Clair / Belle River Power Plant (B2796)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3331767112131937222",
+  "status": "collected"
+ },
+ {
   "record": "VN-018644",
   "month": "2026-03",
   "srn": "N1912",
   "site_name": "Domico Med-Device (N1912)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1314237997959591771",
   "status": "already_had"
+ },
+ {
+  "record": "VN-018755",
+  "month": "2026-03",
+  "srn": "B6004",
+  "site_name": "Veterinary Medical Hospital (B6004)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3388969037370160130",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018814",
+  "month": "2026-03",
+  "srn": "N5067",
+  "site_name": "AMERICAN MSC INC (N5067)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5582435136646244885",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-017459",
+  "month": "2025-07",
+  "srn": "B4359",
+  "site_name": "BASF Corporation - Chemical Plants (B4359)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7415007145612144322",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018170",
+  "month": "2026-03",
+  "srn": "B4359",
+  "site_name": "BASF Corporation - Chemical Plants (B4359)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2246935714780804338",
+  "status": "collected"
  },
  {
   "record": "VN-018791",
@@ -3024,51 +4264,11 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018755",
-  "month": "2026-03",
-  "srn": "B6004",
-  "site_name": "Veterinary Medical Hospital (B6004)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3388969037370160130",
-  "status": "already_had"
- },
- {
-  "record": "VN-018900",
-  "month": "2026-03",
-  "srn": "P1231",
-  "site_name": "Beacon Recycling, Inc. (P1231)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4719382209145913500",
-  "status": "already_had"
- },
- {
-  "record": "VN-018864",
-  "month": "2026-03",
-  "srn": "P0308",
-  "site_name": "Corium Innovations, Inc (P0308)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4586693609776544951",
-  "status": "already_had"
- },
- {
-  "record": "VN-019065",
+  "record": "VN-018960",
   "month": "2026-04",
-  "srn": "P1661",
-  "site_name": "Hardwood Solutions Inc. (P1661)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7396659812547618137",
-  "status": "already_had"
- },
- {
-  "record": "VN-018946",
-  "month": "2026-12",
-  "srn": "P1126",
-  "site_name": "Innotec (P1126)",
-  "doc_url": null,
-  "status": "no_notice_file"
- },
- {
-  "record": "VN-019024",
-  "month": "2026-04",
-  "srn": "B6625",
-  "site_name": "International Automotive Components (B6625)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4141492024732104991",
+  "srn": "B4745",
+  "site_name": "Michigan Crushed Concrete (B4745)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2504024816036701742",
   "status": "already_had"
  },
  {
@@ -3080,35 +4280,11 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018960",
-  "month": "2026-04",
-  "srn": "B4745",
-  "site_name": "Michigan Crushed Concrete (B4745)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2504024816036701742",
-  "status": "already_had"
- },
- {
   "record": "VN-018863",
   "month": "2026-04",
   "srn": "P1164",
   "site_name": "Mt. Crushmor, LLC (P1164)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1122088981694343658",
-  "status": "already_had"
- },
- {
-  "record": "VN-018853",
-  "month": "2026-03",
-  "srn": "F5551",
-  "site_name": "MyMichigan Medical Center - Midland (F5551)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4261070655153059516",
-  "status": "already_had"
- },
- {
-  "record": "VN-018914",
-  "month": "2026-03",
-  "srn": "B3007",
-  "site_name": "Thierica, Inc. (B3007)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5282698134378053697",
   "status": "already_had"
  },
  {
@@ -3120,27 +4296,91 @@
   "status": "already_had"
  },
  {
-  "record": "VN-019082",
-  "month": "2026-05",
-  "srn": "P0488",
-  "site_name": "A3 Crushing & Aggregate, LLC (P0488)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2624019667469901878",
+  "record": "VN-018900",
+  "month": "2026-03",
+  "srn": "P1231",
+  "site_name": "Beacon Recycling, Inc. (P1231)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4719382209145913500",
   "status": "already_had"
  },
  {
-  "record": "VN-019083",
-  "month": "2026-05",
-  "srn": "P0456",
-  "site_name": "A3 Crushing & Aggregate, LLC (P0456)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6758333760370552013",
+  "record": "VN-018946",
+  "month": "2026-12",
+  "srn": "P1126",
+  "site_name": "Innotec (P1126)",
+  "doc_url": null,
+  "status": "no_notice_file"
+ },
+ {
+  "record": "VN-018914",
+  "month": "2026-03",
+  "srn": "B3007",
+  "site_name": "Thierica, Inc. (B3007)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5282698134378053697",
   "status": "already_had"
  },
  {
-  "record": "VN-019139",
-  "month": "2026-05",
-  "srn": "P1662",
-  "site_name": "Bay Area Water Treatment Plant (P1662)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7779593744713639595",
+  "record": "VN-018919",
+  "month": "2026-04",
+  "srn": "B4032",
+  "site_name": "General Motors LLC - Pontiac North Campus (B4032)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-3870568099866224709",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019065",
+  "month": "2026-04",
+  "srn": "P1661",
+  "site_name": "Hardwood Solutions Inc. (P1661)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7396659812547618137",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018853",
+  "month": "2026-03",
+  "srn": "F5551",
+  "site_name": "MyMichigan Medical Center - Midland (F5551)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4261070655153059516",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018864",
+  "month": "2026-03",
+  "srn": "P0308",
+  "site_name": "Corium Innovations, Inc (P0308)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4586693609776544951",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019024",
+  "month": "2026-04",
+  "srn": "B6625",
+  "site_name": "International Automotive Components (B6625)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-4141492024732104991",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018688",
+  "month": "2026-02",
+  "srn": "P0699",
+  "site_name": "Arauco North America (P0699)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/3337973452044749596",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018890",
+  "month": "2026-03",
+  "srn": "B6202",
+  "site_name": "E-T-M Enterprises, Inc. (B6202)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1340506204405235070",
+  "status": "collected"
+ },
+ {
+  "record": "VN-018823",
+  "month": "2026-12",
+  "srn": "P0997",
+  "site_name": "Cygnet Automated Cleaning, LLC (P0997)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1301355947291165120",
   "status": "already_had"
  },
  {
@@ -3160,20 +4400,44 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018823",
-  "month": "2026-12",
-  "srn": "P0997",
-  "site_name": "Cygnet Automated Cleaning, LLC (P0997)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1301355947291165120",
+  "record": "VN-019078",
+  "month": "2026-05",
+  "srn": "B1754",
+  "site_name": "Ervin Amasteel Division (B1754)",
+  "doc_url": "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/-1851512221331236113/Documents#VN-019078",
+  "status": "sent_not_posted"
+ },
+ {
+  "record": "24898690",
+  "month": "2024-06",
+  "srn": "B1754",
+  "site_name": "Ervin Amasteel Division (B1754)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8561650457619693690",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019051",
+  "month": "2026-04",
+  "srn": "P0461",
+  "site_name": "The Andersons, Inc. - Grain (P0461)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4170102218277561955",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019139",
+  "month": "2026-05",
+  "srn": "P1662",
+  "site_name": "Bay Area Water Treatment Plant (P1662)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7779593744713639595",
   "status": "already_had"
  },
  {
-  "record": "VN-019003",
-  "month": "2026-04",
-  "srn": null,
-  "site_name": "Ed's Used Auto Parts Inc",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6252357615149624249",
-  "status": "no_egle_id"
+  "record": "VN-019092",
+  "month": "2026-05",
+  "srn": "N5984",
+  "site_name": "Pine Tree Acres, Inc. (N5984)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2229269719048888087",
+  "status": "collected"
  },
  {
   "record": "VN-019185",
@@ -3184,19 +4448,19 @@
   "status": "already_had"
  },
  {
-  "record": "VN-019075",
+  "record": "VN-019090",
   "month": "2026-05",
-  "srn": "B1631",
-  "site_name": "Northern Hardwoods (B1631)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6788221677356347368",
+  "srn": "N7436",
+  "site_name": "Shook Asphalt Co. Inc. (N7436)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6716165111365437754",
   "status": "already_had"
  },
  {
-  "record": "VN-019076",
-  "month": "2026-05",
-  "srn": "B1631",
-  "site_name": "Northern Hardwoods (B1631)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7914297192288434461",
+  "record": "VN-018694",
+  "month": "2026-04",
+  "srn": "N1627",
+  "site_name": "Turbo Components, Inc. (N1627)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2484735211175671670",
   "status": "already_had"
  },
  {
@@ -3216,19 +4480,35 @@
   "status": "already_had"
  },
  {
-  "record": "VN-019114",
+  "record": "VN-019075",
   "month": "2026-05",
-  "srn": "K2800",
-  "site_name": "Shannon Precision Fasteners, LLC (K2800)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7146931806786451589",
+  "srn": "B1631",
+  "site_name": "Northern Hardwoods (B1631)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6788221677356347368",
   "status": "already_had"
  },
  {
-  "record": "VN-019090",
+  "record": "VN-019076",
   "month": "2026-05",
-  "srn": "N7436",
-  "site_name": "Shook Asphalt Co. Inc. (N7436)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6716165111365437754",
+  "srn": "B1631",
+  "site_name": "Northern Hardwoods (B1631)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7914297192288434461",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019082",
+  "month": "2026-05",
+  "srn": "P0488",
+  "site_name": "A3 Crushing & Aggregate, LLC (P0488)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2624019667469901878",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019083",
+  "month": "2026-05",
+  "srn": "P0456",
+  "site_name": "A3 Crushing & Aggregate, LLC (P0456)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6758333760370552013",
   "status": "already_had"
  },
  {
@@ -3240,11 +4520,19 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018694",
+  "record": "VN-019003",
   "month": "2026-04",
-  "srn": "N1627",
-  "site_name": "Turbo Components, Inc. (N1627)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2484735211175671670",
+  "srn": null,
+  "site_name": "Ed's Used Auto Parts Inc",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6252357615149624249",
+  "status": "no_egle_id"
+ },
+ {
+  "record": "VN-019114",
+  "month": "2026-05",
+  "srn": "K2800",
+  "site_name": "Shannon Precision Fasteners, LLC (K2800)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7146931806786451589",
   "status": "already_had"
  },
  {
@@ -3253,6 +4541,38 @@
   "srn": "P0361",
   "site_name": "Andronaco Industries Plant 1 (P0361)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6013498931330271663",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019235",
+  "month": "2026-06",
+  "srn": "N5619",
+  "site_name": "Pitsch Sanitary Landfill (N5619)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2908548341701130635",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019104",
+  "month": "2026-05",
+  "srn": "B3658",
+  "site_name": "Martinrea Bishop Circle Assembly (B3658)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1861318266235069519",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019583",
+  "month": "2026-08",
+  "srn": "B3658",
+  "site_name": "Martinrea Bishop Circle Assembly (B3658)",
+  "doc_url": "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/2692377779188976249/Documents#VN-019583",
+  "status": "sent_not_posted"
+ },
+ {
+  "record": "VN-019279",
+  "month": "2026-06",
+  "srn": "P0622",
+  "site_name": "State Line Crushing (P0622)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8754875230218122288",
   "status": "already_had"
  },
  {
@@ -3272,6 +4592,54 @@
   "status": "already_had"
  },
  {
+  "record": "VN-019295",
+  "month": "2026-06",
+  "srn": "N6944",
+  "site_name": "Pregis (N6944)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1709343962820969973",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019430",
+  "month": "2026-07",
+  "srn": "B3610",
+  "site_name": "Pharmacia & Upjohn Co LLC, a subsidiary of Pfizer (B3610)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2968203559504186437",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019171",
+  "month": "2026-05",
+  "srn": "B3610",
+  "site_name": "Pharmacia & Upjohn Co LLC, a subsidiary of Pfizer (B3610)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2265615786590038517",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019252",
+  "month": "2026-06",
+  "srn": "P1322",
+  "site_name": "Tore Corporation dba Elite Crushing (P1322)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7593590748278644849",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019195",
+  "month": "2026-06",
+  "srn": "P1148",
+  "site_name": "Burnash Wrecking, Inc. (P1148)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8453451552080196308",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019208",
+  "month": "2026-05",
+  "srn": "N7709",
+  "site_name": "Omya, Inc. (N7709)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6615338650901147736",
+  "status": "collected"
+ },
+ {
   "record": "VN-019318",
   "month": "2026-06",
   "srn": "N7240",
@@ -3280,20 +4648,36 @@
   "status": "already_had"
  },
  {
-  "record": "VN-019104",
-  "month": "2026-05",
-  "srn": "B3658",
-  "site_name": "Martinrea Bishop Circle Assembly (B3658)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1861318266235069519",
-  "status": "already_had"
+  "record": "VN-019245",
+  "month": "2026-06",
+  "srn": "A3569",
+  "site_name": "Axalta Coating Systems USA LLC (A3569)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7761173584628114598",
+  "status": "collected"
  },
  {
-  "record": "VN-019583",
-  "month": "2026-08",
-  "srn": "B3658",
-  "site_name": "Martinrea Bishop Circle Assembly (B3658)",
-  "doc_url": "https://mienviro.michigan.gov/nsite/DEFAULT/map/results/detail/2692377779188976249/Documents#VN-019583",
-  "status": "sent_not_posted"
+  "record": "24899117",
+  "month": "2024-06",
+  "srn": "A3569",
+  "site_name": "Axalta Coating Systems USA LLC (A3569)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7019515016626606851",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020121",
+  "month": "2026-11",
+  "srn": "B2363",
+  "site_name": "Detroit Coatings, LLC (B2363)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1265454193606409998",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019128",
+  "month": "2026-05",
+  "srn": "B2363",
+  "site_name": "Detroit Coatings, LLC (B2363)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1215514188704424133",
+  "status": "collected"
  },
  {
   "record": "VN-019287",
@@ -3312,35 +4696,11 @@
   "status": "already_had"
  },
  {
-  "record": "VN-019279",
-  "month": "2026-06",
-  "srn": "P0622",
-  "site_name": "State Line Crushing (P0622)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8754875230218122288",
-  "status": "already_had"
- },
- {
-  "record": "VN-019252",
-  "month": "2026-06",
-  "srn": "P1322",
-  "site_name": "Tore Corporation dba Elite Crushing (P1322)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7593590748278644849",
-  "status": "already_had"
- },
- {
-  "record": "VN-019361",
-  "month": "2026-06",
-  "srn": "B5579",
-  "site_name": "Branch County Road Commission (B5579)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1098908911755800933",
-  "status": "already_had"
- },
- {
-  "record": "VN-019341",
-  "month": "2026-06",
-  "srn": "P1512",
-  "site_name": "Fairlife, LLC (P1512)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5477123887050749155",
+  "record": "VN-019782",
+  "month": "2026-09",
+  "srn": "M1812",
+  "site_name": "Henry Ford St. John Hospital (M1812)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1935988161315881469",
   "status": "already_had"
  },
  {
@@ -3352,19 +4712,67 @@
   "status": "already_had"
  },
  {
+  "record": "VN-019520",
+  "month": "2026-07",
+  "srn": "N7754",
+  "site_name": "Harbor Foam (N7754)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6639455249577686930",
+  "status": "collected"
+ },
+ {
+  "record": "VN-016951",
+  "month": "2025-01",
+  "srn": "N7754",
+  "site_name": "Harbor Foam (N7754)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-410485442601921847",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019364",
+  "month": "2026-06",
+  "srn": "P1669",
+  "site_name": "US Signal (P1669)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/385569745062362562",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019418",
+  "month": "2026-07",
+  "srn": "N6226",
+  "site_name": "Brembo North America, Inc. (N6226)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1474345768796305750",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019341",
+  "month": "2026-06",
+  "srn": "P1512",
+  "site_name": "Fairlife, LLC (P1512)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5477123887050749155",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019516",
+  "month": "2026-07",
+  "srn": "N5214",
+  "site_name": "WestRock-Multi Packaging Solutions (N5214)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2449523246810596192",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019361",
+  "month": "2026-06",
+  "srn": "B5579",
+  "site_name": "Branch County Road Commission (B5579)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1098908911755800933",
+  "status": "already_had"
+ },
+ {
   "record": "VN-019533",
   "month": "2026-07",
   "srn": "P0190",
   "site_name": "Greaves Trucking, Inc. (P0190)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2636350815137016623",
-  "status": "already_had"
- },
- {
-  "record": "VN-019782",
-  "month": "2026-09",
-  "srn": "M1812",
-  "site_name": "Henry Ford St. John Hospital (M1812)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1935988161315881469",
   "status": "already_had"
  },
  {
@@ -3376,28 +4784,20 @@
   "status": "already_had"
  },
  {
+  "record": "VN-019423",
+  "month": "2026-07",
+  "srn": "B1877",
+  "site_name": "Guardian Industries-Carleton (B1877)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1153226362621474620",
+  "status": "collected"
+ },
+ {
   "record": "VN-019359",
   "month": "2026-07",
   "srn": null,
   "site_name": "Quantum Packaging Technologies",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/656476760878020809",
   "status": "no_egle_id"
- },
- {
-  "record": "VN-019364",
-  "month": "2026-06",
-  "srn": "P1669",
-  "site_name": "US Signal (P1669)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/385569745062362562",
-  "status": "already_had"
- },
- {
-  "record": "VN-019516",
-  "month": "2026-07",
-  "srn": "N5214",
-  "site_name": "WestRock-Multi Packaging Solutions (N5214)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2449523246810596192",
-  "status": "already_had"
  },
  {
   "record": "VN-019891",
@@ -3413,6 +4813,46 @@
   "srn": "B0333",
   "site_name": "Irwin Seating Company (B0333)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/8088625563525191551",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019700",
+  "month": "2026-08",
+  "srn": "N2079",
+  "site_name": "Lacks Enterprises, Inc. (N2079)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7932520674150274865",
+  "status": "collected"
+ },
+ {
+  "record": "24395021",
+  "month": "2024-10",
+  "srn": "N2079",
+  "site_name": "Lacks Enterprises, Inc. (N2079)",
+  "doc_url": null,
+  "status": "no_notice_file"
+ },
+ {
+  "record": "24912422",
+  "month": "2024-09",
+  "srn": "N2079",
+  "site_name": "Lacks Enterprises, Inc. (N2079)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/7141609774363078905",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019566",
+  "month": "2026-08",
+  "srn": "P0788",
+  "site_name": "ZFS Ithaca, LLC (P0788)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2553991208329732303",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019662",
+  "month": "2026-08",
+  "srn": "M1952",
+  "site_name": "MyMichigan Health - Saginaw (M1952)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5883238847087270685",
   "status": "already_had"
  },
  {
@@ -3440,11 +4880,11 @@
   "status": "no_egle_id"
  },
  {
-  "record": "VN-019662",
-  "month": "2026-08",
-  "srn": "M1952",
-  "site_name": "MyMichigan Health - Saginaw (M1952)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5883238847087270685",
+  "record": "VN-019916",
+  "month": "2026-09",
+  "srn": "N5330",
+  "site_name": "The Griffon, Inc. (N5330)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2686708603444523294",
   "status": "already_had"
  },
  {
@@ -3456,99 +4896,11 @@
   "status": "already_had"
  },
  {
-  "record": "VN-018978",
-  "month": "2026-04",
-  "srn": "N8308",
-  "site_name": "ALCO Products, LLC (N8308)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1341793644077662340",
-  "status": "already_had"
- },
- {
-  "record": "VN-019811",
+  "record": "VN-019721",
   "month": "2026-09",
-  "srn": "N7543",
-  "site_name": "Alpha Baking (N7543)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4707589107697159125",
-  "status": "already_had"
- },
- {
-  "record": "VN-019739",
-  "month": "2026-09",
-  "srn": "P1343",
-  "site_name": "Boddy Construction Company, Inc. (P1343)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7706864866986852949",
-  "status": "already_had"
- },
- {
-  "record": "VN-019815",
-  "month": "2026-09",
-  "srn": "A2722",
-  "site_name": "Expert Coating Company Inc. (A2722)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8276747583462162198",
-  "status": "already_had"
- },
- {
-  "record": "VN-019907",
-  "month": "2026-09",
-  "srn": "N2039",
-  "site_name": "Grupo Antolin (N2039)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4571876323325469087",
-  "status": "already_had"
- },
- {
-  "record": "VN-019813",
-  "month": "2026-09",
-  "srn": "N8265",
-  "site_name": "Hearthside Food Solutions, LLC dba Maker's Pride (N8265)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2304196722297473069",
-  "status": "already_had"
- },
- {
-  "record": "VN-019895",
-  "month": "2026-09",
-  "srn": "B8723",
-  "site_name": "Howmet Corporation - Plants 5 & 10 (B8723)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/255689510527542561",
-  "status": "already_had"
- },
- {
-  "record": "VN-019796",
-  "month": "2026-09",
-  "srn": "P0789",
-  "site_name": "Kalitta Air, LLC (P0789)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5221013650628217802",
-  "status": "already_had"
- },
- {
-  "record": "VN-019932",
-  "month": "2026-09",
-  "srn": null,
-  "site_name": "ManagedWay",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6865446085317361654",
-  "status": "no_egle_id"
- },
- {
-  "record": "VN-019873",
-  "month": "2026-09",
-  "srn": "P1454",
-  "site_name": "Matalco Michigan LLC (P1454)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2152089041638703274",
-  "status": "already_had"
- },
- {
-  "record": "VN-019877",
-  "month": "2026-09",
-  "srn": "P0709",
-  "site_name": "MI GRR, LLC (P0709)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7752464740041804986",
-  "status": "already_had"
- },
- {
-  "record": "VN-019793",
-  "month": "2026-09",
-  "srn": "B1592",
-  "site_name": "Michigan Can Lines (B1592)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1227666669760982269",
+  "srn": "B6220",
+  "site_name": "Selfridge Plating, Inc. (B6220)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1486182973041814197",
   "status": "already_had"
  },
  {
@@ -3568,6 +4920,118 @@
   "status": "already_had"
  },
  {
+  "record": "VN-019609",
+  "month": "2026-09",
+  "srn": "P1638",
+  "site_name": "Proliant Dairy Michigan, LLC (P1638)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2167745499749076160",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019873",
+  "month": "2026-09",
+  "srn": "P1454",
+  "site_name": "Matalco Michigan LLC (P1454)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2152089041638703274",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019793",
+  "month": "2026-09",
+  "srn": "B1592",
+  "site_name": "Michigan Can Lines (B1592)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1227666669760982269",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019907",
+  "month": "2026-09",
+  "srn": "N2039",
+  "site_name": "Grupo Antolin (N2039)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4571876323325469087",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019739",
+  "month": "2026-09",
+  "srn": "P1343",
+  "site_name": "Boddy Construction Company, Inc. (P1343)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7706864866986852949",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019895",
+  "month": "2026-09",
+  "srn": "B8723",
+  "site_name": "Howmet Corporation - Plants 5 & 10 (B8723)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/255689510527542561",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019811",
+  "month": "2026-09",
+  "srn": "N7543",
+  "site_name": "Alpha Baking (N7543)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4707589107697159125",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019790",
+  "month": "2026-09",
+  "srn": "B4321",
+  "site_name": "DTE Electric Company - Fermi Energy Center (B4321)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2646218019464672947",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019796",
+  "month": "2026-09",
+  "srn": "P0789",
+  "site_name": "Kalitta Air, LLC (P0789)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5221013650628217802",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019877",
+  "month": "2026-09",
+  "srn": "P0709",
+  "site_name": "MI GRR, LLC (P0709)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-7752464740041804986",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-018978",
+  "month": "2026-04",
+  "srn": "N8308",
+  "site_name": "ALCO Products, LLC (N8308)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-1341793644077662340",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019815",
+  "month": "2026-09",
+  "srn": "A2722",
+  "site_name": "Expert Coating Company Inc. (A2722)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-8276747583462162198",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019813",
+  "month": "2026-09",
+  "srn": "N8265",
+  "site_name": "Hearthside Food Solutions, LLC dba Maker's Pride (N8265)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/2304196722297473069",
+  "status": "already_had"
+ },
+ {
+  "record": "VN-019932",
+  "month": "2026-09",
+  "srn": null,
+  "site_name": "ManagedWay",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/6865446085317361654",
+  "status": "no_egle_id"
+ },
+ {
   "record": "VN-019899",
   "month": "2026-09",
   "srn": "B6712",
@@ -3584,35 +5048,51 @@
   "status": "already_had"
  },
  {
-  "record": "VN-019609",
-  "month": "2026-09",
-  "srn": "P1638",
-  "site_name": "Proliant Dairy Michigan, LLC (P1638)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2167745499749076160",
-  "status": "already_had"
- },
- {
-  "record": "VN-019721",
-  "month": "2026-09",
-  "srn": "B6220",
-  "site_name": "Selfridge Plating, Inc. (B6220)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/1486182973041814197",
-  "status": "already_had"
- },
- {
-  "record": "VN-019916",
-  "month": "2026-09",
-  "srn": "N5330",
-  "site_name": "The Griffon, Inc. (N5330)",
-  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-2686708603444523294",
-  "status": "already_had"
- },
- {
   "record": "VN-019723",
   "month": "2026-08",
   "srn": "B7634",
   "site_name": "West Michigan Iron & Metal Corporation (B7634)",
   "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-5959344836049158976",
   "status": "already_had"
+ },
+ {
+  "record": "VN-019129",
+  "month": "2026-05",
+  "srn": "M4780",
+  "site_name": "Roush Industries (M4780)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-6929219856596013101",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019993",
+  "month": "2026-10",
+  "srn": "B4197",
+  "site_name": "AAR Mobility Systems (B4197)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4270459845669854624",
+  "status": "collected"
+ },
+ {
+  "record": "VN-019989",
+  "month": "2026-10",
+  "srn": "N6874",
+  "site_name": "Quantum Composites Inc. (N6874)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/-860195036756497363",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020049",
+  "month": "2026-10",
+  "srn": "B2178",
+  "site_name": "Cadillac Casting, Inc (B2178)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/5790846483236486973",
+  "status": "collected"
+ },
+ {
+  "record": "VN-020286",
+  "month": "2026-12",
+  "srn": "B2835",
+  "site_name": "J. H. Campbell Plant (B2835)",
+  "doc_url": "https://mienviro.michigan.gov/ncore/downloadpdf/4909473270661129781",
+  "status": "collected"
  }
 ]
