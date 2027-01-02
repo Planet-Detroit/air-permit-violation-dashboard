@@ -1,4 +1,6 @@
 run_date,month,sites_with_any_notice,new_notices,new_facilities,unmatched_notices,requests_this_run
+2027-01-02,2026-12,23,0,0,1,59
+2027-01-02,2027-01,0,0,0,0,59
 2027-01-01,2026-12,23,0,0,1,59
 2027-01-01,2027-01,0,0,0,0,59
 2027-01-01,2026-12,18,0,0,1,21
